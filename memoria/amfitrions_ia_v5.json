@@ -1,0 +1,6032 @@
+{
+"respostes": {
+"plain to see|adj|clar ; evident ; indubtable ; innegable ; manifest ; obvi ; palès ; patent": {
+"amfitrio": "plain|adj",
+"motiu": "«plain» és l'adjectiu que dona el sentit de 'clar, evident' a la locució; «see» hi és només complement.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"plain|adj",
+"plain|n",
+"plain|v",
+"see|n",
+"see|v"
+]
+},
+"on two legs|expr|personificat": {
+"amfitrio": "leg|n",
+"motiu": "El nom principal de la locució és «leg» ('on two legs'); «two» és un numeral.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"leg|n",
+"two|n",
+"two|num"
+]
+},
+"lost in time|adj|perdut en el temps": {
+"amfitrio": "time|n",
+"motiu": "La idea de la locució 'perdut en el temps' recau en el nom «time»; «lost» és un participi i «in time» una altra locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"in time|adv",
+"lose|v",
+"lost|adj",
+"time|n",
+"time|v"
+]
+},
+"missing in time|adj|perdut en el temps": {
+"amfitrio": "time|n",
+"motiu": "El nom principal que dona sentit a 'missing in time' és «time».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"in time|adv",
+"missing|adj",
+"missing|n",
+"miss|n",
+"miss|v",
+"time|n",
+"time|v"
+]
+},
+"eyes as big as saucers|expr|amb els ulls com unes taronges": {
+"amfitrio": "eye|n",
+"motiu": "El nom principal de la locució és 'eyes'; l'expressió es col·loca a l'entrada d'eye (nom).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"big|adj",
+"big|n",
+"eye|n",
+"eye|v",
+"saucer|n"
+]
+},
+"eyes like saucers|expr|amb els ulls com unes taronges": {
+"amfitrio": "eye|n",
+"motiu": "El nom principal és 'eyes'; 'like' és només la partícula comparativa i saucer és el terme de la comparació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"eye|n",
+"eye|v",
+"like|adj",
+"like|n",
+"like|prep",
+"like|v",
+"saucer|n"
+]
+},
+"related to Joventut de Badalona basketball team|adj|verd-i-negre": {
+"amfitrio": "basketball team|n",
+"motiu": "La locució es refereix a un equip de bàsquet, i l'entrada «basketball team» és la més específica.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"basketball team|n",
+"basketball|n",
+"related|adj",
+"relate|v",
+"team|n",
+"team|v"
+]
+},
+"sore as a boil|adj|emprenyat com una mala cosa ; emprenyat com una mona": {
+"amfitrio": "boil|n",
+"motiu": "La comparació 'sore as a boil' es basteix amb el nom «boil», que dona el sentit de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as a|prep",
+"boil|n",
+"boil|v",
+"sore|adj",
+"sore|n"
+]
+},
+"sore as a crab|adj|emprenyat com una mala cosa ; emprenyat com una mona": {
+"amfitrio": "crab|n",
+"motiu": "En 'sore as a crab' el nom que singularitza la comparació és «crab» (cranc).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Crab|n",
+"as a|prep",
+"crab|n",
+"crab|v",
+"sore|adj",
+"sore|n"
+]
+},
+"pertaining to sardana|adj|sardanista ; sardanístic": {
+"amfitrio": "sardana|n",
+"motiu": "El nom «sardana» dona el sentit a la locució i l'entrada ja inclou 'sardanista' i 'sardanístic'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pertain|v",
+"sardana|n"
+]
+},
+"having a long tail|adj|rabut": {
+"amfitrio": "tail|n",
+"motiu": "'Having a long tail' (rabut) té com a nom principal «tail»; «have» és un verb lleuger i «long tail» no és la millor opció per a aquesta locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"have|n",
+"have|v",
+"long tail|n",
+"long|adj",
+"long|adv",
+"long|n",
+"long|v",
+"tail|n",
+"tail|v"
+]
+},
+"to be out of sorts|expr|no estar del tot fi ; no trobar-se bé": {
+"amfitrio": "sort|n",
+"motiu": "La locució 'out of sorts' es pot allotjar sota el nom «sort»; «be» és lleuger i «out of» és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"of sorts|expr",
+"out of|prep",
+"sort|n",
+"sort|v"
+]
+},
+"of the deepest importance|adj|cabdal ; cardinal ; d'importància cabdal ; de primer ordre ; vital": {
+"amfitrio": "importance|n",
+"motiu": "El nom «importance» és el nucli de la locució 'of the deepest importance'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"deep|adj",
+"deep|n",
+"importance|n"
+]
+},
+"à la nage|adj|amb suc ; en brou curt": {
+"amfitrio": null,
+"motiu": "L'única entrada possible, 'la', no dona sentit a la locució, que és un manlleu del francès.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"la|n"
+]
+},
+"to be undeserving of|expr|no merèixer": {
+"amfitrio": "undeserving|adj",
+"motiu": "L'únic adjectiu que dona sentit a 'to be undeserving of' és «undeserving»; «be» és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"undeserving|adj"
+]
+},
+"drunk as a skunk|adj|borratxo com una sopa": {
+"amfitrio": "skunk|n",
+"motiu": "Locució comparativa amb rima; la paraula que li dona el caràcter propi és «skunk». «Drunk» és l'adjectiu principal, però l'element distintiu és el nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as a|prep",
+"drink|n",
+"drink|v",
+"drunk|adj",
+"drunk|n",
+"skunk|n"
+]
+},
+"comme il faut|adj|apropiat ; com cal ; escaient": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"drunk as a lord|adj|borratxo com un cep ; borratxo com un cup": {
+"amfitrio": "lord|n",
+"motiu": "El nom principal de la locució és «lord»; hi ha l'entrada minúscula que correspon al sentit de 'senyor'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Lord|n",
+"as a|prep",
+"drink|n",
+"drink|v",
+"drunk|adj",
+"drunk|n",
+"lord|n"
+]
+},
+"drunk as a skunk|adj|borratxo com un cep ; borratxo com un cup": {
+"amfitrio": "skunk|n",
+"motiu": "El nom que dona sentit a la comparació és «skunk».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as a|prep",
+"drink|n",
+"drink|v",
+"drunk|adj",
+"drunk|n",
+"skunk|n"
+]
+},
+"happy as a lark|adj|alegre com unes pasqües ; molt content ; més content que un gínjol": {
+"amfitrio": "lark|n",
+"motiu": "El nom «lark» (alosa) és el que dona sentit a la comparació 'happy as a lark'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as a|prep",
+"happy|adj",
+"lark|n",
+"lark|v"
+]
+},
+"to be cognizant of|expr|estar al corrent de ; estar assabentat de ; saber ; ser coneixedor de": {
+"amfitrio": "cognizant|adj",
+"motiu": "La paraula amb contingut és l'adjectiu «cognizant»; 'to be' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cognizant|adj"
+]
+},
+"reparable (able to be repaired)|adj|reparable": {
+"amfitrio": "reparable|adj",
+"motiu": "És una glossa explicativa de «reparable»; l'entrada és la mateixa paraula.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"reparable|adj"
+]
+},
+"in the cards|expr|inevitable ; molt probable": {
+"amfitrio": "card|n",
+"motiu": "«Cards» a la locució deriva del nom «card»; es posa a l'entrada del nom singular.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cards|pl_n",
+"card|n",
+"card|v"
+]
+},
+"on the cards|expr|inevitable ; molt probable": {
+"amfitrio": "card|n",
+"motiu": "«Cards» a la locució deriva del nom «card»; es posa a l'entrada del nom singular.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cards|pl_n",
+"card|n",
+"card|v"
+]
+},
+"on the horizon|expr|a l'horitzó ; a la vista ; imminent": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"aged X to Y|adj|d'entre X i Y anys": {
+"amfitrio": "aged|adj",
+"motiu": "L'element principal de la locució és l'adjectiu «aged» (de X anys); X i Y són variables.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"aged|adj",
+"age|n",
+"x|n",
+"y|n"
+]
+},
+"from El Prat de Llobregat|adj|pratenc": {
+"amfitrio": null,
+"motiu": "'prat' (idiota) no té res a veure amb el topònim El Prat de Llobregat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"prat|n"
+]
+},
+"of Santa Perpètua de Mogoda|adj|perpetuenc": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"from Santa Perpètua de Mogoda|adj|perpetuenc": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"of Vilafranca del Penedès|adj|vilafranquí": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"from Vilafranca del Penedès|adj|vilafranquí": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"on an empty stomach|expr|amb la panxa buida ; en dejú": {
+"amfitrio": "stomach|n",
+"motiu": "El nom principal de la locució és «stomach».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"empty|adj",
+"empty|v",
+"stomach|n",
+"stomach|v"
+]
+},
+"all else being equal|adv|ceteris paribus ; en igualtat de circumstàncies ; mantenint-se la resta igual ; sempre que les altres condicions no variïn": {
+"amfitrio": "equal|adj",
+"motiu": "«Equal» és la paraula amb contingut; «be» és verb lleuger i «else» és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"being|n",
+"be|v",
+"else|adj",
+"else|conj",
+"equal|adj",
+"equal|n",
+"equal|v"
+]
+},
+"with the necessary changes|adv|amb les modificacions corresponents ; fent els canvis necessaris ; mutatis mutandis ; salvades les diferències": {
+"amfitrio": "change|n",
+"motiu": "El nom 'changes' és el nucli de la locució, que significa 'mutatis mutandis'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"change|n",
+"change|v",
+"necessary|adj",
+"necessary|n"
+]
+},
+"the necessary changes having been made|adv|amb les modificacions corresponents ; fent els canvis necessaris ; mutatis mutandis ; salvades les diferències": {
+"amfitrio": "change|n",
+"motiu": "El nom 'changes' és el nucli de la construcció absoluta; 'have' i 'be' són auxiliars i 'make' és verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bee|n",
+"be|v",
+"change|n",
+"change|v",
+"have|n",
+"have|v",
+"make|n",
+"make|v",
+"necessary|adj",
+"necessary|n"
+]
+},
+"once the necessary changes have been made|adv|amb les modificacions corresponents ; fent els canvis necessaris ; mutatis mutandis ; salvades les diferències": {
+"amfitrio": "change|n",
+"motiu": "El nom 'change' és el nucli de sentit de la locució; 'make' i 'have' són verbs lleugers, 'once' i 'necessary' són secundaris.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bee|n",
+"be|v",
+"change|n",
+"change|v",
+"have|n",
+"have|v",
+"make|n",
+"make|v",
+"necessary|adj",
+"necessary|n",
+"once|adv",
+"once|conj"
+]
+},
+"of one's own free will|expr|motu proprio ; per decisió pròpia ; per voluntat pròpia": {
+"amfitrio": "free will|n",
+"motiu": "La locució conté el nom compost «free will», que és l'entrada que li dona sentit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"free will|n",
+"free|adj",
+"free|adv",
+"free|v",
+"will|n",
+"will|v"
+]
+},
+"of one's own volition|expr|motu proprio ; per decisió pròpia ; per voluntat pròpia": {
+"amfitrio": "volition|n",
+"motiu": "El nom volition dona sentit a la locució i és l'única entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"volition|n"
+]
+},
+"of one's own accord|expr|motu proprio ; per decisió pròpia ; per voluntat pròpia": {
+"amfitrio": "accord|n",
+"motiu": "El nom accord és el nucli de la locució 'of one's own accord'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"accord|n",
+"accord|v"
+]
+},
+"of one's own accord|expr|espontàniament ; per iniciativa pròpia ; tot sol": {
+"amfitrio": "accord|n",
+"motiu": "El nom accord és el nucli de la locució; no és el verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"accord|n",
+"accord|v"
+]
+},
+"on one's own hook|expr|espontàniament ; per iniciativa pròpia ; tot sol": {
+"amfitrio": "hook|n",
+"motiu": "El nom hook (ganxo) és el nucli de la locució idiomàtica 'on one's own hook'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hook|n",
+"hook|v"
+]
+},
+"by one's own request|expr|per iniciativa pròpia ; per voluntat pròpia": {
+"amfitrio": "request|n",
+"motiu": "El nom request és la paraula principal de la locució 'by one's own request'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"request|n",
+"request|v"
+]
+},
+"off and on|adv|intermitentment": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"as of late|adv|recentment ; últimament": {
+"amfitrio": "of late|adv",
+"motiu": "La locució 'as of late' és una variant de 'of late', que ja té entrada pròpia amb la mateixa traducció.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"late|adj",
+"late|adv",
+"of late|adv"
+]
+},
+"near the end|adv|a les acaballes": {
+"amfitrio": "end|n",
+"motiu": "El nom end és la paraula que dona sentit a 'near the end'; near és només una preposició/adverbi de lloc.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"end|adj",
+"end|ij",
+"end|n",
+"end|v",
+"near|adj",
+"near|adv",
+"near|prep",
+"near|v"
+]
+},
+"out of an abundance of caution|expr|com a mesura de precaució suplementària ; per si de cas": {
+"amfitrio": "caution|n",
+"motiu": "El nom caution és el nucli semàntic de la locució; abundance és també possible, però caution aporta el sentit de 'precaució'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"abundance|n",
+"caution|n",
+"caution|v",
+"out of|prep"
+]
+},
+"to the hilt|adv|a no poder més ; al màxim ; en extrem ; en grau extrem ; en grau superlatiu ; fins a no poder més": {
+"amfitrio": "hilt|n",
+"motiu": "El nom hilt és l'únic nom de la locució 'to the hilt'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hilt|n"
+]
+},
+"to the max|adv|a no poder més ; al màxim ; en extrem ; en grau extrem ; en grau superlatiu ; fins a no poder més": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"on a dime|adv|en molt poc temps ; en un ai ; en un dir ai ; en un moment ; en un no res ; en un tres i no res ; immediatament": {
+"amfitrio": "dime|n",
+"motiu": "El nom dime és el nucli de la locució 'on a dime'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dime|n"
+]
+},
+"with a grain of salt|adv|amb escepticisme ; amb prudència ; amb reserves ; cum grano salis": {
+"amfitrio": "grain|n",
+"motiu": "En 'with a grain of salt' el nom principal és grain; salt és complement del nucli.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"grain|n",
+"salt|n"
+]
+},
+"cum grano salis|adv|amb escepticisme ; amb prudència ; amb reserves ; cum grano salis": {
+"amfitrio": null,
+"motiu": "'cum' aquí és llatí i les entrades ofertes (semen, ejacular) no corresponen; cap és adequada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cum|n",
+"cum|v"
+]
+},
+"added to this|adv|a més ; a més a més ; a més d'això ; a sobre ; addicionalment ; d'altra banda ; d'escreix ; damunt ; demés ; endemés ; per afegiment ; també": {
+"amfitrio": "add|v",
+"motiu": "El verb 'add' dona sentit a 'added to this'; 'added' és una forma participial i l'entrada verbal és la base lèxica.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"added|adj",
+"add|v"
+]
+},
+"in flagrante delicto|adv|amb els pixats al ventre ; amb les mans a la pasta ; amb les mans al plat ; en flagrant delicte ; in fraganti": {
+"amfitrio": "in flagrante|adv",
+"motiu": "Aquesta entrada té exactament les mateixes traduccions i és l'amfitrió natural per a la variant llarga 'in flagrante delicto'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"in flagrante|adv"
+]
+},
+"en poques paraules|expr|en resum ; per dir-ho ras i curt ; resumint": {
+"amfitrio": null,
+"motiu": "Locució catalana; l'entrada 'en|n' (lletra n) no hi té cap relació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"en|n"
+]
+},
+"by the bucketload|adv|a cabassades ; a cabassos ; a dojo ; a dolls ; a grapats ; a manta ; a palades ; a poalades": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to the hilt|adv|completament ; fins al coll ; fins al mànec": {
+"amfitrio": "hilt|n",
+"motiu": "El nom hilt és l'únic nom de la locució 'to the hilt'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hilt|n"
+]
+},
+"to the hilt|adv|del tot": {
+"amfitrio": "hilt|n",
+"motiu": "La locució gira entorn del nom «hilt» (empunyadura); és l'única entrada possible i és la bona.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hilt|n"
+]
+},
+"to face long odds|expr|partir amb un gran desavantatge ; tenir les de perdre ; tenir poques probabilitats d'èxit ; tenir-ho molt difícil": {
+"amfitrio": "odds|pl_n",
+"motiu": "El nom que dona sentit a la locució és «odds» (probabilitats). «Face» és un verb força genèric, i «long odds» ja és una entrada de dues paraules.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"face|n",
+"face|v",
+"long odds|expr",
+"long|adj",
+"long|adv",
+"long|n",
+"long|v",
+"odds|pl_n",
+"odd|adj",
+"odd|n"
+]
+},
+"on the scrounge|adv|de gorra": {
+"amfitrio": "scrounge|v",
+"motiu": "«Scrounge» és la paraula amb contingut semàntic i l'única candidata; la locució en deriva el sentit de «de gorra».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"scrounge|v"
+]
+},
+"a good while|adv|una bona estona": {
+"amfitrio": "while|n",
+"motiu": "El nucli de la locució és el nom «while» (estona); «good» només el modifica.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"good|adj",
+"good|adv",
+"good|n",
+"good|pl_n",
+"while|conj",
+"while|n"
+]
+},
+"a little while|adv|poca estona": {
+"amfitrio": "while|n",
+"motiu": "El nucli és el nom «while» (estona). L'entrada «a little» és adverbial i no correspon a aquest sentit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"a little|adv",
+"little|adj",
+"little|adv",
+"little|det",
+"while|conj",
+"while|n"
+]
+},
+"a short while|adv|poca estona": {
+"amfitrio": "while|n",
+"motiu": "El nucli és el nom «while» (estona); «short» només el modifica.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"short|adj",
+"short|n",
+"while|conj",
+"while|n"
+]
+},
+"on and on|adv|cada dos per tres ; moltes vegades ; sense parar ; una vegada i una altra ; una volta i una altra": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"over and over again|adv|cada dos per tres ; moltes vegades ; sense parar ; una vegada i una altra ; una volta i una altra": {
+"amfitrio": "again|adv",
+"motiu": "«Over» no és entre les opcions. L'única paraula amb contingut que queda és «again», i la locució es pot posar sota «again».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"again|adv"
+]
+},
+"against my will|adv|en contra de la meua voluntat": {
+"amfitrio": "will|n",
+"motiu": "El nom «will» (voluntat) dona sentit a la locució; «against» és una preposició i, per tant, una paraula gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"against|adv",
+"against|prep",
+"will|n",
+"will|v"
+]
+},
+"against my will|adv|en contra de la meva voluntat": {
+"amfitrio": "will|n",
+"motiu": "El nom «will» (voluntat) dona sentit a la locució; «against» és una preposició i, per tant, una paraula gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"against|adv",
+"against|prep",
+"will|n",
+"will|v"
+]
+},
+"far and wide|adv|a tot arreu ; arreu ; arreu arreu ; pertot ; pertot arreu": {
+"amfitrio": "far|adv",
+"motiu": "La locució és adverbial i «far» n'és el primer element amb contingut; es posa sota «far» com a adverbi.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"far|adj",
+"far|adv",
+"wide|adj",
+"wide|adv"
+]
+},
+"far and near|adv|a tot arreu ; arreu ; arreu arreu ; pertot ; pertot arreu": {
+"amfitrio": "far|adv",
+"motiu": "La locució és adverbial i «far» n'és el primer element amb contingut; es posa sota «far» com a adverbi.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"far|adj",
+"far|adv",
+"near|adj",
+"near|adv",
+"near|prep",
+"near|v"
+]
+},
+"all the more|adv|molt més": {
+"amfitrio": "more|adv",
+"motiu": "«All the more» és una construcció comparativa i el nucli és l'adverbi «more»; «all the» és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"all the|det",
+"many|adj",
+"many|det",
+"many|pron",
+"mores|pl_n",
+"more|adv",
+"much|adv",
+"much|det"
+]
+},
+"all the while|adv|tota l'estona": {
+"amfitrio": "while|n",
+"motiu": "El nom 'while' dona sentit a la locució 'all the while'; la conjunció no hi correspon i 'all the' és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"all the|det",
+"while|conj",
+"while|n"
+]
+},
+"along the way|adv|sobre la marxa": {
+"amfitrio": "way|n",
+"motiu": "El nom 'way' és el nucli de 'along the way'; 'way|adv' és un altre sentit (molt).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"along|prep",
+"way|adv",
+"way|n"
+]
+},
+"along the way|adv|de pas ; de passada ; de retruc": {
+"amfitrio": "way|n",
+"motiu": "El nom 'way' és el nucli de la locució, amb el sentit de 'de pas'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"along|prep",
+"way|adv",
+"way|n"
+]
+},
+"along the way|adv|durant aquest temps ; en el curs d'aquest temps": {
+"amfitrio": "way|n",
+"motiu": "El nom 'way' és el nucli de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"along|prep",
+"way|adv",
+"way|n"
+]
+},
+"along the way|adv|de mica en mica ; progressivament": {
+"amfitrio": "way|n",
+"motiu": "El nom 'way' és el nucli de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"along|prep",
+"way|adv",
+"way|n"
+]
+},
+"also known as|adv|altrament dit ; també anomenat ; també conegut com a ; àlies": {
+"amfitrio": "know|v",
+"motiu": "La locució és 'known as', del verb 'know'; 'also' és només un adverbi gramatical i 'known' és una forma derivada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"also|adv",
+"known|adj",
+"know|v"
+]
+},
+"and so on|adv|etc. ; etcètera ; i així anar seguint ; i tot això ; o el que sigui": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"and all that|adv|etc. ; etcètera ; i així anar seguint ; i tot això ; o el que sigui": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"any moment now|adv|en qualsevol moment": {
+"amfitrio": "moment|n",
+"motiu": "El nom 'moment' és el nucli de 'any moment now'; 'now' és un adverbi deíctic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"moment|n",
+"now|adv"
+]
+},
+"any time now|adv|en qualsevol moment": {
+"amfitrio": "time|n",
+"motiu": "El nom 'time' és el nucli de 'any time now'; el verb 'time' no hi correspon.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"now|adv",
+"time|n",
+"time|v"
+]
+},
+"as ... as|expr|tan ... com": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"as a favor|adv|com a favor": {
+"amfitrio": "favor|n",
+"motiu": "El nom 'favor' és el nucli de 'as a favor'; 'as a' és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as a|prep",
+"favor|n",
+"favor|v"
+]
+},
+"as for that|adv|quant a això": {
+"amfitrio": "as for|prep",
+"motiu": "L'única entrada possible és 'as for', que conté la locució 'as for that' i és la que li dona sentit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as for|prep"
+]
+},
+"as it turned out|adv|com es va veure ; tal com va anar": {
+"amfitrio": "turn|v",
+"motiu": "La locució conté el verb 'turn out' (resultar), que és la paraula amb contingut; el nom 'turn' no hi encaixa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"turn|n",
+"turn|v"
+]
+},
+"as it were|adv|com si diguéssim ; diguem-ne ; per dir-ho així ; per dir-ho d'alguna manera": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible proposada.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"at all hours|adv|a tota hora ; a totes hores": {
+"amfitrio": "hour|n",
+"motiu": "El nom 'hour' és la paraula principal que dona sentit a 'at all hours'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"at all|adv",
+"hour|n"
+]
+},
+"at the slightless|adv|a la mínima": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible proposada.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"be that as it may|adv|sigui com sigui ; sigui com vulgui": {
+"amfitrio": null,
+"motiu": "Cap de les entrades possibles no és clarament adequada: 'may' és un verb modal i 'May' és el mes, que no té relació amb la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"May|n",
+"may|v"
+]
+},
+"with your eyes closed|adv|a ulls clucs": {
+"amfitrio": "eye|n",
+"motiu": "El nom 'eye' és el nucli de la locució 'with your eyes closed'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"closed|adj",
+"close|adj",
+"close|adv",
+"close|n",
+"close|v",
+"eye|n",
+"eye|v"
+]
+},
+"with your eyes shut|adv|a ulls clucs": {
+"amfitrio": "eye|n",
+"motiu": "El nom 'eye' és el nucli de la locució 'with your eyes shut'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"eye|n",
+"eye|v",
+"shut|adj",
+"shut|v"
+]
+},
+"by and by|adv|al cap d'una estona": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible proposada.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"by the day|adv|al dia": {
+"amfitrio": "day|n",
+"motiu": "El nom 'day' és el nucli de 'by the day'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"day|n"
+]
+},
+"by the skin of someone's teeth|adv|pels pèls": {
+"amfitrio": "skin|n",
+"motiu": "El nom 'skin' és el nucli de 'by the skin of one's teeth'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"skin|n",
+"skin|v"
+]
+},
+"by the wayside|adv|a la cuneta": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible proposada.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"day in and day out|adv|cada dia ; dia rere dia": {
+"amfitrio": "day|n",
+"motiu": "El nom 'day' és el nucli de la locució 'day in and day out'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"day|n"
+]
+},
+"ex aequo et bono|adv|ex aequo et bono": {
+"amfitrio": "ex aequo|adv",
+"motiu": "Locució llatina que conté 'ex aequo' com a part inicial; l'entrada 'ex aequo' és la més propera i té sentit jurídic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ex aequo|adv",
+"ex|n"
+]
+},
+"far back in the past|adv|en altre temps ; fa molt de temps ; molt de temps enrere": {
+"amfitrio": "past|n",
+"motiu": "'The past' és el nucli semàntic de la locució (temps passat); 'far back in the past' s'ubica sota el nom 'past'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"back|adj",
+"back|adv",
+"back|n",
+"back|v",
+"far|adj",
+"far|adv",
+"pass|n",
+"pass|v",
+"past|adj",
+"past|adv",
+"past|n",
+"past|prep"
+]
+},
+"for all that|adv|això no obstant ; no obstant això ; tot i això": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible proposada.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"for quite a while|expr|durant bastant temps ; durant molt de temps": {
+"amfitrio": "while|n",
+"motiu": "El nom 'while' dona sentit a 'for quite a while' (durant una estona).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"a while|adv",
+"quite|adv",
+"while|conj",
+"while|n"
+]
+},
+"for quite a while|expr|des de fa força temps ; des de fa molt de temps": {
+"amfitrio": "while|n",
+"motiu": "El nom 'while' dona sentit a la locució temporal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"a while|adv",
+"quite|adv",
+"while|conj",
+"while|n"
+]
+},
+"for quite a while|expr|fer força temps ; fer molt de temps": {
+"amfitrio": "while|n",
+"motiu": "El nom 'while' és el nucli de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"a while|adv",
+"quite|adv",
+"while|conj",
+"while|n"
+]
+},
+"for quite a while|expr|molta estona ; una bona estona": {
+"amfitrio": "while|n",
+"motiu": "El nom 'while' és el nucli de la locució (una bona estona).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"a while|adv",
+"quite|adv",
+"while|conj",
+"while|n"
+]
+},
+"from A to B|adv|de la A a la B": {
+"amfitrio": null,
+"motiu": "Les entrades 'B' i 'b' són lletres i no s'adeqüen com a amfitrió d'aquesta locució 'from A to B'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"B|n",
+"b|n"
+]
+},
+"from A to Z|adv|de la A a la Z": {
+"amfitrio": "z|n",
+"motiu": "'From A to Z' es col·loca sota la lletra Z, l'única entrada nominal disponible.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"z|n"
+]
+},
+"to and fro|adv|ençà i enllà": {
+"amfitrio": null,
+"motiu": "L'entrada 'and fro|v' no és adequada per a 'to and fro', que és una locució adverbial, no un verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"and fro|v"
+]
+},
+"if it be so|adv|si fos el cas": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"so and so|adv|així i aixà": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"in all honesty|adv|amb tota honestedat": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"in all perpetuity|adv|a perpetuïtat": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"in its entirety|adv|del tot": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"in the generality|adv|en general": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"less than ever|adv|menys que mai": {
+"amfitrio": "ever|adv",
+"motiu": "'Ever' és la paraula amb contingut de 'less than ever'; 'less' i 'than' són gramaticals.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ever|adv",
+"less than|expr",
+"less|adj",
+"less|adv"
+]
+},
+"more than enough|adv|de sobres ; prou i massa": {
+"amfitrio": "enough|adv",
+"motiu": "'Enough' és el nucli de 'more than enough'; en la locució funciona com a adverbi/quantificador (de sobres).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"enough|adj",
+"enough|adv",
+"enough|ij",
+"enough|pron",
+"many|adj",
+"many|det",
+"many|pron",
+"more than|expr",
+"mores|pl_n",
+"more|adv",
+"much|adv",
+"much|det"
+]
+},
+"more than ever|adv|més que mai": {
+"amfitrio": "ever|adv",
+"motiu": "'Ever' és la paraula amb contingut de 'more than ever'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ever|adv",
+"many|adj",
+"many|det",
+"many|pron",
+"more than|expr",
+"mores|pl_n",
+"more|adv",
+"much|adv",
+"much|det"
+]
+},
+"per alguna raó|adv|per la raó que sigui": {
+"amfitrio": null,
+"motiu": "L'única entrada és 'per', una preposició (paraula gramatical); la paraula amb sentit seria 'raó', que no hi és.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"per|prep"
+]
+},
+"now more than ever|adv|ara més que mai": {
+"amfitrio": "ever|adv",
+"motiu": "'Now more than ever' es relaciona amb 'ever', que és el nucli de 'more than ever'; 'now' sol ser massa gramatical/deíctic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ever|adv",
+"many|adj",
+"many|det",
+"many|pron",
+"more than|expr",
+"mores|pl_n",
+"more|adv",
+"much|adv",
+"much|det",
+"now|adv"
+]
+},
+"on the record|adv|en públic ; públicament": {
+"amfitrio": "record|n",
+"motiu": "El nom 'record' (registre, acta) dona sentit a la locució 'on the record'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"record|adj",
+"record|n",
+"record|v"
+]
+},
+"on the record|adv|per a publicar": {
+"amfitrio": "record|n",
+"motiu": "El nom 'record' és el nucli de la locució 'on the record'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"record|adj",
+"record|n",
+"record|v"
+]
+},
+"on the record|adv|de manera oficial ; oficialment": {
+"amfitrio": "record|n",
+"motiu": "El nom 'record' és el nucli de la locució 'on the record'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"record|adj",
+"record|n",
+"record|v"
+]
+},
+"on the record|adv|en actes ; que consta en acta ; registrat": {
+"amfitrio": "record|n",
+"motiu": "El nom 'record' (acta, registre) és el nucli de 'on the record'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"record|adj",
+"record|n",
+"record|v"
+]
+},
+"on the never-never|adv|a terminis": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"on the up and up|adv|millorant": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"on the warpath|adv|en peu de guerra": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"out of earshot|adv|fora de l'abast de l'orella": {
+"amfitrio": null,
+"motiu": "L'única entrada és 'out of', una preposició gramatical; l'amfitrió adequat seria 'earshot', que no hi és.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"out of|prep"
+]
+},
+"out of favor|adv|en desgràcia": {
+"amfitrio": "favor|n",
+"motiu": "El nom 'favor' és la paraula amb contingut de 'out of favor'; 'out of' és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"favor|n",
+"favor|v",
+"out of|prep"
+]
+},
+"as of this moment|adv|ara mateix": {
+"amfitrio": "moment|n",
+"motiu": "El nom 'moment' és l'únic nucli lèxic de 'as of this moment'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"moment|n"
+]
+},
+"as of today|expr|avui dia ; el dia d'avui": {
+"amfitrio": "today|adv",
+"motiu": "'Today' és la paraula amb contingut de 'as of today'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"today|adv"
+]
+},
+"as of today|expr|fins ara ; fins avui": {
+"amfitrio": "today|adv",
+"motiu": "'Today' és la paraula amb contingut de 'as of today'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"today|adv"
+]
+},
+"as of today|expr|a partir d'avui": {
+"amfitrio": "today|adv",
+"motiu": "'Today' és la paraula amb contingut de 'as of today'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"today|adv"
+]
+},
+"on one's feet|adv|dempeus ; dret ; en peus": {
+"amfitrio": "foot|n",
+"motiu": "La locució 'on one's feet' té com a paraula nuclear el nom 'foot' (feet n'és el plural).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"foot|n"
+]
+},
+"there and then|adv|de seguida": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada candidata a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to and fro|adv|amunt i avall ; d'ací d'allà ; d'un costat a l'altre ; d'una banda a l'altra ; ençà i enllà": {
+"amfitrio": "and fro|v",
+"motiu": "L'entrada 'and fro' és un artefacte i no és una paraula real; l'amfitrió adequat seria 'fro', que no hi és.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"and fro|v"
+]
+},
+"to the north-east|adv|cap al nord-est": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada candidata a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to the north-west|adv|cap al nord-oest": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada candidata a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to the south-east|adv|cap al sud-est": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada candidata a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to the south-west|adv|cap al sud-oest": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada candidata a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"against the current|expr|a contracorrent ; contra corrent": {
+"amfitrio": "current|n",
+"motiu": "En 'against the current' el nom 'current' (corrent) dona sentit a la locució; 'against' és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"against|adv",
+"against|prep",
+"current|adj",
+"current|n"
+]
+},
+"against the tide|expr|a contracorrent ; contra corrent": {
+"amfitrio": "tide|n",
+"motiu": "En 'against the tide' el nom 'tide' (corrent, marea) és el nucli de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"against|adv",
+"against|prep",
+"tide|n"
+]
+},
+"against the grain|expr|a contracorrent ; contra corrent": {
+"amfitrio": "grain|n",
+"motiu": "En 'against the grain' el nom 'grain' (fibra, veta) és el nucli de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"against|adv",
+"against|prep",
+"grain|n"
+]
+},
+"against the current|expr|contra corrent": {
+"amfitrio": "current|n",
+"motiu": "El nom 'current' (corrent d'aigua) és el que dona sentit a la locució; 'against' és una paraula gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"against|adv",
+"against|prep",
+"current|adj",
+"current|n"
+]
+},
+"with a lisp|adv|papissot": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada candidata a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"with flying colors|adv|airosament ; brillantment": {
+"amfitrio": "color|n",
+"motiu": "'With flying colors' és una locució sobre els colors (bandera); el nom principal és color, i 'colors' ja hi té sentit en aquesta forma plural.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"colors|pl_n",
+"color|n",
+"color|v",
+"flying|adj",
+"flying|n",
+"fly|adj",
+"fly|n",
+"fly|v"
+]
+},
+"without being punished|adv|impunement": {
+"amfitrio": "punish|v",
+"motiu": "La paraula que dona sentit a la locució és el verb 'punish'; 'without' i 'be' són gramaticals o lleugers.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"being|n",
+"be|v",
+"punish|v",
+"without|prep"
+]
+},
+"between Scylla and Charybdis|expr|entre Escil·la i Caribdis ; entre dos focs ; entre l'enclusa i el martell ; entre l'espasa i la paret ; entre les banyes d'un toro": {
+"amfitrio": null,
+"motiu": "Les entrades 'between' són paraules gramaticals; l'amfitrió adequat seria 'Scylla' o 'Charybdis', que no hi són.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"between|adv",
+"between|prep"
+]
+},
+"not at all|adv|en absolut ; gens ; ni de bon tros": {
+"amfitrio": "at all|adv",
+"motiu": "L'única entrada possible és 'at all', que conté la locució i en dona el sentit ('gens', 'en absolut').",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"at all|adv"
+]
+},
+"later in the season|adv|més entrada l'estació": {
+"amfitrio": "season|n",
+"motiu": "El nom 'season' és el nucli semàntic de la locució; 'later' és només un modificador temporal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"later|adj",
+"later|adv",
+"later|ij",
+"season|n",
+"season|v"
+]
+},
+"in the days of old|adv|antigament": {
+"amfitrio": "day|n",
+"motiu": "El nom 'day' (plural 'days') és el nom principal de la locució; 'of old' és una altra locució més curta i 'old' és adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"day|n",
+"of old|adv",
+"old|adj"
+]
+},
+"on the other hand|adv|contràriament ; per contra": {
+"amfitrio": "hand|n",
+"motiu": "'On the other hand' és una locució clàssica que s'ubica sota el nom 'hand' (mà, banda).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hand|n",
+"hand|v",
+"other|adj",
+"other|det",
+"the other|pron"
+]
+},
+"so as to|conj|a fi de ; a fi que ; de manera que ; per tal de ; per tal que ; perquè": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada candidata a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"according to whether|conj|segons que": {
+"amfitrio": "according to|prep",
+"motiu": "La locució conjuntiva 'according to whether' deriva de 'according to', que és l'entrada més adequada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"according to|prep",
+"accord|n",
+"accord|v",
+"whether|conj"
+]
+},
+"both ... and|conj|així com ; i ; més ; tant ... com": {
+"amfitrio": "both|pron",
+"motiu": "Locució correlativa 'both ... and'; l'entrada 'both' és l'única paraula amb contingut, i com a conjunció correlativa s'ubica sota 'both'. Triem el pronom com a forma no determinant.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"both|det",
+"both|pron"
+]
+},
+"either ... or|conj|o ; o ... o ; o bé": {
+"amfitrio": "either|adv",
+"motiu": "La construcció correlativa 'either ... or' s'ubica sota 'either'; l'adverbi és la categoria més propera a l'ús conjuntiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"either|adv",
+"either|det",
+"either|pron"
+]
+},
+"a shitload of|det|un munt de ; una pila de": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"any and all|det|tots els ; tots i cada un dels": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"most of the|det|la majoria de": {
+"amfitrio": "most|det",
+"motiu": "'Most of the' és una construcció de determinant quantificador; l'entrada 'most|det' ('la majoria de') és la que correspon.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"most|adv",
+"most|det",
+"most|pron"
+]
+},
+"in layman's terms|expr|amb paraules entenedores ; d'una manera entenedora": {
+"amfitrio": "term|n",
+"motiu": "'In layman's terms' es defineix sota el nom 'term' (en el sentit d'expressió o manera de dir); 'terms' és el plural.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"terms|pl_n",
+"term|n",
+"term|v"
+]
+},
+"the early bird gets the worm|expr|qui matina fa farina": {
+"amfitrio": "bird|n",
+"motiu": "El proverbi 'the early bird gets the worm' se sol col·locar a 'bird', el subjecte principal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bird|n",
+"early|adj",
+"early|adv",
+"get|v",
+"worm|n",
+"worm|v"
+]
+},
+"to make the grade|expr|aprovar ; complir els requisits ; donar la talla ; estar a l'altura ; sortir-se'n ; superar la prova": {
+"amfitrio": "grade|n",
+"motiu": "'Make the grade' es posa sota el nom 'grade' (nivell, nota), ja que 'make' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"grade|n",
+"grade|v",
+"make|n",
+"make|v"
+]
+},
+"to make the grade|expr|fer peça": {
+"amfitrio": "grade|n",
+"motiu": "'Make the grade' es posa sota el nom 'grade'; 'make' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"grade|n",
+"grade|v",
+"make|n",
+"make|v"
+]
+},
+"to fill the bill|expr|fer peça": {
+"amfitrio": "bill|n",
+"motiu": "'fill the bill' és una locució en què el nom 'bill' dona sentit a l'expressió; 'fill' és el verb i no és el nucli.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bill|n",
+"bill|v",
+"fill|n",
+"fill|v"
+]
+},
+"to force someone up against a precipice edge|expr|posar algú entre l'espasa i la paret": {
+"amfitrio": "precipice|n",
+"motiu": "El nom concret 'precipice' és el que dona sentit a la locució; 'force' és un verb genèric i 'edge' forma part de la descripció.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"against|adv",
+"against|prep",
+"edge|n",
+"edge|v",
+"force|n",
+"force|v",
+"precipice|n"
+]
+},
+"to be up against the wall|expr|estar entre l'espasa i la paret ; tenir-ho malament": {
+"amfitrio": "wall|n",
+"motiu": "'Up against the wall' gira al voltant del nom 'wall'; 'be' és un verb lleuger i 'against' és una paraula gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"against|adv",
+"against|prep",
+"wall|n",
+"wall|v"
+]
+},
+"to have someone over a barrel|expr|posar algú entre l'espasa i la paret ; tenir algú a les mans": {
+"amfitrio": "barrel|n",
+"motiu": "El nom 'barrel' dona sentit a la locució 'have someone over a barrel'; 'have' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"barrel|n",
+"have|n",
+"have|v"
+]
+},
+"to have someone in one's hands|expr|posar algú entre l'espasa i la paret ; tenir algú a les mans": {
+"amfitrio": "hand|n",
+"motiu": "La locució gira al voltant de 'hands' (les mans); la forma base nominal és 'hand'; 'have' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hands|pl_n",
+"hand|n",
+"hand|v",
+"have|n",
+"have|v"
+]
+},
+"to be in a tight spot|expr|estar en una situació incòmoda ; estar entre l'espasa i la paret": {
+"amfitrio": "tight spot|n",
+"motiu": "Hi ha una entrada pròpia 'tight spot' amb sentit equivalent (situació difícil), que és el nucli de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"spot|n",
+"spot|v",
+"tight spot|n",
+"tight|adj",
+"tight|adv"
+]
+},
+"to be at one's wits' end|expr|estar desesperat ; estar en un destret ; estar entre l'espasa i la paret ; estar fora de si": {
+"amfitrio": "end|n",
+"motiu": "'Wits' end' és la base de la locució i 'wit' no apareix com a opció; 'end' és el nom que dona el sentit de límit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"end|adj",
+"end|ij",
+"end|n",
+"end|v"
+]
+},
+"to have no choice|expr|inexorablement ; no poder dir que no ; no poder evitar ; no poder no fer-ho ; no tenir alternativa": {
+"amfitrio": "choice|n",
+"motiu": "El nom 'choice' dona sentit a 'have no choice'; 'have' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"choice|n",
+"have|n",
+"have|v"
+]
+},
+"to preach to the choir|expr|predicar als convençuts": {
+"amfitrio": "choir|n",
+"motiu": "El nom 'choir' és el nucli figuratiu de la locució 'preach to the choir'; 'preach' és possible però el nom és més específic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"choir|n",
+"preach|v"
+]
+},
+"into the sunlight|expr|a ple sol": {
+"amfitrio": "sunlight|n",
+"motiu": "L'únic nom disponible i que dona sentit a la locució és 'sunlight'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sunlight|n"
+]
+},
+"into the sun|expr|a ple sol": {
+"amfitrio": "sun|n",
+"motiu": "El nom comú 'sun' dona sentit a la locució; 'Sun' amb majúscula és el astre com a nom propi.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Sun|n",
+"sun|n"
+]
+},
+"in the bright sunlight|expr|a ple sol": {
+"amfitrio": "sunlight|n",
+"motiu": "El nom 'sunlight' és el nucli de la locució; 'bright' és només un modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bright|adj",
+"sunlight|n"
+]
+},
+"in the broad daylight|expr|a la claror del dia ; a ple dia": {
+"amfitrio": "daylight|n",
+"motiu": "El nom principal que dona sentit a la locució és «daylight»; «broad» és només un modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"broad|adj",
+"broad|n",
+"daylight|n"
+]
+},
+"lather, rinse, repeat|expr|ensabonar, esbandir i repetir ; i tornem-hi ; repetir el procés una vegada i una altra": {
+"amfitrio": "lather|n",
+"motiu": "No hi ha cap entrada clarament bona, però «lather» és el primer element i el nom de la fórmula; entre les possibles és la més representativa. Tot i això, la locució és una fórmula amb verbs, i «lather» només hi existeix com a nom en el diccionari.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"lather|n",
+"repeat|adj",
+"repeat|n",
+"repeat|v",
+"rinse|n",
+"rinse|v"
+]
+},
+"under the aegis of|expr|sota els auspicis de ; sota l'ègida de ; sota la protecció de": {
+"amfitrio": "aegis|n",
+"motiu": "El nom que dona sentit a la locució és «aegis» (ègida).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"aegis|n"
+]
+},
+"under the auspices of|expr|sota els auspicis de ; sota l'ègida de ; sota la protecció de": {
+"amfitrio": "auspice|n",
+"motiu": "El nom auspice és la paraula que dona sentit a la locució «under the auspices of».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"auspice|n"
+]
+},
+"under the guidance of|expr|sota la batuta de": {
+"amfitrio": "guidance|n",
+"motiu": "El nom principal de la locució és «guidance».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"guidance|n"
+]
+},
+"under the guise of|expr|disfressat ; sota la forma de": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista (guise no hi és).",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to get one's jollies|expr|divertir-se ; gaudir ; passar-s'ho teta ; xalar": {
+"amfitrio": "jolly|adj",
+"motiu": "«Jollies» deriva de jolly, i get és un verb lleuger; l'única entrada amb sentit és jolly. Tanmateix, «jolly» com a nom no hi és, i l'adjectiu és l'opció més propera.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"get|v",
+"jolly|adj",
+"jolly|adv"
+]
+},
+"to be off on one's jollies|expr|anar-se'n de vacances": {
+"amfitrio": "jolly|adj",
+"motiu": "La paraula amb contingut és «jollies», lligada a jolly; l'adjectiu és l'opció més propera.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"jolly|adj",
+"jolly|adv"
+]
+},
+"to make the papers|expr|sortir als diaris ; tenir ressò en els mitjans de comunicació ; tenir ressò mediàtic": {
+"amfitrio": "paper|n",
+"motiu": "«Papers» aquí fa referència als diaris; l'entrada «paper|n» inclou el sentit de diari i és el nom que dona sentit a la locució, mentre que «make» és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"make|n",
+"make|v",
+"papers|pl_n",
+"paper|n"
+]
+},
+"to do one's best|expr|fer el possible": {
+"amfitrio": "best|n",
+"motiu": "«Do one's best» s'ubica a «best» com a nom (el millor d'un mateix); «do» és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"best|adj",
+"best|adv",
+"best|n",
+"best|v",
+"do|n",
+"do|v"
+]
+},
+"to look one's best|expr|anar ben mudat ; fer goig ; mudar-se": {
+"amfitrio": "best|adv",
+"motiu": "En «look one's best» el sentit el dona «best» (com a adverbi/nom). Entre les opcions, «best|n» és la que correspon a «one's best»: el millor aspecte d'un mateix.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"best|adj",
+"best|adv",
+"best|n",
+"best|v",
+"look|n",
+"look|v"
+]
+},
+"to hold one's breath|expr|aguantar la respiració ; contenir l'alè ; contenir la respiració": {
+"amfitrio": "breath|n",
+"motiu": "El nom «breath» dona sentit a la locució; «hold» és un verb gairebé lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"breath|n",
+"hold|ij",
+"hold|n",
+"hold|v"
+]
+},
+"not hold one's breath|expr|esperar assegut ; no fer-se il·lusions ; no fiar-se'n": {
+"amfitrio": "breath|n",
+"motiu": "El nom «breath» dona sentit a la locució negativa «not hold one's breath».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"breath|n",
+"hold|ij",
+"hold|n",
+"hold|v"
+]
+},
+"in the eyes of the law|expr|a dreta llei ; davant la llei": {
+"amfitrio": "law|n",
+"motiu": "La locució expressa un concepte jurídic: «davant la llei». El nom clau és «law».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"eye|n",
+"eye|v",
+"law|n"
+]
+},
+"in the face of everything|expr|a peu i a cavall ; contra vent i marea ; obstinadament": {
+"amfitrio": "face|n",
+"motiu": "«In the face of» té «face» com a nom principal; «everything» és un pronom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"everything|pron",
+"face|n",
+"face|v"
+]
+},
+"a thought of|expr|un pensament de": {
+"amfitrio": "thought|n",
+"motiu": "«Thought» és el nom que dona sentit a la locució «a thought of».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"think|v",
+"thought|n"
+]
+},
+"a thought of|expr|un pèl de ; una mica de": {
+"amfitrio": "thought|n",
+"motiu": "«a thought of» significa 'una mica de'; el nom thought és el que dona sentit a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"think|v",
+"thought|n"
+]
+},
+"with awareness of|expr|tenint present": {
+"amfitrio": "awareness|n",
+"motiu": "El nom awareness és l'únic candidat i dona sentit a la locució «with awareness of».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"awareness|n"
+]
+},
+"off in the wilds|expr|a l'altra punta de món ; a la quinta forca ; lluny de tot arreu": {
+"amfitrio": "wild|n",
+"motiu": "«The wilds» és l'ús nominal de wild (llocs salvatges i remots).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"wild|adj",
+"wild|n"
+]
+},
+"off the shores|expr|davant de la costa ; davant del litoral": {
+"amfitrio": "shore|n",
+"motiu": "El nom principal de la locució és shores (costa), en ús nominal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shore|n",
+"shore|v"
+]
+},
+"might makes right|expr|la llei del més fort": {
+"amfitrio": "might|n",
+"motiu": "«Might makes right» és un proverbi on el nom principal és might (força, poder); make és un verb lleuger i right és el complement.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"make|n",
+"make|v",
+"might|n",
+"might|v",
+"right|adj",
+"right|adv",
+"right|n",
+"right|v"
+]
+},
+"being understood that|expr|amb el benentès que": {
+"amfitrio": null,
+"motiu": "Locució gramatical sense paraula clau clara; be és lleuger i understood/being no hi aporten un host adequat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"being|n",
+"be|v",
+"understand|v",
+"understood|adj"
+]
+},
+"on the understanding that|expr|amb el benentès que": {
+"amfitrio": "understanding|n",
+"motiu": "A «on the understanding that» el nom understanding aporta el sentit de 'benentès'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"understanding|adj",
+"understanding|n",
+"understand|v"
+]
+},
+"wouldn't hear of|expr|no voler ni sentir-ho ; no voler ni sentir-ne parlar": {
+"amfitrio": "hear of|v",
+"motiu": "«Wouldn't hear of» conté el verb composte hear of, que dona el sentit de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hear of|v",
+"hear|v"
+]
+},
+"to be a card|expr|ser un cas": {
+"amfitrio": "card|n",
+"motiu": "A «to be a card» el nom card ('un cas', persona original) dona sentit a la locució; be és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"card|n",
+"card|v"
+]
+},
+"to land in one's lap|expr|caure del cel ; caure dels núvols": {
+"amfitrio": "lap|n",
+"motiu": "A «land in one's lap» el nom lap (falda) és el nucli de la imatge idiomàtica.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"land|adj",
+"land|n",
+"land|v",
+"lap|n",
+"lap|v"
+]
+},
+"not give a damn|expr|donar-se'n tant ; importar un rave": {
+"amfitrio": "damn|n",
+"motiu": "A «not give a damn» el nom damn ('un rave') dona sentit a la locució; give és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"damn|adj",
+"damn|adv",
+"damn|ij",
+"damn|n",
+"give|v"
+]
+},
+"not give a hoot|expr|donar-se'n tant ; importar un rave": {
+"amfitrio": "hoot|n",
+"motiu": "A «not give a hoot» el nom hoot ('un rave') dona sentit a la locució; give és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"give|v",
+"hoot|n",
+"hoot|v"
+]
+},
+"not give a hang|expr|donar-se'n tant ; importar un rave": {
+"amfitrio": "hang|n",
+"motiu": "A «not give a hang» el nom hang (destresa; ací part de la locució amb valor de 'rave') és el nucli, i give és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"give|v",
+"hang|n",
+"hang|v"
+]
+},
+"to be a dab hand at|expr|tenir la mà trencada en ; tenir per la mà ; tenir traça en": {
+"amfitrio": "dab|n",
+"motiu": "A «a dab hand at», dab és la paraula que dona sentit a la locució (dab hand = expert); be és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dab|n",
+"hand|n",
+"hand|v"
+]
+},
+"let him take his own medicine|expr|ja s'ho trobarà": {
+"amfitrio": "medicine|n",
+"motiu": "A «let him take his own medicine» el nom medicine és el nucli de la locució; let i take són verbs lleugers.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"let|n",
+"let|v",
+"medicine|n",
+"take|n",
+"take|v"
+]
+},
+"lest we forget|expr|contra l'oblit": {
+"amfitrio": "forget|v",
+"motiu": "El verb 'forget' és la paraula que dona sentit a la locució; 'lest' és una conjunció gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"forget|v",
+"lest|conj"
+]
+},
+"to fall to the ground|expr|fracassar": {
+"amfitrio": "ground|n",
+"motiu": "'Fall to the ground' és una locució amb el nom 'ground', que és el nucli semàntic; 'fall' és un verb massa general.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fall|adj",
+"fall|n",
+"fall|v",
+"grind|n",
+"grind|v",
+"ground|n",
+"ground|v"
+]
+},
+"to fall under suspicion|expr|convertir-se en sospitós": {
+"amfitrio": "suspicion|n",
+"motiu": "El nom 'suspicion' dona sentit a la locució 'fall under suspicion'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fall|adj",
+"fall|n",
+"fall|v",
+"suspicion|n",
+"under suspicion|adv"
+]
+},
+"to fancy oneself the cock of the walk|expr|creure's qui sap què": {
+"amfitrio": "cock|n",
+"motiu": "La part idiomàtica és 'the cock of the walk'; el nom principal és 'cock'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cock|n",
+"cock|v",
+"fancy|adj",
+"fancy|n",
+"fancy|v",
+"walk|n",
+"walk|v"
+]
+},
+"to fan the flames|expr|atiar el foc": {
+"amfitrio": "flame|n",
+"motiu": "El nom 'flame' és el nucli de la locució 'fan the flames'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fan|n",
+"fan|v",
+"flame|n"
+]
+},
+"let's hope for the best|expr|Déu hi faci més que nosaltres ; que sigui el que Déu vulgui ; tant de bo vagi bé ; vejam com anirà": {
+"amfitrio": "best|n",
+"motiu": "A 'hope for the best' el nom 'best' és el nucli idiomàtic; 'hope' també podria ser, però 'best' és el nom i dona el sentit específic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"best|adj",
+"best|adv",
+"best|n",
+"best|v",
+"hope|n",
+"hope|v"
+]
+},
+"to hope for the best|expr|confiar que tot vagi bé ; esperar que tot surti bé": {
+"amfitrio": "best|n",
+"motiu": "A 'hope for the best' el nom 'best' és el nucli idiomàtic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"best|adj",
+"best|adv",
+"best|n",
+"best|v",
+"hope|n",
+"hope|v"
+]
+},
+"to be high time|expr|ja ser hora": {
+"amfitrio": "time|n",
+"motiu": "A 'high time' el nom principal és 'time'; 'be' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"high|adj",
+"high|adv",
+"high|n",
+"time|n",
+"time|v"
+]
+},
+"all that glitters is not gold|expr|no és or tot el que lluu": {
+"amfitrio": "glitter|v",
+"motiu": "El proverbi gira entorn del verb 'glitter', mentre que 'gold' és l'oposat; 'glitter' és el que dona sentit a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"glitter|n",
+"glitter|v",
+"gold|adj",
+"gold|n"
+]
+},
+"I'm beyond caring|expr|alabat siga Déu ; i què? ; m'és igual ; m'és indiferent ; se me'n fot ; tant me fa ; tant se me'n dona": {
+"amfitrio": "care|v",
+"motiu": "'Beyond caring' ve del verb 'care', que és el nucli semàntic de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"beyond|adv",
+"beyond|prep",
+"care|n",
+"care|v",
+"caring|adj",
+"caring|n"
+]
+},
+"to be in a muddle|expr|estar alterat ; estar torbat ; estar trastornat": {
+"amfitrio": "muddle|n",
+"motiu": "El nom 'muddle' és el nucli de 'be in a muddle'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"muddle|n",
+"muddle|v"
+]
+},
+"all this way|expr|des de molt lluny ; des de tan lluny": {
+"amfitrio": "way|n",
+"motiu": "El nom 'way' és el nucli de 'all this way' (distància recorreguda).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"this way|adv",
+"way|adv",
+"way|n"
+]
+},
+"to spray and pray|expr|disparar a tort i a dret i esperar encertar-la ; provar-ho tot a veure si sona la flauta": {
+"amfitrio": "spray|v",
+"motiu": "El verb 'spray' dona el sentit de disparar o escampar a l'engròs; 'pray' hi és complementari. Es posa dins 'spray' com a verb principal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pray|v",
+"spray|n",
+"spray|v"
+]
+},
+"it's a small world|expr|el món és ben petit ; el món és un mocador": {
+"amfitrio": "world|n",
+"motiu": "El nom 'world' és el que dona sentit a la locució ('el món és un mocador'); 'small' és només l'adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"small|adj",
+"world|n"
+]
+},
+"it's a snap|expr|això és bufar i fer ampolles": {
+"amfitrio": "snap|n",
+"motiu": "'It's a snap' usa 'snap' com a nom (cosa fàcil), no com a verb ni adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"snap|adj",
+"snap|n",
+"snap|v"
+]
+},
+"to turn the tables on someone|expr|pagar algú amb la mateixa moneda ; pagar algú amb la moneda que es mereix ; replicar ; tornar la pilota a algú": {
+"amfitrio": "table|n",
+"motiu": "El nom 'tables' és la paraula amb contingut de la locució; 'turn' és un verb semi-lleuger i la locució s'ubica a 'table'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"table|n",
+"table|v",
+"turn|n",
+"turn|v"
+]
+},
+"out of alignment|expr|sense alinear": {
+"amfitrio": "alignment|n",
+"motiu": "El nom 'alignment' dona el sentit; 'out of' és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"alignment|n",
+"out of|prep"
+]
+},
+"to circle the wagons|expr|fer pinya ; tancar files": {
+"amfitrio": "wagon|n",
+"motiu": "El nom 'wagon' és el nucli de la locució 'circle the wagons'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"circle|n",
+"circle|v",
+"wagon|n"
+]
+},
+"to circle the wagons|expr|enrocar-se ; posar-se a la defensiva ; posar-se en guàrdia": {
+"amfitrio": "wagon|n",
+"motiu": "El nom 'wagon' és el nucli de la locució, també en sentit figurat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"circle|n",
+"circle|v",
+"wagon|n"
+]
+},
+"to circle the wagons|expr|posar els carros en cercle": {
+"amfitrio": "wagon|n",
+"motiu": "El nom 'wagon' és el nucli de la locució, també en sentit literal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"circle|n",
+"circle|v",
+"wagon|n"
+]
+},
+"to be in scope|expr|estar inclòs ; estar previst ; ser aplicable": {
+"amfitrio": "scope|n",
+"motiu": "El nom 'scope' dona el sentit; 'be in' és lleuger/gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"scope|n"
+]
+},
+"to be out of scope|expr|no estar previst ; no ser aplicable ; no tocar ; no venir al cas": {
+"amfitrio": "scope|n",
+"motiu": "El nom 'scope' dona el sentit; 'out of' és gramatical i 'be' és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"out of|prep",
+"scope|n"
+]
+},
+"to throw a monkey wrench|expr|posar bastons a les rodes ; posar traves": {
+"amfitrio": "monkey wrench|n",
+"motiu": "'Monkey wrench' és una entrada pròpia i és el nom que dona sentit a la locució; 'throw' és un verb lleuger en aquest context.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"monkey wrench|n",
+"monkey|n",
+"throw|n",
+"throw|v",
+"wrench|n"
+]
+},
+"to throw a spanner|expr|posar bastons a les rodes ; posar traves": {
+"amfitrio": "spanner|n",
+"motiu": "El nom 'spanner' és el nucli de la variant britànica de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"spanner|n",
+"throw|n",
+"throw|v"
+]
+},
+"let's call it a day|expr|demà serà un altre dia ; pleguem": {
+"amfitrio": "day|n",
+"motiu": "A «call it a day» el nom «day» dona el sentit a la locució; «call» és un verb força genèric en aquest context.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"call|n",
+"call|v",
+"day|n"
+]
+},
+"to call it a day|expr|plegar": {
+"amfitrio": "day|n",
+"motiu": "El nom «day» és el nucli de la locució «call it a day»; s'inclou sota day, igual que la variant «let's call it a day».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"call|n",
+"call|v",
+"day|n"
+]
+},
+"to have a grudge|expr|estar ressentit ; sentir-se agreujat": {
+"amfitrio": "grudge|n",
+"motiu": "El nom «grudge» és la paraula amb contingut semàntic; «have» és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"grudge|n",
+"have|n",
+"have|v"
+]
+},
+"to keep a low profile|expr|mantenir un perfil baix ; mantenir una actitud discreta ; mirar de no atraure l'atenció": {
+"amfitrio": "low profile|n",
+"motiu": "Existeix l'entrada «low profile» amb el sentit de perfil baix, que és el nucli de la locució; «keep» és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"keep|n",
+"keep|v",
+"laugh|n",
+"laugh|v",
+"low profile|n",
+"low|adj",
+"low|adv",
+"low|n",
+"profile|n"
+]
+},
+"if it ain't broke, don't fix it|expr|si funciona, no ho toquis": {
+"amfitrio": "break|v",
+"motiu": "«Broke» és la forma del verb «break» (si no està trencat); en l'entrada adjectiva, «broke» significa 'sense diners', cosa que no correspon al sentit d'aquí. Per tant, el verb «break» és el millor amfitrió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"break|n",
+"break|v",
+"broke|adj",
+"fix|n",
+"fix|v"
+]
+},
+"to shine with tears|expr|espurnejar els ulls": {
+"amfitrio": "tear|n",
+"motiu": "«Tears» són llàgrimes; l'entrada tear|n inclou el sentit de 'llàgrima', i la locució gira al voltant d'aquest nom (brillar amb llàgrimes).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shine|n",
+"shine|v",
+"tears|pl_n",
+"tear|n",
+"tear|v"
+]
+},
+"to look at someone cross-eyed|expr|mirar de mal ull ; mirar malament": {
+"amfitrio": "cross-eyed|adj",
+"motiu": "L'adjectiu «cross-eyed» és l'element amb contingut propi i idiomàtic de la locució; «look at» és bàsic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cross-eyed|adj",
+"look|n",
+"look|v"
+]
+},
+"to be plain to see|expr|saltar a la vista": {
+"amfitrio": "plain|adj",
+"motiu": "L'adjectiu «plain» (clar, evident) dona el sentit a la locució; «be» és un verb lleuger i «see» és secundari.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"plain|adj",
+"plain|n",
+"plain|v",
+"see|n",
+"see|v"
+]
+},
+"to not understand a word of it|expr|no entendre-hi ni un borrall": {
+"amfitrio": "word|n",
+"motiu": "El nom «word» és el nucli de la locució «not understand a word of it».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Word|n",
+"understand|v",
+"word|n"
+]
+},
+"to be a pain in the neck|expr|ser un plom ; ser una paparra": {
+"amfitrio": "pain|n",
+"motiu": "La locució «a pain in the neck» tradueix el sentit figurat de «pain» (molèstia, nosa); és l'entrada principal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"neck|n",
+"pain|n",
+"pain|v"
+]
+},
+"to get down to brass tacks|expr|anar al gra ; anar per feina": {
+"amfitrio": "brass|n",
+"motiu": "A «brass tacks» el nom «brass» és el primer element substantiu de l'expressió idiomàtica; «tack|n» no recull aquest sentit, i «get down» és un verb frasal lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"brass|n",
+"get down|v",
+"get|v",
+"tack|n",
+"tack|v"
+]
+},
+"to get down to cases|expr|anar al gra": {
+"amfitrio": "case|n",
+"motiu": "El nom «case» (cas) és la paraula que dona sentit a la locució «get down to cases».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"case|n",
+"case|v",
+"get down|v",
+"get|v"
+]
+},
+"to get down to specifics|expr|entrar en particulars": {
+"amfitrio": "specific|n",
+"motiu": "'Specifics' és el nom que dona sentit a la locució (entrar en particulars); 'get down' i 'get' són verbs lleugers o genèrics.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"get down|v",
+"get|v",
+"specific|adj",
+"specific|n"
+]
+},
+"to get down to the nitty-gritty|expr|anar al gra ; anar al quid de la qüestió": {
+"amfitrio": "nitty-gritty|n",
+"motiu": "El nom 'nitty-gritty' és el nucli semàntic de la locució (anar al gra).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"get down|v",
+"get|v",
+"nitty-gritty|n"
+]
+},
+"to leave in the lurch|expr|deixar a l'estacada": {
+"amfitrio": "lurch|n",
+"motiu": "'In the lurch' s'ubica a l'entrada del nom 'lurch', que dona sentit a la locució (deixar a l'estacada).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"leave|n",
+"leave|v",
+"lurch|n",
+"lurch|v"
+]
+},
+"to have in the lurch|expr|deixar a l'estacada": {
+"amfitrio": "lurch|n",
+"motiu": "El nom 'lurch' és el nucli de la locució; 'have' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"have|n",
+"have|v",
+"lurch|n",
+"lurch|v"
+]
+},
+"one of a kind|expr|únic en el seu gènere ; únic en la seva espècie": {
+"amfitrio": "kind|n",
+"motiu": "'One of a kind' és una locució nominal amb 'kind' com a nom principal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"kind|adj",
+"kind|n"
+]
+},
+"to get in on the ground floor|expr|començar a partir de zero ; començar des de baix": {
+"amfitrio": "ground floor|n",
+"motiu": "L'entrada composta 'ground floor' recull el nom que dona sentit a la locució (començar des de baix); 'get in' i 'get' són verbs lleugers.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"floor|n",
+"get in|v",
+"get|v",
+"grind|n",
+"grind|v",
+"ground floor|n",
+"ground|n",
+"ground|v"
+]
+},
+"to be at stake|expr|aguantar-se per un fil": {
+"amfitrio": "stake|n",
+"motiu": "La locució 'at stake' s'ubica sota el nom 'stake'. Existeix una entrada 'at stake', però la traducció donada és idiomàtica i la locució és de 3 paraules amb 'be' lleuger; el nom 'stake' n'és l'amfitrió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"at stake|expr",
+"stake|n",
+"stake|v"
+]
+},
+"to grow a spine|expr|fer-se valdre ; no deixar-se trepitjar ; tenir caràcter ; tenir collons ; tenir coratge ; tenir sang a les venes": {
+"amfitrio": "spine|n",
+"motiu": "El nom 'spine' és la paraula amb sentit (tenir caràcter); 'grow' no és el nucli.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"grow|v",
+"spine|n"
+]
+},
+"to grow a backbone|expr|fer-se valdre ; no deixar-se trepitjar ; tenir caràcter ; tenir collons ; tenir coratge ; tenir sang a les venes": {
+"amfitrio": "backbone|n",
+"motiu": "El nom 'backbone' dona sentit figurat a la locució (caràcter, valentia).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"backbone|n",
+"grow|v"
+]
+},
+"up for sale|expr|a la venda ; en venda": {
+"amfitrio": "sale|n",
+"motiu": "'Up for sale' es posa a l'entrada del nom 'sale'; 'up' i 'for' són paraules gramaticals.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"for sale|adj",
+"for sale|expr",
+"sale|n"
+]
+},
+"to take the world by storm|expr|arrasar ; conquerir el món": {
+"amfitrio": "storm|n",
+"motiu": "'By storm' és el nucli idiomàtic (conquerir per assalt); 'take' és verb lleuger i 'world' només és l'objecte.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"storm|n",
+"storm|v",
+"take|n",
+"take|v",
+"world|n"
+]
+},
+"to take somebody by storm|expr|captivar ; entusiasmar ; seduir": {
+"amfitrio": "storm|n",
+"motiu": "El nom 'storm' dona el sentit idiomàtic a 'take by storm'; 'take' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"storm|n",
+"storm|v",
+"take|n",
+"take|v"
+]
+},
+"to weigh in the balance|expr|avaluar ; sospesar": {
+"amfitrio": "balance|n",
+"motiu": "El nom 'balance' (balança) dona sentit a la locució 'weigh in the balance'; 'weigh' és el verb però el nom principal és l'amfitrió preferit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Balance|n",
+"balance|n",
+"balance|v",
+"weigh in|v",
+"weigh|v"
+]
+},
+"to hang in the balance|expr|aguantar-se per un fil ; estar en joc ; penjar d'un fil": {
+"amfitrio": "balance|n",
+"motiu": "'hang in the balance': el nom 'balance' dona sentit a la locució; 'hang' és un verb amb poc pes semàntic aquí.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Balance|n",
+"balance|n",
+"balance|v",
+"hang|n",
+"hang|v"
+]
+},
+"to give the willies|expr|donar esgarrifances ; esgarrifar": {
+"amfitrio": "the willies|n",
+"motiu": "'the willies' és l'entrada nominal que dona sentit a 'give the willies'; 'give' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"give|v",
+"the willies|n",
+"willy|n"
+]
+},
+"there's many a slip between the cup and the lip|expr|no diguis blat fins que no sigui al sac i ben lligat": {
+"amfitrio": "slip|n",
+"motiu": "El proverbi es focalitza en el 'slip' (error, relliscada) entre la copa i el llavi; és el nom principal que dona sentit a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"between|adv",
+"between|prep",
+"cup|n",
+"lip|n",
+"many|adj",
+"many|det",
+"many|pron",
+"slip|n",
+"slip|v"
+]
+},
+"don't count your chickens before they're hatched|expr|no diguis blat fins que no sigui al sac i ben lligat ; no venguis la pell de l'os abans d'haver-lo caçat": {
+"amfitrio": "chicken|n",
+"motiu": "El nom principal que dona sentit al refrany és chickens; count és només el verb de l'acció.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"before|adv",
+"before|conj",
+"before|prep",
+"chicken|adj",
+"chicken|n",
+"count|n",
+"count|v",
+"hatch|n",
+"hatch|v"
+]
+},
+"the heart of the matter|expr|el moll de l'os ; el quid de la qüestió ; la mare dels ous": {
+"amfitrio": "heart|n",
+"motiu": "'the heart of the matter': el nom 'heart' és el nucli de l'expressió (el cor, el centre de la qüestió).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"heart|n",
+"matter|n",
+"matter|v"
+]
+},
+"he's got what it takes|expr|tenir els collons ben posats ; tenir pebrots": {
+"amfitrio": null,
+"motiu": "Només hi ha verbs lleugers (get, take); cap paraula clau clara.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"get|v",
+"take|n",
+"take|v"
+]
+},
+"on the horizon|expr|a la vista ; a prop ; a tocar ; en perspectiva": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista (horizon no hi és).",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"that's your funeral|expr|ja t'ho faràs ; tu mateix ; és problema teu": {
+"amfitrio": "funeral|n",
+"motiu": "'that's your funeral': el nom 'funeral' dona sentit a l'expressió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"funeral|adj",
+"funeral|n"
+]
+},
+"to have a field day|expr|fer l'agost ; tenir un gran èxit": {
+"amfitrio": "field day|n",
+"motiu": "'have a field day' conté la unitat lèxica 'field day', que és el nucli semàntic; 'have' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"day|n",
+"field day|n",
+"field|n",
+"field|v",
+"have|n",
+"have|v"
+]
+},
+"music to my ears|expr|música celestial": {
+"amfitrio": "music|n",
+"motiu": "'music to my ears': 'music' és el nom principal de l'expressió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ear|n",
+"music|n"
+]
+},
+"on life support|expr|amb respiració assistida": {
+"amfitrio": "life support|n",
+"motiu": "'on life support' conté la unitat 'life support', que és l'entrada nominal adequada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"life support|n",
+"life|n",
+"support|n",
+"support|v"
+]
+},
+"on life support|expr|a les últimes": {
+"amfitrio": "life support|n",
+"motiu": "'on life support' conté la unitat 'life support', que és l'entrada nominal adequada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"life support|n",
+"life|n",
+"support|n",
+"support|v"
+]
+},
+"on life support|expr|en estat crític": {
+"amfitrio": "life support|n",
+"motiu": "'on life support' conté la unitat 'life support', que és l'entrada nominal adequada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"life support|n",
+"life|n",
+"support|n",
+"support|v"
+]
+},
+"goose walking over your grave|expr|tenir una esgarrifança d'angúnia ; tenir una esgarrifança de basarda": {
+"amfitrio": "goose|n",
+"motiu": "A 'goose walking over your grave' el nom 'goose' és el nucli de la imatge i l'element més distintiu de l'expressió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"goose|n",
+"grave|adj",
+"grave|v",
+"walking|adj",
+"walking|n",
+"walk|n",
+"walk|v"
+]
+},
+"on track to|expr|en camí de ; en via de ; pel camí de": {
+"amfitrio": "track|n",
+"motiu": "«on track to» s'ha de posar a l'entrada del nom principal «track». L'entrada «on track|expr» és una altra locució, no un amfitrió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"on track|expr",
+"track|n",
+"track|v"
+]
+},
+"on course to|expr|en camí de ; en via de ; pel camí de": {
+"amfitrio": "course|n",
+"motiu": "El nom «course» és la paraula que dona sentit a la locució «on course to» (rumb, camí).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"course|n",
+"course|v"
+]
+},
+"well on its way to|expr|en camí de ; en via de ; pel camí de": {
+"amfitrio": "way|n",
+"motiu": "A «well on its way to» el nom que dona sentit és «way» (camí). «Well» només hi fa d'adverbi intensificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"way|adv",
+"way|n",
+"well|adj",
+"well|adv",
+"well|ij",
+"well|n",
+"well|v"
+]
+},
+"to use a sledgehammer to crack a nut|expr|matar mosques a canonades": {
+"amfitrio": "sledgehammer|n",
+"motiu": "El nom més característic de la locució és «sledgehammer». «Use» és un verb genèric, i «crack» i «nut» són secundaris.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"crack|adj",
+"crack|n",
+"crack|v",
+"nut|n",
+"sledgehammer|n",
+"use|n",
+"use|v"
+]
+},
+"like a charm|expr|collonut ; com una seda ; de meravella ; oli en un llum": {
+"amfitrio": "charm|n",
+"motiu": "El nom «charm» és el que dona sentit a «like a charm». «Like» és una preposició gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"charm|n",
+"charm|v",
+"like|adj",
+"like|n",
+"like|prep",
+"like|v"
+]
+},
+"without a hitch|expr|com una seda ; sense entrebancs": {
+"amfitrio": "hitch|n",
+"motiu": "A «without a hitch» el nom principal és «hitch» (entrebanc). «Without» és una paraula gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hitch|n",
+"hitch|v",
+"without|prep"
+]
+},
+"go off on a tangent|expr|anar-se'n per la tangent": {
+"amfitrio": "tangent|n",
+"motiu": "A «go off on a tangent» el nom que dona sentit és «tangent». «Go» és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"go off|v",
+"go|n",
+"go|v",
+"tangent|n"
+]
+},
+"change the subject|expr|anar-se'n per la tangent": {
+"amfitrio": "subject|n",
+"motiu": "A «change the subject» el nom «subject» és el nucli semàntic. «Change» és un verb, però el nom hi té prioritat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"change|n",
+"change|v",
+"subject|adj",
+"subject|n",
+"subject|v"
+]
+},
+"in a timely way|expr|a bona hora ; a temps ; com l'anell al dit": {
+"amfitrio": "timely|adj",
+"motiu": "L'adjectiu 'timely' dona el sentit a la locució 'in a timely way'; 'way' és un nom genèric i aquí és secundari.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"timely|adj",
+"timely|adv",
+"way|adv",
+"way|n"
+]
+},
+"at the proper time|expr|a bona hora ; a temps ; com l'anell al dit": {
+"amfitrio": "time|n",
+"motiu": "A «at the proper time» el nom principal és «time». «Proper» és només un adjectiu modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"proper|adj",
+"time|n",
+"time|v"
+]
+},
+"at the right time|expr|a bona hora ; a temps ; com l'anell al dit": {
+"amfitrio": "time|n",
+"motiu": "A «at the right time» el nom principal és «time». «Right» és un adjectiu modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"right|adj",
+"right|adv",
+"right|n",
+"right|v",
+"time|n",
+"time|v"
+]
+},
+"to be a perfect fit|expr|anar com l'anell al dit": {
+"amfitrio": "fit|n",
+"motiu": "A «to be a perfect fit» el nom principal és «fit». Entre les entrades possibles, «fit|n» és la que correspon al nom, tot i que les traduccions que en consten són d'un altre sentit (rampell). Cap altra entrada no és clarament millor.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fight|n",
+"fight|v",
+"fit|adj",
+"fit|n",
+"fit|v",
+"perfect|adj",
+"perfect|v"
+]
+},
+"to fill the bill|expr|anar com l'anell al dit": {
+"amfitrio": "bill|n",
+"motiu": "A «to fill the bill» el nom «bill» és el que dona sentit a la locució. «Fill» és un verb que no és lleuger, però el nom hi té prioritat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bill|n",
+"bill|v",
+"fill|n",
+"fill|v"
+]
+},
+"to be just what the doctor ordered|expr|anar com l'anell al dit": {
+"amfitrio": "doctor|n",
+"motiu": "La locució 'just what the doctor ordered' es construeix al voltant del nom 'doctor', que és la paraula que li dona sentit; 'just' és adverbi i 'order' és verb secundari.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Doctor|n",
+"doctor|n",
+"doctor|v",
+"just|adj",
+"just|adv",
+"ordered|adj",
+"order|n",
+"order|v"
+]
+},
+"to be just the thing|expr|anar com l'anell al dit ; ser ideal": {
+"amfitrio": "thing|n",
+"motiu": "El nom principal de la locució és 'thing' ('the thing'); 'just' és només un modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"just|adj",
+"just|adv",
+"thing|n"
+]
+},
+"to fix up a visit|expr|demanar hora": {
+"amfitrio": "visit|n",
+"motiu": "El nom 'visit' és el que dona sentit a la locució 'fix up a visit'; 'fix' és verb més genèric.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fix|n",
+"fix|v",
+"visit|n",
+"visit|v"
+]
+},
+"to ask for an appointment|expr|demanar hora": {
+"amfitrio": "appointment|n",
+"motiu": "El nom 'appointment' (hora, cita) és el nucli semàntic de la locució i la traducció 'demanar hora' hi correspon.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"appointment|n",
+"ask for|v",
+"ask|n",
+"ask|v"
+]
+},
+"Now you've done it!|expr|Ara sí que l'has feta bona!": {
+"amfitrio": "do|v",
+"motiu": "La locució és una exclamació amb el verb 'do' (done it) i cap altra paraula amb contingut; 'do|v' és l'entrada més adequada, malgrat ser un verb lleuger, perquè 'now' i 'done' no donen el sentit idiomàtic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"done|adj",
+"do|n",
+"do|v",
+"now|adv"
+]
+},
+"the time has come|expr|ha arribat l'hora": {
+"amfitrio": "time|n",
+"motiu": "El nom principal és 'time'; 'come' és un verb lleuger i 'have' és auxiliar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"come|n",
+"come|v",
+"have|n",
+"have|v",
+"time|n",
+"time|v"
+]
+},
+"the emperor has no clothes|expr|el rei va despullat": {
+"amfitrio": "emperor|n",
+"motiu": "El subjecte 'emperor' és el nom que dona sentit a la locució (el rei va despullat); 'clothes' és secundari i 'have' és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"clothes|pl_n",
+"emperor|n",
+"have|n",
+"have|v"
+]
+},
+"expression used as a signal to change topic when there is someone present, often children, who you don't want to hear what you are talking about|expr|haver-hi roba estesa": {
+"amfitrio": null,
+"motiu": "La definició descriptiva no és una locució real; cap entrada no és clarament adequada, i la traducció 'haver-hi roba estesa' no correspon a cap de les paraules llistades.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as a|prep",
+"change|n",
+"change|v",
+"children|n",
+"children|pl_n",
+"child|n",
+"expression|n",
+"hear|v",
+"often|adv",
+"present|adj",
+"present|n",
+"present|v",
+"signal|n",
+"signal|v",
+"talking|n",
+"talk|n",
+"talk|v",
+"there is|expr",
+"topic|n",
+"used|adj",
+"want|n",
+"want|v"
+]
+},
+"the elephant in the room|expr|assumpte important i evident de què no es parla ; la veritat incòmoda ; la veritat que ningú no vol veure ; un secret de domini públic": {
+"amfitrio": "elephant|n",
+"motiu": "'Elephant' és el nom principal i la metàfora central de la locució; 'room' només en fa de context.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"elephant|n",
+"room|n"
+]
+},
+"throw out the baby with the bathwater|expr|desfer-se d'una cosa bona amb l'afany de desfer-se'n d'una altra d'inútil que hi va associada ; llançar el nadó amb l'aigua de la banyera": {
+"amfitrio": "baby|n",
+"motiu": "El nucli de la imatge és 'baby' (el nadó que es llença amb l'aigua); 'throw out' és un verb genèric i 'bathwater' és més secundari.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"baby|n",
+"baby|v",
+"bathwater|n",
+"throw out|v",
+"throw|n",
+"throw|v"
+]
+},
+"to bend over backwards|expr|desviure's ; fer un gran esforç": {
+"amfitrio": "bend|v",
+"motiu": "No hi ha cap nom; el verb principal és 'bend', que dona sentit a la locució 'bend over backwards'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"backwards|adv",
+"backward|adj",
+"backward|adv",
+"bend|n",
+"bend|v"
+]
+},
+"fer la figuereta|expr|desviure's ; fer un gran esforç": {
+"amfitrio": null,
+"motiu": "Locució catalana; l'única entrada possible és 'la', una paraula gramatical, i no serveix. Caldria 'figuereta', que no és a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"la|n"
+]
+},
+"to do a handstand|expr|fer la figuereta": {
+"amfitrio": "handstand|n",
+"motiu": "El nom 'handstand' dona sentit a la locució; 'do' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"do|n",
+"do|v",
+"handstand|n"
+]
+},
+"like a bull in a china shop|expr|com un elefant en una terrisseria ; fer-ho anar tot en doina": {
+"amfitrio": "bull|n",
+"motiu": "El nom principal és 'bull' (el brau a la terrisseria); 'china' i 'shop' són complements del context.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Bull|n",
+"China|n",
+"bull|n",
+"china|n",
+"like|adj",
+"like|n",
+"like|prep",
+"like|v",
+"shop|n",
+"shop|v"
+]
+},
+"out of sympathy|expr|per companyonia": {
+"amfitrio": "sympathy|n",
+"motiu": "El nom 'sympathy' és la paraula amb contingut de la locució; 'out of' és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"out of|prep",
+"sympathy|n"
+]
+},
+"business as usual|expr|com si res ; no passa res": {
+"amfitrio": "business|n",
+"motiu": "El nom principal que dona sentit a la locució és 'business'; 'as usual' és només un modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as usual|adv",
+"business|adj",
+"business|n",
+"usual|adj"
+]
+},
+"business as usual|expr|continuisme ; continuïtat ; rutina de sempre": {
+"amfitrio": "business|n",
+"motiu": "El nucli de la locució és el nom 'business' (negoci, activitat habitual).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as usual|adv",
+"business|adj",
+"business|n",
+"usual|adj"
+]
+},
+"business as usual|expr|com sempre ; sense canvis ; tal com es feia fins ara": {
+"amfitrio": "business|n",
+"motiu": "El nucli nominal és 'business'; 'usual' és només un complement.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as usual|adv",
+"business|adj",
+"business|n",
+"usual|adj"
+]
+},
+"business as usual|expr|activitat normal ; funcionament habitual ; marxa normal de les coses": {
+"amfitrio": "business|n",
+"motiu": "El sentit de funcionament habitual ve del nom 'business'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"as usual|adv",
+"business|adj",
+"business|n",
+"usual|adj"
+]
+},
+"no true Scotsman|expr|cap escocès veritable": {
+"amfitrio": "Scotsman|n",
+"motiu": "El nom principal és 'Scotsman'; 'true' és un adjectiu modificador i 'no' és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Scotsman|n",
+"true|adj"
+]
+},
+"to tip the scales|expr|decantar la balança ; fer caure la balança ; inclinar la balança": {
+"amfitrio": "scales|pl_n",
+"motiu": "El nom que dona sentit a la locució és 'scales' (balança), en plural, com a la locució; 'tip' és un verb d'ús general.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Scales|prop_n",
+"scales|pl_n",
+"scale|n",
+"scale|v",
+"tip|n",
+"tip|v"
+]
+},
+"to tip the balance|expr|decantar la balança ; fer caure la balança ; inclinar la balança": {
+"amfitrio": "balance|n",
+"motiu": "El nom clau és 'balance' (balança); el verb 'tip' és secundari.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Balance|n",
+"balance|n",
+"balance|v",
+"tip|n",
+"tip|v"
+]
+},
+"no pain, no gain|expr|camí de drecera dona quimera ; no hi ha gust sense disgust ; no hi ha recompensa sense esforç ; no hi ha tall sense treball ; qui vulgui peix que es mulli el cul ; sense sacrifici no hi ha recompensa ; sense trencar ous no es fan truites": {
+"amfitrio": "pain|n",
+"motiu": "Locució de dos noms contraposats; 'pain' és el primer i el nucli del refrany.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"gain|n",
+"gain|v",
+"pain|n",
+"pain|v"
+]
+},
+"to tighten one's lips|expr|mossegar-se els llavis": {
+"amfitrio": "lip|n",
+"motiu": "El nom 'lip' dona sentit a la locució; 'tighten' és un verb genèric. S'usa la forma singular com a lema.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"lips|pl_n",
+"lip|n",
+"tighten|v"
+]
+},
+"canary in a coal mine|expr|canari en la mina ; indicador de perill ; senyal d'alerta": {
+"amfitrio": "canary|n",
+"motiu": "El nom principal és 'canary', el protagonista de la imatge; 'coal mine' és el complement.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"canary|n",
+"coal mine|n",
+"coal|n",
+"mine|n",
+"mine|pron",
+"mine|v"
+]
+},
+"canary in the coal mine|expr|canari en la mina ; indicador de perill ; senyal d'alerta": {
+"amfitrio": "canary|n",
+"motiu": "El nom principal és 'canary', el protagonista de la imatge; 'coal mine' és el complement.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"canary|n",
+"coal mine|n",
+"coal|n",
+"mine|n",
+"mine|pron",
+"mine|v"
+]
+},
+"winner takes all|expr|el guanyador s'emporta el pastís sencer ; qui guanya s'ho enduu tot": {
+"amfitrio": "winner|n",
+"motiu": "El nom 'winner' és el subjecte i el nucli de la locució; 'take' és un verb lleuger i 'all' és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"take|n",
+"take|v",
+"winner|n"
+]
+},
+"to become a self-made man|expr|fer carrera ; obrir-se camí a la vida ; prosperar": {
+"amfitrio": "self-made|adj",
+"motiu": "La locució gira entorn de 'self-made man'; l'adjectiu self-made és el que dona el sentit de 'obrir-se camí per un mateix'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"become|v",
+"man|n",
+"self-made|adj"
+]
+},
+"to try to fit a square peg in a round hole|expr|voler fer entrar el clau per la cabota": {
+"amfitrio": "peg|n",
+"motiu": "El nom clau de la imatge és 'square peg' (clavilla quadrada); és l'element que dona sentit a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fight|n",
+"fight|v",
+"fit|adj",
+"fit|n",
+"fit|v",
+"hole|n",
+"hole|v",
+"peg|n",
+"peg|v",
+"round|adj",
+"round|n",
+"round|prep",
+"round|v",
+"square|adj",
+"square|n",
+"try|n",
+"try|v"
+]
+},
+"to put the cart before the horse|expr|passar l'arada davant els bous ; posar el carro davant els bous ; posar l'arada davant els bous": {
+"amfitrio": "cart|n",
+"motiu": "El nom principal de la locució és 'cart', que correspon a l'arada o el carro; 'put' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"before|adv",
+"before|conj",
+"before|prep",
+"cart|n",
+"cart|v",
+"horse|n",
+"put|n",
+"put|v"
+]
+},
+"to put the cart before the horse|expr|començar la casa per la teulada": {
+"amfitrio": "cart|n",
+"motiu": "Mateixa locució: s'ubica a 'cart', el nom principal, no al verb lleuger 'put'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"before|adv",
+"before|conj",
+"before|prep",
+"cart|n",
+"cart|v",
+"horse|n",
+"put|n",
+"put|v"
+]
+},
+"to bite the bullet|expr|fer el cor fort ; passar el disgust ; resignar-se": {
+"amfitrio": "bullet|n",
+"motiu": "El nom 'bullet' és la paraula que dona sentit a la locució 'bite the bullet'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bite|n",
+"bite|v",
+"bullet|n"
+]
+},
+"it's a feature, not a bug|expr|estar fet expressament ; no és un defecte, és una virtut ; venir de sèrie ; és una funcionalitat, no un error": {
+"amfitrio": "feature|n",
+"motiu": "'Feature' i 'bug' són els dos noms; la locució afirma que és una funcionalitat, per tant s'ubica a 'feature'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bug|n",
+"bug|v",
+"feature|n",
+"feature|v"
+]
+},
+"in the aftermath of|expr|arran de ; de resultes de": {
+"amfitrio": "aftermath|n",
+"motiu": "La locució 'in the aftermath of' s'ubica al nom 'aftermath', no a l'entrada amb article.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"aftermath|n",
+"the aftermath|expr"
+]
+},
+"in the aftermath of|expr|amb posterioritat a ; després de ; posteriorment a": {
+"amfitrio": "aftermath|n",
+"motiu": "Mateixa locució preposicional, amb el nom 'aftermath' com a amfitrió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"aftermath|n",
+"the aftermath|expr"
+]
+},
+"in the aftermath|expr|l'endemà": {
+"amfitrio": "the aftermath|expr",
+"motiu": "Existeix ja una entrada 'the aftermath' amb la traducció 'l'endemà', que coincideix exactament amb el sentit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"aftermath|n",
+"the aftermath|expr"
+]
+},
+"praise the Lord|expr|lloat sia Déu": {
+"amfitrio": "Lord|n",
+"motiu": "'Praise the Lord' és una exclamació religiosa; el nom 'Lord' amb majúscula, que designa Déu, és l'amfitrió adequat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Lord|n",
+"lord|n",
+"praise|n",
+"praise|v"
+]
+},
+"to be a doddle|expr|ser bufar i fer ampolles": {
+"amfitrio": "doddle|n",
+"motiu": "'Doddle' és el nom que dona sentit a la locució 'be a doddle' (ser una cosa fàcil); 'be' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"doddle|n"
+]
+},
+"to be in cahoots with|expr|complotar ; conxorxar-se ; entendre's ; estar conjurat amb ; estar conxorxat amb ; estar juramentat amb ; fer conxorxa amb": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"It's on you!|expr|Del teu pa faràs sopes! ; Per a tu faràs! ; Per a tu va el pollastre! ; Pitjor per a tu! ; Tu mateix!": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"in my judgement|expr|a parer meu ; al meu entendre ; en opinió meva ; segons el meu punt de vista": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"from my point of view|expr|a parer meu ; al meu entendre ; en opinió meva ; segons el meu punt de vista": {
+"amfitrio": "view|n",
+"motiu": "A 'view' hi ha 'punt de vista'; la locució 'from my point of view' s'ubica millor allà que a 'point', i el sentit d'opinió hi és present.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"point|n",
+"point|v",
+"view|n",
+"view|v"
+]
+},
+"feel one's oats|v|sentir-se algú ; sentir-se important": {
+"amfitrio": "oats|n",
+"motiu": "El nom 'oats' dona sentit a la locució idiomàtica; 'feel' és un verb mig lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"feel|n",
+"feel|v",
+"oats|n",
+"oat|n"
+]
+},
+"hindsight is 20/20|expr|a joc vist, tothom és savi": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to be a dime a dozen|expr|haver-n'hi per a donar i vendre ; haver-n'hi per a triar i remenar": {
+"amfitrio": "dozen|n",
+"motiu": "El nom 'dozen' és el nucli de la locució; 'dime' també hi és, però 'dozen' és el nom principal que completa l'expressió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dime|n",
+"dozen|n"
+]
+},
+"a dime a dozen|expr|la cosa més corrent del món": {
+"amfitrio": "dozen|n",
+"motiu": "Igual que l'altra variant, s'ubica a 'dozen', el nom principal de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dime|n",
+"dozen|n"
+]
+},
+"all the more so|expr|amb més motiu ; més que més": {
+"amfitrio": "more|adv",
+"motiu": "El nucli de 'all the more so' és 'more' (més); 'all the' i 'so' són paraules gramaticals.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"all the|det",
+"many|adj",
+"many|det",
+"many|pron",
+"mores|pl_n",
+"more|adv",
+"much|adv",
+"much|det"
+]
+},
+"the more so|expr|amb més motiu ; més que més": {
+"amfitrio": "more|adv",
+"motiu": "'more' és la paraula amb contingut que dona sentit a la locució; 'so' i 'the' són gramaticals.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"many|adj",
+"many|det",
+"many|pron",
+"mores|pl_n",
+"more|adv",
+"much|adv",
+"much|det"
+]
+},
+"no one in their right mind|expr|ningú amb dos dits de seny": {
+"amfitrio": "mind|n",
+"motiu": "El nom 'mind' és el nucli semàntic de la locució (ningú en el seu seny).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mind|n",
+"mind|v",
+"no one|pron",
+"right|adj",
+"right|adv",
+"right|n",
+"right|v"
+]
+},
+"in one's right mind|expr|en bon seny ; en el seu seny": {
+"amfitrio": "mind|n",
+"motiu": "El nom 'mind' és el nucli de 'in one's right mind'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mind|n",
+"mind|v",
+"right|adj",
+"right|adv",
+"right|n",
+"right|v"
+]
+},
+"a slap on the wrist|expr|advertència lleugera ; càstig simbòlic ; una estirada d'orelles": {
+"amfitrio": "slap|n",
+"motiu": "'slap' és el nom principal de la locució 'a slap on the wrist'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"slap|n",
+"wrist|n"
+]
+},
+"to up the ante|expr|apujar l'aposta": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to up the ante|expr|anar més enllà ; apujar el nivell ; fer un pas endavant": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to be in favor of|expr|ser partidari de": {
+"amfitrio": "favor|n",
+"motiu": "El nom 'favor' és el nucli de 'in favor of'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"favor|n",
+"favor|v",
+"in favor|adv"
+]
+},
+"to rule the roost|expr|portar la batuta ; remenar les cireres ; tallar el bacallà ; tenir l'última paraula": {
+"amfitrio": "roost|n",
+"motiu": "El nom 'roost' dona sentit a la locució 'rule the roost'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"roost|n",
+"roost|v",
+"rule|n",
+"rule|v"
+]
+},
+"to have the last word|expr|portar la batuta ; remenar les cireres ; tallar el bacallà ; tenir l'última paraula": {
+"amfitrio": "word|n",
+"motiu": "El nom 'word' és el nucli de 'have the last word'; 'have' és verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Word|n",
+"have|n",
+"have|v",
+"last|adj",
+"last|n",
+"last|v",
+"the last|det",
+"word|n"
+]
+},
+"from A to Z|expr|amb tots els ets i uts": {
+"amfitrio": "z|n",
+"motiu": "La locució 'from A to Z' es pot posar sota 'z', ja que és l'única entrada amb contingut proposada i és el final de l'expressió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"z|n"
+]
+},
+"this is it|expr|ha arribat l'hora ; ja està ; s'ha acabat ; s'ha acabat el bròquil": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"this is it|expr|això mateix ; ni més ni menys ; vet-ho aquí": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"this is it|expr|ja som al cap del carrer": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to get cold feet|expr|acovardir-se ; agafar por ; arronsar-se ; desdir-se ; tirar-se enrere": {
+"amfitrio": "foot|n",
+"motiu": "'cold feet': el nom (feet, plural de foot) és el nucli de la locució; 'get' és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cold|adj",
+"cold|n",
+"foot|n",
+"get|v"
+]
+},
+"not by a jugful|expr|de cap manera ; mai de la vida ; ni de conya": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"not at all|expr|de cap manera": {
+"amfitrio": "at all|adv",
+"motiu": "'not at all' conté 'at all', que és l'entrada adverbial disponible.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"at all|adv"
+]
+},
+"not at all|expr|gens ni mica": {
+"amfitrio": "at all|adv",
+"motiu": "Només hi ha una entrada possible, i «not at all» conté «at all», la partícula que dona sentit a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"at all|adv"
+]
+},
+"dead to rights|expr|amb els pixats al ventre ; amb les mans a la pasta ; en flagrant delicte ; in fraganti": {
+"amfitrio": "rights|pl_n",
+"motiu": "«Dead to rights» conté «rights», que és el nucli nominal de la locució. «Dead» hi és només un modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dead|adj",
+"dead|n",
+"rights|pl_n",
+"right|adj",
+"right|adv",
+"right|n",
+"right|v"
+]
+},
+"bang to rights|expr|amb els pixats al ventre ; amb les mans a la pasta ; en flagrant delicte ; in fraganti": {
+"amfitrio": "rights|pl_n",
+"motiu": "A «bang to rights» el nom que dona sentit a la locució és «rights», en plural, igual que a «dead to rights».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Bang|n",
+"bang|adv",
+"bang|n",
+"bang|v",
+"rights|pl_n",
+"right|adj",
+"right|adv",
+"right|n",
+"right|v"
+]
+},
+"in an eyeblink|expr|en un tancar i obrir d'ulls ; vist i no vist": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"lose sleep over|expr|llevar la son ; perdre la son": {
+"amfitrio": "sleep|n",
+"motiu": "El nom principal és «sleep» (perdre la son). «Lose» és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"lose|v",
+"sleep|n",
+"sleep|v"
+]
+},
+"at night all cats are grey|expr|de nit tots els gats són foscos ; de nit tots els gats són negres": {
+"amfitrio": "cat|n",
+"motiu": "El proverbi parla dels gats i la locució s'enten pel nom «cat». «Night» també hi és, però el protagonista és el gat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"at night|adv",
+"cat|n",
+"cat|v",
+"night|n"
+]
+},
+"in the night all cats are grey|expr|de nit tots els gats són foscos ; de nit tots els gats són negres": {
+"amfitrio": "cat|n",
+"motiu": "Com a l'altra variant, el nom central del proverbi és «cat».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cat|n",
+"cat|v",
+"night|n"
+]
+},
+"are you with me?|expr|comprèn això que li explico? ; em segueix?": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"what goes around comes around|expr|qui la fa la paga ; tal faràs tal trobaràs": {
+"amfitrio": null,
+"motiu": "Les úniques entrades possibles són verbs de moviment lleugers (go, come) i «around», una paraula gramatical. Cap no és una bona amfitriona.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"around|adv",
+"around|prep",
+"come|n",
+"come|v",
+"go|n",
+"go|v"
+]
+},
+"I'm on it|expr|hi estic a sobre ; hi treballo ; ho faré ; ho tinc present ; vaig fent": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to take something with a grain of salt|expr|agafar-se una cosa amb escepticisme ; agafar-se una cosa amb prevenció ; agafar-se una cosa amb reserva ; no agafar una cosa al peu de la lletra": {
+"amfitrio": "grain|n",
+"motiu": "«Grain of salt» és el nucli de la locució i «grain» és el nom que en dona el sentit. També hi ha «salt», però «grain» és el primer element del sintagma nominal. «Take» és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"grain|n",
+"salt|n",
+"take|n",
+"take|v"
+]
+},
+"to rise to the level of the occasion|expr|estar a l'altura de les circumstàncies": {
+"amfitrio": "occasion|n",
+"motiu": "«Rise to the occasion» s'entén pel nom «occasion». «Rise» i «level» són secundaris.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"level|adj",
+"level|n",
+"level|v",
+"occasion|n",
+"rise|n",
+"rise|v"
+]
+},
+"to be up to the job|expr|estar a l'altura de les circumstàncies": {
+"amfitrio": "job|n",
+"motiu": "El nom principal és «job». «Be» i «up to» són elements gramaticals o lleugers.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"job|n",
+"job|v",
+"up to|prep"
+]
+},
+"on a lark|expr|a discreció ; a voluntat ; en un rampell ; per capritx ; sense més ni més": {
+"amfitrio": "lark|n",
+"motiu": "«On a lark» es construeix amb el nom «lark», que aquí significa broma o diversió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"lark|n",
+"lark|v"
+]
+},
+"to be up with the lark|expr|llevar-se al cant del gall ; matinar ; matinejar": {
+"amfitrio": "lark|n",
+"motiu": "«Up with the lark» conté el nom «lark» en el sentit d'alosa, l'ocell matiner. «Be» és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"lark|n",
+"lark|v"
+]
+},
+"let me see|expr|a veure ; a vore ; aviam ; vejam": {
+"amfitrio": "see|v",
+"motiu": "El verb principal de «let me see» és «see»; «let» és un verb lleuger i «me» és gramatical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"let|n",
+"let|v",
+"see|n",
+"see|v"
+]
+},
+"if it's not one thing it's another|expr|si no són naps, són cols ; si no és una cosa, és l'altra": {
+"amfitrio": "thing|n",
+"motiu": "El nom «thing» és la paraula que dona sentit a la locució; «another» és gramatical i «not one» no és adequat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"another|adj",
+"another|det",
+"another|pron",
+"not one|pron",
+"thing|n"
+]
+},
+"to go hell in a handbasket|expr|anar-se'n a can Pistraus ; anar-se'n en orris": {
+"amfitrio": "hell|n",
+"motiu": "«Hell» és el nom principal de la locució; «go» és un verb lleuger i «handbasket» és secundari.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"go|n",
+"go|v",
+"handbasket|n",
+"hell|n"
+]
+},
+"go to hell in a handcart|expr|anar-se'n a can Pistraus ; anar-se'n en orris": {
+"amfitrio": "hell|n",
+"motiu": "El nom «hell» és la paraula que dona sentit a la locució. «Go» és un verb lleuger i «handcart» no és entre les opcions.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"go to|v",
+"go|n",
+"go|v",
+"hell|n"
+]
+},
+"by the day|expr|cada dia més ; cada dia que passa": {
+"amfitrio": "day|n",
+"motiu": "«Day» és l'únic nom i dona sentit a la locució «by the day».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"day|n"
+]
+},
+"make or break|expr|tot o res": {
+"amfitrio": "break|v",
+"motiu": "«Make» és lleuger, així que s'usa «break». Com que «make or break» és un parell fix, «break» és l'opció més informativa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"break|n",
+"break|v",
+"make|n",
+"make|v"
+]
+},
+"make or break|expr|decidir ; fer o desfer": {
+"amfitrio": "break|v",
+"motiu": "«Make» és lleuger, per això s'usa «break», que dona el sentit de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"break|n",
+"break|v",
+"make|n",
+"make|v"
+]
+},
+"so be it|expr|així sia ; així siga ; així sigui": {
+"amfitrio": null,
+"motiu": "Cap entrada és clarament adequada: «be it» és una conjunció diferent i la resta de paraules són gramaticals.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"be it|conj"
+]
+},
+"so much so that|expr|tant és així que": {
+"amfitrio": "so much|adv",
+"motiu": "La locució comença amb «so much so», així que l'entrada «so much» com a adverbi és la més adequada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"much|adv",
+"much|det",
+"so much|adj",
+"so much|adv",
+"so that|conj"
+]
+},
+"no more than|expr|no pas més de": {
+"amfitrio": "more than|expr",
+"motiu": "«No more than» es relaciona directament amb «more than» i es pot tractar com a variant d'aquesta entrada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"many|adj",
+"many|det",
+"many|pron",
+"more than|expr",
+"mores|pl_n",
+"more|adv",
+"much|adv",
+"much|det"
+]
+},
+"not more than|expr|no pas més de": {
+"amfitrio": "more than|expr",
+"motiu": "«Not more than» es relaciona directament amb «more than» i es pot tractar com a variant d'aquesta entrada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"many|adj",
+"many|det",
+"many|pron",
+"more than|expr",
+"mores|pl_n",
+"more|adv",
+"much|adv",
+"much|det"
+]
+},
+"not less than|expr|no pas menys de": {
+"amfitrio": "less than|expr",
+"motiu": "«Not less than» es relaciona directament amb «less than» i es pot tractar com a variant d'aquesta entrada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"less than|expr",
+"less|adj",
+"less|adv"
+]
+},
+"thank you so much|ij|grans mercès ; moltes gràcies": {
+"amfitrio": "thank you|ij",
+"motiu": "«Thank you so much» és una ampliació de «thank you» amb un intensificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"much|adv",
+"much|det",
+"so much|adj",
+"so much|adv",
+"thank you|ij",
+"thanks|ij",
+"thanks|n",
+"thank|v"
+]
+},
+"break a leg|ij|molta merda": {
+"amfitrio": "leg|n",
+"motiu": "En 'break a leg' el nom 'leg' dona sentit a la locució; 'break' és un verb lleuger en aquest context i la locució és una fórmula de bona sort.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"break|n",
+"break|v",
+"leg|n"
+]
+},
+"shake a leg|ij|espavil": {
+"amfitrio": "leg|n",
+"motiu": "En 'shake a leg' el nom 'leg' és la paraula amb contingut que dona sentit a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"leg|n",
+"shake|n",
+"shake|v"
+]
+},
+"get a move on|ij|afanya't ; belluga't": {
+"amfitrio": "move|n",
+"motiu": "A 'get a move on' el nom 'move' és el nucli; 'get' és un verb lleuger i 'move on' no hi és com a verb frasal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"get|v",
+"move on|v",
+"move|n",
+"move|v"
+]
+},
+"yes and no|ij|sí i no": {
+"amfitrio": "yes|n",
+"motiu": "'Yes and no' és un nom/resposta formada per 'yes'; l'entrada nominal és la més adequada per a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"yes|ij",
+"yes|n"
+]
+},
+"over and out|ij|canvi i fora": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"ha, ha, ha!|ij|ha! ha! ha! ; ha, ha, ha!": {
+"amfitrio": null,
+"motiu": "«Ha|n» és un mot d'una altra llengua (amb traduccions tipus giha, kiha), no la interjecció. No és una bona entrada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Ha|n"
+]
+},
+"to take the moral high ground|expr|donar lliçons de moral": {
+"amfitrio": "high ground|n",
+"motiu": "'Take the moral high ground' conté la locució nominal 'high ground', que és el nucli semàntic ('moral high ground').",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"grind|n",
+"grind|v",
+"ground|n",
+"ground|v",
+"high ground|n",
+"high|adj",
+"high|adv",
+"high|n",
+"moral|adj",
+"moral|n",
+"take|n",
+"take|v"
+]
+},
+"great blue heron|n|bernat americà": {
+"amfitrio": null,
+"motiu": "L'amfitrió natural seria «heron», que no és a la llista. «Great» i «blue» són només modificadors i no donen el sentit del nom d'ocell.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"blue|adj",
+"blue|n",
+"great|adj",
+"great|ij",
+"great|n"
+]
+},
+"cork for beehives|n|rusquer": {
+"amfitrio": "cork|n",
+"motiu": "El nom principal de 'cork for beehives' és 'cork' (rusquer és un tipus de suro); 'beehive' és el complement.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"beehive|n",
+"cork|n",
+"cork|v"
+]
+},
+"persona non grata|n|persona non grata": {
+"amfitrio": null,
+"motiu": "«Persona|n» té uns sentits (paper, personatge, imatge) que no corresponen al llatí «persona non grata», i «non» és un adverbi gramatical. Cap opció no és clarament la bona.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"non|adv",
+"persona|n"
+]
+},
+"earn a living|expr|guanyar-se la vida ; guanyar-se les garrofes": {
+"amfitrio": "living|n",
+"motiu": "'Earn a living': el nom 'living' (mitjà de vida) dona sentit a la locució, i 'earn' és un verb corrent però el nucli és 'living'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"earn|v",
+"live|adj",
+"live|adv",
+"live|v",
+"living|adj",
+"living|n"
+]
+},
+"bouche de décharge|n|exutori ; sobreeixidor": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"attachment by garnishment|n|segrest judicial": {
+"amfitrio": "attachment|n",
+"motiu": "L'únic nom disponible i nucli de la locució 'attachment by garnishment' és 'attachment' (embargament/segrest).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"attachment|n"
+]
+},
+"heavy, crumbly Spanish shortbread|n|polvoró": {
+"amfitrio": null,
+"motiu": "El nom principal és shortbread, que no és a la llista; heavy, crumbly i Spanish només són modificadors.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Spanish|adj",
+"Spanish|n",
+"crumbly|adj",
+"heavy|adj"
+]
+},
+"chanson de geste|n|cançó de gesta": {
+"amfitrio": "chanson|n",
+"motiu": "'Chanson de geste' és un manlleu francès; l'única entrada possible és 'chanson'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"chanson|n"
+]
+},
+"lion passant guardant|n|lleopard": {
+"amfitrio": "lion|n",
+"motiu": "'Lion passant guardant' és un terme heràldic amb 'lion' com a nom principal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Lion|n",
+"lion|n"
+]
+},
+"to be a foregone conclusion|expr|estar cantat ; saber-se anticipadament ; ser previsible": {
+"amfitrio": "foregone conclusion|n",
+"motiu": "La locució 'to be a foregone conclusion' conté el compost nominal 'foregone conclusion', que ja és una entrada i en dona el sentit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"conclusion|n",
+"foregone conclusion|n",
+"foregone|adj",
+"forego|v"
+]
+},
+"a matter of course|expr|un fet natural ; una cosa natural ; una cosa que no té res d’especial": {
+"amfitrio": "matter|n",
+"motiu": "A 'a matter of course' el nom principal és 'matter'; 'of course' és un complement i 'course' no és el nucli.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"course|n",
+"course|v",
+"matter|n",
+"matter|v",
+"of course|adv",
+"of course|expr",
+"of course|ij"
+]
+},
+"droit de seigneur|n|dret de cuixa": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"failure to comply with|expr|desacatament": {
+"amfitrio": "failure|n",
+"motiu": "El nom principal de la locució és 'failure'; 'failure to comply with' s'integra a l'entrada del nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"comply with|v",
+"comply|v",
+"failure|n"
+]
+},
+"person from Santa Perpètua de Mogoda|n|perpetuenc": {
+"amfitrio": "person|n",
+"motiu": "L'únic nucli possible és 'person' (persona d'una localitat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"person|n"
+]
+},
+"person from Tarragona|n|tarragoní": {
+"amfitrio": "person|n",
+"motiu": "El nom principal és 'person'; Tarragona és només el complement.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"person|n"
+]
+},
+"person from Vilafranca del Penedès|n|vilafranquí": {
+"amfitrio": "person|n",
+"motiu": "El nom nucli és 'person'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"person|n"
+]
+},
+"Valencian dish made from seafood and noodles|n|fideuada": {
+"amfitrio": "dish|n",
+"motiu": "La locució és una definició d'un plat; el nom nucli és 'dish'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Valencian|adj",
+"Valencian|n",
+"dish|n",
+"dish|v",
+"make|n",
+"make|v",
+"noodle|n",
+"seafood|n"
+]
+},
+"wooden Christmas character (a log) that is beaten until it \"defecates\" gifts|n|tió de Nadal": {
+"amfitrio": "character|n",
+"motiu": "El nom nucli de la definició és 'character' (personatge nadalenc de fusta).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Christmas|n",
+"beat|adj",
+"beat|n",
+"beat|v",
+"character|n",
+"gift|n",
+"gift|v",
+"until|conj",
+"until|prep",
+"wooden|adj"
+]
+},
+"Catalan celebration where participants dress as devils and dance through the streets waving giant sparklers|n|correfoc": {
+"amfitrio": "celebration|n",
+"motiu": "El nom nucli de la definició és 'celebration'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Catalan|adj",
+"Catalan|n",
+"celebration|n",
+"dance|n",
+"dance|v",
+"devil|ij",
+"devil|n",
+"devil|v",
+"dress|n",
+"dress|v",
+"giant|adj",
+"giant|n",
+"participant|n",
+"sparkler|n",
+"street|n",
+"through|adj",
+"through|prep",
+"wave|n",
+"wave|v"
+]
+},
+"Catalan one-handed flute|n|flabiol": {
+"amfitrio": null,
+"motiu": "El nom principal és flute, que no és a la llista; Catalan i one-handed són modificadors.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Catalan|adj",
+"Catalan|n",
+"one-handed|adj"
+]
+},
+"Catalan sweet treat similar to biscotti|n|carquinyol": {
+"amfitrio": "treat|n",
+"motiu": "El nom nucli és 'treat' (llaminadura); 'sweet' és adjectiu dins 'sweet treat'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Catalan|adj",
+"Catalan|n",
+"similar|adj",
+"sweet|adj",
+"sweet|n",
+"treat|n",
+"treat|v"
+]
+},
+"Catalan sweet treat, similar to biscotti, containing almonds|n|rosegó": {
+"amfitrio": "treat|n",
+"motiu": "El nom nucli és 'treat' dins 'sweet treat'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Catalan|adj",
+"Catalan|n",
+"almond|n",
+"contain|v",
+"similar|adj",
+"sweet|adj",
+"sweet|n",
+"treat|n",
+"treat|v"
+]
+},
+"odds and ends|n|andròmines ; rampoines": {
+"amfitrio": "odds|pl_n",
+"motiu": "Locució fixa 'odds and ends'; el primer element nominal és 'odds', que dona sentit a l'expressió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"end|adj",
+"end|ij",
+"end|n",
+"end|v",
+"odds|pl_n",
+"odd|adj",
+"odd|n"
+]
+},
+"bits and pieces|n|andròmines ; rampoines": {
+"amfitrio": "bit|n",
+"motiu": "Locució 'bits and pieces'; s'ubica sota 'bit', el primer nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bits|pl_n",
+"bit|n",
+"piece|n",
+"piece|v"
+]
+},
+"odds and ends|n|menudalla": {
+"amfitrio": "odds|pl_n",
+"motiu": "Locució fixa 'odds and ends'; s'ubica sota 'odds'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"end|adj",
+"end|ij",
+"end|n",
+"end|v",
+"odds|pl_n",
+"odd|adj",
+"odd|n"
+]
+},
+"bits and pieces|n|menudalla": {
+"amfitrio": "bit|n",
+"motiu": "'Bits and pieces' és una locució nominal que s'ha de posar a una de les dues paraules principals. 'bit|n' és la primera i té el sentit de 'bocí', així que és una bona entrada amfitriona.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bits|pl_n",
+"bit|n",
+"piece|n",
+"piece|v"
+]
+},
+"to be a no-brainer|expr|ser claríssim": {
+"amfitrio": "no-brainer|n",
+"motiu": "El nom principal de la locució és 'no-brainer', que és l'única entrada possible i dona sentit a l'expressió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"no-brainer|n"
+]
+},
+"hyperscale data centre|n|centre de dades d'hiperescala": {
+"amfitrio": "data|n",
+"motiu": "El nom 'data' és la paraula que dona sentit a 'data centre'. 'datum' és el singular tècnic i no és l'entrada habitual.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"data|n",
+"datum|n"
+]
+},
+"motte and bailey|n|castell de mota ; castell de mota i albacar": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"reductio ad absurdum|n|demostració per contradicció ; reducció a l'absurd": {
+"amfitrio": null,
+"motiu": "ad és només part de la locució llatina i no en dona el sentit; no és un amfitrió adequat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ad|n"
+]
+},
+"dulce de leche|n|almívar de llet": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"seasonal allergic rhinitis|n|febre del fenc ; rinitis al·lèrgica estacional": {
+"amfitrio": null,
+"motiu": "El nom principal és rhinitis, que no és a la llista; seasonal i allergic són adjectius modificadors.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"allergic|adj",
+"seasonal|adj"
+]
+},
+"little ringed plover|n|corriol petit ; corriolet": {
+"amfitrio": null,
+"motiu": "El nom principal és plover, que no és a la llista; ring (de ringed) i little no són el nucli.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"little|adj",
+"little|adv",
+"little|det",
+"ring|n",
+"ring|v"
+]
+},
+"common ringed plover|n|corriol gros": {
+"amfitrio": null,
+"motiu": "El nom principal és plover, que no és a la llista; common i ring no en són el nucli.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"common|adj",
+"common|n",
+"ring|n",
+"ring|v"
+]
+},
+"European golden plover|n|daurada grossa ; fusell": {
+"amfitrio": null,
+"motiu": "El nom principal és plover, que no és a la llista; European i golden són modificadors.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"European|adj",
+"European|n",
+"golden|adj"
+]
+},
+"Eurasian golden plover|n|daurada grossa ; fusell": {
+"amfitrio": null,
+"motiu": "El nom principal és plover, que no és a la llista; Eurasian i golden són modificadors.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Eurasian|adj",
+"golden|adj"
+]
+},
+"great white egret|n|agró blanc": {
+"amfitrio": null,
+"motiu": "El nom principal és 'egret', que no és entre les opcions; great i white són modificadors.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"White|n",
+"White|prop_n",
+"great|adj",
+"great|ij",
+"great|n",
+"white|adj",
+"white|n",
+"white|v"
+]
+},
+"African sacred ibis|n|ibis sagrat africà": {
+"amfitrio": null,
+"motiu": "El nom principal és 'ibis', que no hi és; African i sacred són modificadors.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"African|adj",
+"African|n",
+"sacred|adj"
+]
+},
+"great crested grebe|n|cabrellot ; cabussó emplomallat": {
+"amfitrio": null,
+"motiu": "El nom principal és 'grebe', que no hi és; 'crest' no és la mateixa paraula que 'crested' ni dona sentit a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"crest|n",
+"crest|v",
+"great|adj",
+"great|ij",
+"great|n"
+]
+},
+"noodles broth followed by stewed meat and vegetables|n|escudella i carn d'olla": {
+"amfitrio": "broth|n",
+"motiu": "El nucli de la locució és 'broth', que s'tradueix per 'escudella', i la resta de paraules descriuen els complements.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"broth|n",
+"followed|n",
+"follow|v",
+"meat|n",
+"noodle|n",
+"stew|n",
+"vegetable|adj",
+"vegetable|n"
+]
+},
+"to be a millstone around someone's neck|expr|pesar com una llosa ; ser una creu ; ser una pedra a la sabata ; ser una rèmora": {
+"amfitrio": "millstone|n",
+"motiu": "El nom principal que dona sentit a l'expressió és 'millstone', amb les accepcions figurades 'creu' i 'rèmora'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"around|adv",
+"around|prep",
+"millstone|n",
+"neck|n"
+]
+},
+"ius in bello|n|DIH ; dret internacional humanitari ; ius in bello": {
+"amfitrio": null,
+"motiu": "No hi ha entrades possibles.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"petitions and questions|n|precs i preguntes": {
+"amfitrio": "question|n",
+"motiu": "Locució binomial; el nucli és 'questions' (i petitions); s'ubica a question|n, com a 'questions and petitions'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"petition|n",
+"petition|v",
+"question|n",
+"question|v"
+]
+},
+"will o' the-wisp|n|foc fatu ; foc follet": {
+"amfitrio": null,
+"motiu": "'Will' no dona sentit a la locució; 'wisp' no hi és.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"will|n",
+"will|v"
+]
+},
+"noughts and crosses|n|marro ; tres en ratlla": {
+"amfitrio": "cross|n",
+"motiu": "Joc de 'noughts and crosses'; 'cross' com a nom és el substantiu amb sentit propi i adequat; 'nought' només numeral/pronom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cross|adj",
+"cross|n",
+"cross|v",
+"nought|num",
+"nought|pron"
+]
+},
+"trafficking in persons|n|tràfic d'éssers humans ; tràfic de persones": {
+"amfitrio": "trafficking|n",
+"motiu": "El nucli de 'trafficking in persons' és 'trafficking', que s'ajusta millor que 'traffic' a aquesta forma.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"person|n",
+"trafficking|n",
+"traffic|n"
+]
+},
+"neutral fact finding|n|peritatge extrajudicial": {
+"amfitrio": "fact|n",
+"motiu": "El nom 'fact' dona sentit a 'fact finding', mentre que 'neutral' és només un modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fact|n",
+"find|n",
+"find|v",
+"neutral|adj",
+"neutral|n"
+]
+},
+"fruits and vegetables|n|collita ; fruita i verdura ; producte agrícola": {
+"amfitrio": "fruit|n",
+"motiu": "Primer nom de la parella binomial i equivalent principal 'fruita'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fruit|n",
+"vegetable|adj",
+"vegetable|n"
+]
+},
+"ham and cheese toastie|n|biquini": {
+"amfitrio": null,
+"motiu": "Cap entrada és la bona: el nucli de la locució és 'toastie', que no apareix a la llista, i 'ham' i 'cheese' només en són complements.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cheese|n",
+"ham|n"
+]
+},
+"the grosser senses|n|els sentits inferiors": {
+"amfitrio": "sense|n",
+"motiu": "El nom principal de la locució és 'senses', plural de sense|n.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"gross|adj",
+"gross|n",
+"gross|v",
+"sense|n",
+"sense|v"
+]
+},
+"the finer senses|n|els sentits superiors": {
+"amfitrio": "sense|n",
+"motiu": "El nom principal de la locució és 'senses', plural de sense|n.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fine|adj",
+"fine|adv",
+"fine|n",
+"fine|v",
+"sense|n",
+"sense|v"
+]
+},
+"net-zero greenhouse gas emissions|n|emissions netes zero ; neutralitat climàtica ; neutralitat de carboni ; petjada de carboni zero": {
+"amfitrio": "emission|n",
+"motiu": "El nucli de la locució és 'emissions', que dona sentit al terme; 'net-zero' i 'greenhouse gas' només el modifiquen.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"emission|n",
+"gas|n",
+"greenhouse gas|n",
+"greenhouse|n"
+]
+},
+"zero net emissions|n|emissions netes zero ; neutralitat climàtica ; neutralitat de carboni ; petjada de carboni zero": {
+"amfitrio": "emission|n",
+"motiu": "El nom principal és 'emissions', modificat per 'zero net'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"emission|n",
+"net|adj",
+"net|n",
+"net|v",
+"zero|n",
+"zero|num"
+]
+},
+"the pied piper|n|el flautista d'Hamelín": {
+"amfitrio": null,
+"motiu": "El nom principal és 'piper', que no hi és; 'pie' no hi té relació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pie|n",
+"pi|n"
+]
+},
+"the Pied Piper of Hamelin|n|el flautista d'Hamelín": {
+"amfitrio": null,
+"motiu": "El nom principal és 'piper' o Hamelin, que no hi són; 'pie' no hi té relació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pie|n",
+"pi|n"
+]
+},
+"oboe da caccia|n|oboè da caccia ; oboè de cacera": {
+"amfitrio": "oboe|n",
+"motiu": "El nom principal és 'oboe', i 'da caccia' és el qualificatiu que identifica el tipus d'instrument.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"oboe|n"
+]
+},
+"livre de poche|n|llibre de butxaca": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista; és una locució francesa.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"checks and balances|n|controls i equilibris ; límits i contrapesos ; mecanismes de control ; pesos i contrapesos ; sistema de contrapoders institucionals": {
+"amfitrio": "balance|n",
+"motiu": "Locució nominal binomial; 'check' i 'balance' hi tenen pes, però 'balance' (equilibri) dona el sentit institucional i és el nucli de la idea de contrapesos. Es posa a balance|n.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"balance|n",
+"balance|v",
+"check|n",
+"check|v"
+]
+},
+"shaft for utilities|n|arqueta ; pericó": {
+"amfitrio": "shaft|n",
+"motiu": "El nom principal és 'shaft', que designa el pou o conducte; 'utilities' només en precisa l'ús.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shaft|n",
+"utility|n"
+]
+},
+"purchasing power parity|n|PPA ; PPC ; paritat de poder adquisitiu ; paritat de poder de compra": {
+"amfitrio": "purchasing power|n",
+"motiu": "«Purchasing power parity» deriva de «purchasing power», que és l'element nuclear i ja té entrada pròpia amb el sentit de poder adquisitiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"power|n",
+"power|v",
+"purchase|n",
+"purchase|v",
+"purchasing power|n",
+"purchasing|n"
+]
+},
+"the understatement of the year|expr|això és dir poc ; quedar curt": {
+"amfitrio": "understatement|n",
+"motiu": "El nom «understatement» dona sentit a l'expressió; «year» només hi és accessori.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"understatement|n",
+"year|n"
+]
+},
+"quid pro quo|n|compensació ; contrapartida ; intercanvi de favors ; reciprocitat ; recompensa": {
+"amfitrio": "quid|n",
+"motiu": "Locució llatina 'quid pro quo'; el nom 'quid' n'és el primer element nominal. Les entrades 'pro' són gramaticals o d'un altre sentit, per això es tria quid, tot i que el sentit de 'quid' (lliura) no coincideix del tot.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pro|adv",
+"pro|n",
+"pro|prep",
+"quid|n"
+]
+},
+"ebbs and flows|n|anades i vingudes ; fluctuacions ; flux i reflux ; pujades i baixades ; vaivens": {
+"amfitrio": "ebb|n",
+"motiu": "Locució nominal 'ebbs and flows'; el primer element nominal, 'ebb', és l'amfitrió habitual (ebb and flow).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ebb|n",
+"ebb|v",
+"flow|n",
+"flow|v"
+]
+},
+"ups and downs|pl_n|alts i baixos ; avatars ; vaivens ; vicissituds": {
+"amfitrio": null,
+"motiu": "Cap entrada és clarament adequada: 'up' i 'down' són paraules adverbials/gramaticals; l'expressió 'ups and downs' és lexicalitzada com a plural nominal. Es deixa a null.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"down|adj",
+"down|adv",
+"down|n",
+"down|prep",
+"down|v",
+"up|adj",
+"up|adv",
+"up|prep",
+"up|v"
+]
+},
+"twists and turns|n|alts i baixos ; vicissituds": {
+"amfitrio": "twist|n",
+"motiu": "Locució nominal 'twists and turns'; 'twist' és el primer nom i dona sentit a la idea de girs i tombs.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"turn|n",
+"turn|v",
+"twist|n",
+"twist|v"
+]
+},
+"to leave in quicksand|expr|deixar en fals": {
+"amfitrio": "quicksand|n",
+"motiu": "El nom «quicksand» és la paraula amb contingut semàntic; «leave» és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"leave|n",
+"leave|v",
+"quicksand|n"
+]
+},
+"the Holy Scriptures|pl_n|l'Escriptura ; la Bíblia ; la Sagrada Escriptura": {
+"amfitrio": "scripture|n",
+"motiu": "'Holy Scriptures' té com a nucli nominal 'scripture'; és l'entrada que dona sentit a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"holy|adj",
+"scripture|n"
+]
+},
+"aiding and abetting|n|complicitat": {
+"amfitrio": "abet|v",
+"motiu": "'aiding and abetting' és una expressió jurídica fixa; 'abet' hi és la paraula característica i pràcticament només s'usa en aquesta expressió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"abet|v",
+"aid|n",
+"aid|v"
+]
+},
+"appellant in cassation|n|apel·lant ; part recurrent ; recurrent": {
+"amfitrio": "appellant|n",
+"motiu": "El nom principal és «appellant», i «in cassation» només el complementa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"appellant|n"
+]
+},
+"auld lang syne|n|antany ; els temps d'antany ; l'antigor ; pels vells temps": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"old lang syne|n|antany ; els temps d'antany ; l'antigor ; pels vells temps": {
+"amfitrio": "old|adj",
+"motiu": "L'única entrada disponible és 'old', que forma part de la locució 'old lang syne' (variant d'auld lang syne).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"old|adj"
+]
+},
+"baba au rhum|n|borratxo": {
+"amfitrio": "baba|n",
+"motiu": "«Baba» és la primera paraula de la locució i l'única entrada disponible, amb la traducció «borratxo».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"baba|n"
+]
+},
+"lignes dans l'image|n|formació de bandes": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible; és una locució francesa.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"common two-banded seabream|n|variada ; vidriada": {
+"amfitrio": null,
+"motiu": "Només hi ha 'common', que és un adjectiu qualificatiu del nom d'una espècie; l'amfitrió correcte seria 'seabream', que no és a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"common|adj",
+"common|n"
+]
+},
+"bastion host gateway|n|equip bastió": {
+"amfitrio": "bastion host|n",
+"motiu": "«Bastion host gateway» conté «bastion host», terme tècnic amb entrada pròpia i la mateixa traducció, equip bastió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bastion host|n",
+"bastion|n",
+"host|n",
+"host|v"
+]
+},
+"bits and bobs|n|andròmines ; trastos": {
+"amfitrio": "bit|n",
+"motiu": "«Bits and bobs» és una expressió fixa que significa 'andròmines'. La paraula amb més contingut és «bit», que és el nom principal. «Bob» no és clarament millor, i «bits» només té el sentit de 'vergonyes'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bits|pl_n",
+"bit|n",
+"bob|n"
+]
+},
+"black hat hacker|n|pirata": {
+"amfitrio": "hat|n",
+"motiu": "«Black hat hacker» és un pirata informàtic. L'entrada «hat» és la millor opció entre les possibles, ja que «black hat» és una unitat amb «hat» com a nucli. «Hit» no hi té relació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Black|n",
+"black|adj",
+"black|n",
+"hat|n",
+"hit|n",
+"hit|v"
+]
+},
+"dryland dipper dredge|n|pala excavadora": {
+"amfitrio": null,
+"motiu": "«Dredge» no és entre les opcions, i «dryland» només és un adjectiu modificador. No és adequat com a amfitrió d'una pala excavadora.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dryland|adj"
+]
+},
+"victory for forfait|n|victòria per incompareixença": {
+"amfitrio": "victory|n",
+"motiu": "«Victory» és el nom principal de la locució i l'única entrada disponible.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"victory|n"
+]
+},
+"case for jewels|n|joier": {
+"amfitrio": "jewel|n",
+"motiu": "«Case for jewels» es tradueix per «joier», i el nom que dona sentit a la locució és «jewel». «Case» és més genèric.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"case|n",
+"case|v",
+"jewel|n"
+]
+},
+"fille de chambre|n|cambrera ; minyona": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"RCD Espanyol suppoter|n|espanyolista ; periquito": {
+"amfitrio": "RCD Espanyol|n",
+"motiu": "L'entrada «RCD Espanyol» ja té la traducció «espanyolista» i el seguidor n'és una derivació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"RCD Espanyol|n"
+]
+},
+"café au lait|n|cafè amb llet ; llet i cafè": {
+"amfitrio": "café|n",
+"motiu": "«Café au lait» conté «café», l'única paraula amb entrada pròpia; «au» i «lait» no hi són.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"café|n"
+]
+},
+"go no sen|n|contraatac ; gonosen ; kaeshi": {
+"amfitrio": null,
+"motiu": "És un terme manllevat del japonès i de judo. «Go» no hi aporta el sentit, i a més és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"go|n",
+"go|v"
+]
+},
+"eight oars with coxswain|n|vuit ; vuit amb timoner": {
+"amfitrio": "oar|n",
+"motiu": "«Eight oars with coxswain» és una modalitat de rem; «oar» és el nom concret amb sentit, mentre que «eight» és un numeral.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"eight|n",
+"eight|num",
+"oar|n"
+]
+},
+"potassium hydrogen tartrate|n|crémor ; tartrat àcid de potassi ; tartrà ; tàrtar": {
+"amfitrio": "potassium|n",
+"motiu": "El nom principal de la locució és el compost de potassi; «hydrogen» només és part del nom químic. Se situa a l'entrada del primer element, potassium.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hydrogen|n",
+"potassium|n"
+]
+},
+"crème de menthe|n|menta": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"subsistence and travel allowances|pl_n|dieta ; dietes": {
+"amfitrio": "allowance|n",
+"motiu": "El nucli semàntic és «allowances», que es tradueix com a 'dieta'. L'entrada «allowance|n» inclou el sentit de 'dieta'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"allowance|n",
+"subsistence|n",
+"travel|n",
+"travel|v"
+]
+},
+"bag under the eyes|n|ullera": {
+"amfitrio": "bag|n",
+"motiu": "La locució és «bag under the eyes», i el nom principal que li dona sentit és bag (bossa sota els ulls).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bag|n",
+"eye|n",
+"eye|v"
+]
+},
+"donation inter vivos|n|donació en vida": {
+"amfitrio": "donation|n",
+"motiu": "El nom principal és donation; inter vivos és un modificador llatí i l'entrada inter|v no hi té relació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"donation|n",
+"inter|v"
+]
+},
+"equality of votes|n|empat ; paritat de vots": {
+"amfitrio": "vote|n",
+"motiu": "El nom principal que dona sentit a la locució és «votes», és a dir, «vote|n». «Equality» no és entre les opcions.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"vote|n",
+"vote|v"
+]
+},
+"eau de toilette|n|aigua de colònia ; eau de toilette": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"red dead man's fingers|n|maneta": {
+"amfitrio": "finger|n",
+"motiu": "«Red dead man's fingers» és el nom d'un animal (zoologia) i el nucli nominal és «fingers». L'entrada «finger|n» és la més adequada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dead|adj",
+"dead|n",
+"finger|n",
+"finger|v",
+"rede|v",
+"red|adj",
+"red|n"
+]
+},
+"dead man's fingers|n|maneta": {
+"amfitrio": "finger|n",
+"motiu": "«Dead man's fingers» és un nom que designa un animal (alcionari); el nom principal és fingers, a l'entrada finger|n.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dead|adj",
+"dead|n",
+"finger|n",
+"finger|v"
+]
+},
+"breaking and entering|n|efracció ; invasió de propietat privada ; robatori ; violació de domicili": {
+"amfitrio": "break|v",
+"motiu": "La locució és «breaking and entering», formada a partir de break (in) i enter. Entre els verbs, break és el principal, ja que designa l'acte d'efracció; enter és més auxiliar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"breaking|adj",
+"breaking|n",
+"break|n",
+"break|v",
+"enter|ij",
+"enter|n",
+"enter|v"
+]
+},
+"have a good trip|expr|bon viatge": {
+"amfitrio": "trip|n",
+"motiu": "L'expressió «have a good trip» té com a paraula amb contingut semàntic principal trip (viatge); have és un verb lleuger i good és un modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"good|adj",
+"good|adv",
+"good|n",
+"good|pl_n",
+"have|n",
+"have|v",
+"trip|n",
+"trip|v"
+]
+},
+"bury the lede|expr|amagar la notícia ; deixar el més important per al final ; endarrerir la notícia principal": {
+"amfitrio": "lede|n",
+"motiu": "L'expressió «bury the lede» es refereix a lede, el terme periodístic que dona sentit a la locució; bury és el verb, però lede és més específic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bury|v",
+"lede|n"
+]
+},
+"loins and ends|pl_n|illada ; llom ; mitjana": {
+"amfitrio": "loin|n",
+"motiu": "La locució és un plural de loin amb end; les traduccions coincideixen amb loin|n (illada; mitjana; llom), que és el nom principal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"end|adj",
+"end|ij",
+"end|n",
+"end|v",
+"loins|n",
+"loin|n"
+]
+},
+"carte du jour|n|carta ; menú": {
+"amfitrio": "carte|n",
+"motiu": "L'única entrada possible és carte, que té les mateixes traduccions (carta; menú).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"carte|n"
+]
+},
+"undeliverable as adressed|n|devolució": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"baby not yet on solids|n|lactant": {
+"amfitrio": "baby|n",
+"motiu": "El nom principal de la locució és baby (nadó que encara no menja sòlids).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"baby|n",
+"baby|v",
+"not yet|adv",
+"solid|adj",
+"solid|n",
+"yet|adv",
+"yet|conj"
+]
+},
+"odds and ends|pl_n|barreja ; brossa ; calaix de sastre ; mescla ; objecte sense valor ; petits objectes ; rampoines ; trastos": {
+"amfitrio": "odd|n",
+"motiu": "«Odds and ends» és una expressió fixa. El primer element lèxic és «odds», i l'entrada «odds|pl_n» té sentits que no hi encaixen. L'entrada «odd|n» és la forma base més raonable com a amfitrió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"end|adj",
+"end|ij",
+"end|n",
+"end|v",
+"odds|pl_n",
+"odd|adj",
+"odd|n"
+]
+},
+"Sheffield Wednesday FC|n|Sheffield Wednesday FC": {
+"amfitrio": null,
+"motiu": "És un nom propi d'un club de futbol. «Wednesday» no n'és el nucli, i posar-lo allà no seria adequat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Wednesday|n"
+]
+},
+"pas de deux|n|duet": {
+"amfitrio": null,
+"motiu": "L'única opció, «pa», no té res a veure amb la locució francesa «pas de deux»; no és un amfitrió vàlid.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pa|n"
+]
+},
+"student who passed|n|alumne aprovat ; aprovat": {
+"amfitrio": "student|n",
+"motiu": "El nom principal és student, amb el sentit d'alumne aprovat; pass és part de la clàusula de relatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pass|n",
+"pass|v",
+"student|n"
+]
+},
+"pavement word and symbol markings|pl_n|inscripció": {
+"amfitrio": "pavement|n",
+"motiu": "Les marques sobre el paviment són el nucli de la locució; pavement és el nom que la contextualitza (transports/carretera).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Word|n",
+"pavement|n",
+"symbol|n",
+"word|n"
+]
+},
+"person from Ribagorça|n|ribagorçà": {
+"amfitrio": "person|n",
+"motiu": "L'única entrada possible és 'person', que és el nom principal de la locució 'person from Ribagorça'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"person|n"
+]
+},
+"pins and needles|n|formigueig": {
+"amfitrio": "needle|n",
+"motiu": "«Pins and needles» és un nom i el sentit de formigueig prové de «needle» (agulles). «Pin» també hi seria possible, però «needle» és el nucli més adequat. «Pins» és un plural sense relació amb el sentit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"needle|n",
+"needle|v",
+"pins|pl_n",
+"pin|n",
+"pin|v"
+]
+},
+"ski slope groomer|n|maquinista": {
+"amfitrio": "slope|n",
+"motiu": "El nom 'slope' (pista) dona sentit a la locució 'ski slope groomer'; 'ski' és només un modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ski|n",
+"slope|n",
+"slope|v"
+]
+},
+"nom de guerre|n|pseudònim": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"radio detection and ranging|n|radar ; radiodetector": {
+"amfitrio": "radio|n",
+"motiu": "La locució és el desenvolupament de l'acrònim 'radar' i comença per 'radio'. Entre les opcions, 'radio' és la millor per a un cercle de tecnologia de ràdio.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"detection|n",
+"radio|n",
+"radio|v",
+"range|n",
+"range|v"
+]
+},
+"restitutio in integrum|n|restitució ; restitutio in integrum": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"mal de mer|n|mareig": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"share in a co-operative|n|participació": {
+"amfitrio": "share|n",
+"motiu": "El nom 'share' (participació) és el nucli de 'share in a co-operative'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"share|n",
+"share|v"
+]
+},
+"skull and crossbones|n|calavera": {
+"amfitrio": "skull|n",
+"motiu": "'Skull' és l'únic nom principal disponible i dona sentit a 'skull and crossbones' (calavera).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"skull|n"
+]
+},
+"snakes and ladders|n|oca": {
+"amfitrio": "snake|n",
+"motiu": "El joc «snakes and ladders» es posa a «snake», el primer nom de la coordinació, que dona nom al joc.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ladder|n",
+"snake|n"
+]
+},
+"subpoena ad testificandum|n|citació ; citació a dia cert ; citació judicial ; compareixença ; convocatòria ; requeriment": {
+"amfitrio": "subpoena|n",
+"motiu": "'Subpoena' és el nom principal de la locució llatina 'subpoena ad testificandum'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ad|n",
+"subpoena|n"
+]
+},
+"the survival of the fittest|expr|la llei del més fort": {
+"amfitrio": "survival|n",
+"motiu": "El nom 'survival' és el nucli de 'the survival of the fittest'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fit|adj",
+"fit|n",
+"fit|v",
+"survival|n"
+]
+},
+"weights and measures|n|pesos i mesures": {
+"amfitrio": "weight|n",
+"motiu": "«Weights and measures» és un nom i el primer element, «weight», n'és el nucli, en la forma de nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"measure|n",
+"measure|v",
+"weight|n",
+"weight|v"
+]
+},
+"terminus ad quem|n|llindar ; límit ; punt final": {
+"amfitrio": "terminus|n",
+"motiu": "'Terminus' és el nom principal de la locució llatina 'terminus ad quem'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ad|n",
+"terminus|n"
+]
+},
+"casting out nines|n|prova del nou": {
+"amfitrio": "nine|n",
+"motiu": "La locució 'casting out nines' es refereix als nous; 'nine' és el nom que dona sentit a la prova del nou, millor que el verb 'cast'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"casting|n",
+"cast|n",
+"cast|v",
+"nine|n",
+"nine|num"
+]
+},
+"thousands and millions|pl_n|milers ; milers i milers ; sens fi": {
+"amfitrio": "million|num",
+"motiu": "La locució 'thousands and millions' expressa quantitat enorme; 'million' és l'element més significatiu. 'Thousands' ja té entrada pròpia, però 'million' és més adient com a amfitrió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"million|num",
+"thousands|pl_n",
+"thousand|num"
+]
+},
+"pins and needles|n|formigueig ; formigó": {
+"amfitrio": "needle|n",
+"motiu": "«Pins and needles» és un nom i el sentit de formigueig prové de «needle» (agulles). «Pin» també hi seria possible, però «needle» és el nucli més adequat. «Pins» és un plural sense relació amb el sentit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"needle|n",
+"needle|v",
+"pins|pl_n",
+"pin|n",
+"pin|v"
+]
+},
+"city government offices|pl_n|ajuntament ; casa de la ciutat ; casa de la vila": {
+"amfitrio": "office|n",
+"motiu": "'City government offices' = ajuntament; el nom principal és 'office' (plural), que dona el sentit d'edifici administratiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"city government|n",
+"city|n",
+"government|n",
+"office|n"
+]
+},
+"district council offices|pl_n|ajuntament ; casa de la ciutat ; casa de la vila": {
+"amfitrio": "office|n",
+"motiu": "'District council offices' = ajuntament; el nom principal és 'office', que dona el sentit d'edifici administratiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"council|n",
+"district council|n",
+"district|n",
+"office|n"
+]
+},
+"treatment for stiffening|n|aprest": {
+"amfitrio": "treatment|n",
+"motiu": "El nom principal de la locució és 'treatment'; 'stiffen' és només el complement.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"stiffen|v",
+"treatment|n"
+]
+},
+"Sturm und Drang|n|daltabaix ; turbulència": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"valet de chambre|n|ajudant de cambra ; assistent ; criat ; home de confiança": {
+"amfitrio": "valet|n",
+"motiu": "'Valet' és el nom que dona sentit a 'valet de chambre', i l'entrada ja en conté les traduccions.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"valet|n"
+]
+},
+"the whole shebang|n|tot plegat": {
+"amfitrio": "whole|n",
+"motiu": "La locució és nominal ('tot plegat') i 'whole' com a nom n'és el nucli semàntic; 'shebang' no hi és com a entrada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"whole|adj",
+"whole|n"
+]
+},
+"Little Joe from Kokomo|n|4 ; quatre": {
+"amfitrio": "Little Joe|n",
+"motiu": "L'entrada 'Little Joe' té exactament la traducció 4/quatre, del joc de daus.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Little Joe|n",
+"little|adj",
+"little|adv",
+"little|det"
+]
+},
+"Jimmie Hicks from the sticks|n|6 ; sis": {
+"amfitrio": "Jimmie Hicks|n",
+"motiu": "L'entrada 'Jimmie Hicks' té la traducció 6/sis i correspon a aquesta expressió dels daus.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Jimmie Hicks|n",
+"hick|n",
+"stick|n",
+"stick|v"
+]
+},
+"eighter from Decatur|n|8 ; huit ; vuit": {
+"amfitrio": "eighter|n",
+"motiu": "'Eighter' és el nucli de la locució i la traducció coincideix (vuit).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"eighter|n"
+]
+},
+"Nina from Carolina|n|9 ; nou": {
+"amfitrio": "Nina|n",
+"motiu": "'Nina' és el terme dels daus per al 9, i la locució en deriva.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Nina|n"
+]
+},
+"Nina from Pasadena|n|9 ; nou": {
+"amfitrio": "Nina|n",
+"motiu": "'Nina' és el terme dels daus per al 9, i la locució en deriva.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Nina|n"
+]
+},
+"skidder with log grips|n|tractor forestal amb grapa": {
+"amfitrio": "skidder|n",
+"motiu": "El nucli de la locució és 'skidder' (tractor forestal); 'log grips' només és una especificació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"grip|n",
+"grip|v",
+"log|n",
+"skidder|n"
+]
+},
+"in face of|prep|a pesar de ; malgrat": {
+"amfitrio": "face|n",
+"motiu": "'In face of' és una locució preposicional amb el nom 'face' com a paraula principal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"face|n",
+"face|v"
+]
+},
+"in face of|prep|davant ; enfront de": {
+"amfitrio": "face|n",
+"motiu": "'In face of' és una locució preposicional amb el nom 'face' com a paraula principal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"face|n",
+"face|v"
+]
+},
+"on the brink|expr|a un pas del desastre ; al caire de l'abisme ; al límit ; en perill extrem": {
+"amfitrio": "brink|n",
+"motiu": "'On the brink' té com a nucli el nom 'brink' (caire, límit).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"brink|n"
+]
+},
+"on the edge|expr|a un pas del desastre ; al caire de l'abisme ; al límit ; en perill extrem": {
+"amfitrio": "edge|n",
+"motiu": "El nom 'edge' dona sentit a la locució 'on the edge'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"edge|n",
+"edge|v"
+]
+},
+"in connection with|prep|amb relació a ; en relació amb": {
+"amfitrio": "connection|n",
+"motiu": "La preposició composta 'in connection with' va a l'entrada del nom 'connection'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"connection|n"
+]
+},
+"by dint of|prep|a còpia de ; a força de": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"in favor of|prep|a favor de ; en favor de ; pro": {
+"amfitrio": "favor|n",
+"motiu": "El nom 'favor' és el nucli de 'in favor of'; 'in favor|adv' no és una entrada adequada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"favor|n",
+"favor|v",
+"in favor|adv"
+]
+},
+"with the exception of|prep|a excepció de ; llevat de": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"at the end of|prep|a les acaballes de": {
+"amfitrio": "end|n",
+"motiu": "'End' com a nom és el nucli de 'at the end of'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"end|adj",
+"end|ij",
+"end|n",
+"end|v"
+]
+},
+"by the by|expr|per cert ; sigui dit de passada ; tot sigui dit": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to tighten the screw|expr|constrènyer ; refrenar ; reprimir": {
+"amfitrio": "screw|n",
+"motiu": "El nom 'screw' dona sentit a l'expressió; 'tighten' és només el verb que l'acompanya i 'screw|n' és el sentit de caragol.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"screw|n",
+"screw|v",
+"tighten|v"
+]
+},
+"to turn the screw|expr|constrènyer ; refrenar ; reprimir": {
+"amfitrio": "screw|n",
+"motiu": "'Turn' és un verb genèric; el nom 'screw' (caragol) és el nucli de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"screw|n",
+"screw|v",
+"turn|n",
+"turn|v"
+]
+},
+"be able to|v|poder ; saber ; ∅": {
+"amfitrio": "be able|v",
+"motiu": "L'entrada 'be able' tradueix poder/saber i és la forma verbal que correspon a 'be able to'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"able|adj",
+"be able|v"
+]
+},
+"to be aware of|expr|tenir present": {
+"amfitrio": "aware|adj",
+"motiu": "L'adjectiu 'aware' és el nucli de 'be aware of'; l'entrada 'be aware|v' té traduccions errònies (ignorar).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"aware|adj",
+"be aware|v"
+]
+},
+"to bring to mind|expr|evocar ; fer venir a la memòria ; portar el record": {
+"amfitrio": "mind|n",
+"motiu": "'Bring to mind': el nom 'mind' dona sentit a la locució; 'bring' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bring|v",
+"mind|n",
+"mind|v"
+]
+},
+"to discontinue the proceedings|v|sobreseure": {
+"amfitrio": "proceedings|pl_n",
+"motiu": "El nom 'proceedings' (actuacions judicials) és el nucli de 'discontinue the proceedings', en àmbit jurídic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"discontinue|n",
+"discontinue|v",
+"proceedings|n",
+"proceedings|pl_n",
+"proceeding|n"
+]
+},
+"to get a flat tyre|v|punxar": {
+"amfitrio": "flat|n",
+"motiu": "'Flat' com a nom inclou el sentit 'roda punxada', que dona sentit a 'get a flat tyre'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"flat|adj",
+"flat|n",
+"get|v"
+]
+},
+"to be aware of|expr|estar assabentat de ; saber ; ser coneixedor de ; ser conscient de ; ser sabedor de ; tenir coneixement de": {
+"amfitrio": "aware|adj",
+"motiu": "L'adjectiu 'aware' és el nucli de 'be aware of'; 'be' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"aware|adj",
+"be aware|v"
+]
+},
+"to keep an eye on|expr|observar ; seguir ; vigilar": {
+"amfitrio": "eye|n",
+"motiu": "El nom 'eye' dona sentit a la locució; 'keep' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"eye|n",
+"eye|v",
+"keep|n",
+"keep|v"
+]
+},
+"to keep an eye on|expr|estar a sobre de ; estar al cas de ; estar pendent de ; no llevar els ulls de damunt ; no perdre d'ull ; no perdre de vista ; vetllar per": {
+"amfitrio": "eye|n",
+"motiu": "El nom principal és 'eye'; 'keep' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"eye|n",
+"eye|v",
+"keep|n",
+"keep|v"
+]
+},
+"to be on the hunt|expr|anar a la caça": {
+"amfitrio": "hunt|n",
+"motiu": "La locució 'on the hunt' es basa en el nom 'hunt'; 'be' és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hunt|n",
+"hunt|v"
+]
+},
+"to get back on your feet|v|guarir ; guarir-se ; millorar ; recuperar-se ; refer-se ; restablir-se": {
+"amfitrio": "foot|n",
+"motiu": "El nom 'foot' (on your feet) és el que dona sentit a la locució; 'get' és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"back|adj",
+"back|adv",
+"back|n",
+"back|v",
+"foot|n",
+"get|v"
+]
+},
+"go to bed|v|retirar-se": {
+"amfitrio": "bed|n",
+"motiu": "El nom 'bed' és la paraula clau; 'go' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bed|n",
+"go to|v",
+"go|n",
+"go|v"
+]
+},
+"to small to pieces|v|destrossar ; esmicolar ; estavellar": {
+"amfitrio": "piece|n",
+"motiu": "A «to small to pieces» el nom principal que dona sentit a la locució és «pieces» (a trossos), per això va a piece|n. «Small» hi és probablement un error o un element secundari.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"piece|n",
+"piece|v",
+"small|adj"
+]
+},
+"to keep under surveillance|v|seguir ; vigilar": {
+"amfitrio": "surveillance|n",
+"motiu": "El nom 'surveillance' dona el sentit; 'keep' és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"keep|n",
+"keep|v",
+"surveillance|n"
+]
+},
+"to keep an eye out|expr|estar alerta": {
+"amfitrio": "eye|n",
+"motiu": "El nom 'eye' és la paraula amb sentit; 'keep' és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"eye|n",
+"eye|v",
+"keep|n",
+"keep|v"
+]
+},
+"to huff and puff|expr|deixar anar esbufecs ; esbufegar": {
+"amfitrio": "huff|v",
+"motiu": "Locució binomial; s'assigna al primer element, el verb 'huff', que només existeix com a verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"huff|v",
+"puff|adj",
+"puff|ij",
+"puff|n",
+"puff|v"
+]
+},
+"to huff and puff|expr|treure un pam de llengua": {
+"amfitrio": "huff|v",
+"motiu": "Locució binomial; s'assigna al primer element, el verb 'huff'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"huff|v",
+"puff|adj",
+"puff|ij",
+"puff|n",
+"puff|v"
+]
+},
+"to huff and puff|expr|bullir d'indignació, ; estar que trina ; treure foc pels queixals": {
+"amfitrio": "huff|v",
+"motiu": "Locució binomial; s'assigna al primer element, el verb 'huff'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"huff|v",
+"puff|adj",
+"puff|ij",
+"puff|n",
+"puff|v"
+]
+},
+"to wax and wane|v|fluctuar ; oscil·lar ; tenir alts i baixos ; tenir cicles d'auge i decadència": {
+"amfitrio": "wax|v",
+"motiu": "Locució binomial verbal; s'assigna al primer verb, 'wax' (créixer), que és el sentit lunar en aquesta expressió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"wane|n",
+"wane|v",
+"wax|n",
+"wax|v"
+]
+},
+"to ebb and flow|v|fluctuar ; oscil·lar ; tenir alts i baixos ; tenir cicles d'auge i decadència": {
+"amfitrio": "ebb|v",
+"motiu": "Locució binomial verbal 'ebb and flow'; s'assigna al primer element, el verb 'ebb'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ebb|n",
+"ebb|v",
+"flow|n",
+"flow|v"
+]
+},
+"to file for bankruptcy|expr|declarar-se en fallida ; fer fallida ; sol·licitar el concurs de creditors": {
+"amfitrio": "bankruptcy|n",
+"motiu": "El nom bankruptcy dona sentit a la locució; file és un verb força general.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bankruptcy|n",
+"file for|v",
+"file|n",
+"file|v"
+]
+},
+"to fall to pieces|v|caure a trossos ; desagregar-se ; desintegrar-se ; disgregar-se ; fragmentar-se ; partir-se ; rompre's ; trencar-se": {
+"amfitrio": "piece|n",
+"motiu": "A «fall to pieces» el nom «pieces» és el que dona sentit a la locució, i «fall» és un verb lleuger o de moviment. Per això va a piece|n.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fall|adj",
+"fall|n",
+"fall|v",
+"piece|n",
+"piece|v"
+]
+},
+"to shift into gear|v|arrencar ; posar primera": {
+"amfitrio": "gear|n",
+"motiu": "El nom gear és el substantiu clau de la locució (shift into gear); shift és el verb, però el nom dona el sentit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"gear|n",
+"shift|n",
+"shift|v"
+]
+},
+"to adjust the blade|expr|donar ferro ; donar fulla": {
+"amfitrio": "blade|n",
+"motiu": "Blade és el nom principal, i té l'accepció 'ferro' pròpia de la fusteria.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"adjust|v",
+"blade|n"
+]
+},
+"to set the iron|expr|donar ferro ; donar fulla": {
+"amfitrio": "iron|n",
+"motiu": "Iron és el nom principal de la locució, amb el sentit de ferro del ribot.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"iron|n",
+"iron|v",
+"set|adj",
+"set|n",
+"set|v"
+]
+},
+"to adjust the blade|expr|llevar ferro ; llevar fulla": {
+"amfitrio": "blade|n",
+"motiu": "Blade és el nom principal de la locució i té el sentit de ferro/fulla.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"adjust|v",
+"blade|n"
+]
+},
+"to retract the iron|expr|llevar ferro ; llevar fulla": {
+"amfitrio": "iron|n",
+"motiu": "Iron és el nom que dona sentit a la locució (ferro del ribot).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"iron|n",
+"iron|v",
+"retract|v"
+]
+},
+"to pay heed to|expr|atendre ; parar atenció a": {
+"amfitrio": "heed|n",
+"motiu": "Heed és el nom que dona sentit a la locució; pay és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"heed|n",
+"heed|v",
+"pay|n",
+"pay|v"
+]
+},
+"to take into consideration|expr|considerar ; tenir en compte": {
+"amfitrio": "consideration|n",
+"motiu": "Consideration és el nom principal; take és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"consideration|n",
+"take|n",
+"take|v"
+]
+},
+"to take into consideration|expr|reflexionar ; sotmetre a consideració": {
+"amfitrio": "consideration|n",
+"motiu": "Consideration és el nom principal; take és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"consideration|n",
+"take|n",
+"take|v"
+]
+},
+"to be ensnared by|expr|caure": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista. «Ensnared» no hi apareix, i cap altra opció no és clarament la bona.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to pull a fast one|expr|albardar ; enredar ; entabanar": {
+"amfitrio": "fast|adj",
+"motiu": "No hi ha cap nom; pull és un verb poc específic i fast one és el nucli de l'expressió. Fast és l'element amb contingut.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fast|adj",
+"fast|adv",
+"fast|n",
+"pull|n",
+"pull|v"
+]
+},
+"to get a move on|expr|afanyar-se": {
+"amfitrio": "move|n",
+"motiu": "Move és el nom que dona sentit a la locució (get a move on); get és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"get|v",
+"move on|v",
+"move|n",
+"move|v"
+]
+},
+"to come to a halt|expr|paralitzar-se": {
+"amfitrio": "halt|n",
+"motiu": "Halt és el nom que dona sentit a la locució; come és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"come to|v",
+"come|n",
+"come|v",
+"halt|adj",
+"halt|n",
+"halt|v"
+]
+},
+"to come to mind|v|acudir-se ; ocórrer ; ocórrer-se ; venir al cap": {
+"amfitrio": "mind|n",
+"motiu": "La locució «come to mind» ja és una subentrada de «come to», però l'amfitrió ha de ser el nom que dona sentit, 'mind'; 'come' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"come to|v",
+"come|n",
+"come|v",
+"mind|n",
+"mind|v"
+]
+},
+"to be in short supply|expr|escassejar": {
+"amfitrio": "supply|n",
+"motiu": "El nom principal que dona sentit a «in short supply» és 'supply'; 'short' és només un modificador i 'be' és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"in short|adv",
+"short supply|n",
+"short|adj",
+"short|n",
+"supply|n",
+"supply|v"
+]
+},
+"to be to do|expr|tenir a veure ; tractar": {
+"amfitrio": null,
+"motiu": "Només hi ha 'do', verb lleuger, i la locució no té cap nom ni paraula amb contingut que serveixi d'amfitrió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"do|n",
+"do|v"
+]
+},
+"to flip through the channels|v|fer zàping ; saltar d'un canal a l'altre": {
+"amfitrio": "channel|n",
+"motiu": "«Channel» és el nom principal que dona sentit a la locució (canals de televisió), per tant va a channel|n.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"channel|n",
+"channel|v",
+"flip|n",
+"flip|v",
+"through|adj",
+"through|prep"
+]
+},
+"to take a look|v|donar un colp d'ull ; donar un cop d'ull ; donar una ullada": {
+"amfitrio": "look|n",
+"motiu": "«take a look» té com a nucli el nom 'look'; 'take' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"look|n",
+"look|v",
+"take|n",
+"take|v"
+]
+},
+"to have a look|v|donar un colp d'ull ; donar un cop d'ull ; donar una ullada": {
+"amfitrio": "look|n",
+"motiu": "«have a look» té com a nucli el nom 'look'; 'have' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"have|n",
+"have|v",
+"look|n",
+"look|v"
+]
+},
+"to take a glance|v|donar un colp d'ull ; donar un cop d'ull ; donar una ullada": {
+"amfitrio": "glance|n",
+"motiu": "«take a glance» té com a nucli el nom 'glance'; 'take' és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"glance|n",
+"glance|v",
+"take|n",
+"take|v"
+]
+},
+"to have a glance|v|donar un colp d'ull ; donar un cop d'ull ; donar una ullada": {
+"amfitrio": "glance|n",
+"motiu": "«have a glance» té com a nucli el nom 'glance'; 'have' és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"glance|n",
+"glance|v",
+"have|n",
+"have|v"
+]
+},
+"to make available to all|v|universalitzar": {
+"amfitrio": "available|adj",
+"motiu": "No hi ha cap nom; 'make' és lleuger, i l'adjectiu 'available' és la paraula amb contingut.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"available|adj",
+"make|n",
+"make|v"
+]
+},
+"to bring into general use|v|universalitzar": {
+"amfitrio": "use|n",
+"motiu": "El nom 'use' dona sentit a «bring into general use»; 'bring' és gairebé lleuger i 'general' és només modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bring|v",
+"general|adj",
+"general|n",
+"use|n",
+"use|v"
+]
+},
+"to be a goner|expr|estar ben llest ; estar fotut ; estar llest ; estar perdut ; ser un fracassat": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista. «Goner» hauria de ser l'amfitrió, però no hi és.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"to be captivated by|v|extasiar-se": {
+"amfitrio": "captivate|v",
+"motiu": "«To be captivated by» és la forma passiva del verb captivate, que és l'element que dona sentit a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"captivate|v"
+]
+},
+"to be mesmerized by|v|extasiar-se": {
+"amfitrio": "mesmerize|v",
+"motiu": "«To be mesmerized by» és la forma passiva del verb mesmerize, que és l'element que dona sentit a la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mesmerize|v"
+]
+},
+"to be of two minds|expr|estar entre dues aigües ; estar indecís ; nedar entre dues aigües ; no estar en mar ni en terra ; tenir sentiments oposats": {
+"amfitrio": "mind|n",
+"motiu": "La locució idiomàtica és de two minds; el nom principal és mind, no el numeral.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mind|n",
+"mind|v",
+"two|n",
+"two|num"
+]
+},
+"to be in two minds|expr|estar entre dues aigües ; estar indecís ; nedar entre dues aigües ; no estar en mar ni en terra ; tenir sentiments oposats": {
+"amfitrio": "mind|n",
+"motiu": "La locució idiomàtica és in two minds; el nom principal és mind.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mind|n",
+"mind|v",
+"two|n",
+"two|num"
+]
+},
+"to get your feet firmly under the table|v|apoltronar-se": {
+"amfitrio": "foot|n",
+"motiu": "El nom clau és foot (feet) dins l'expressió idiomàtica; table és secundari i get és lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"firmly|adv",
+"foot|n",
+"get|v",
+"table|n",
+"table|v"
+]
+},
+"to not manage to|v|no acabar de": {
+"amfitrio": "manage|v",
+"motiu": "El verb principal és manage; 'not manage' és només una variant negada i no és el lloc natural de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"manage|v",
+"not manage|v"
+]
+},
+"not to be able to|v|no acabar de": {
+"amfitrio": "able|adj",
+"motiu": "La paraula amb sentit és l'adjectiu able; 'be able' conté el verb lleuger be, i la locució va a able.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"able|adj",
+"be able|v"
+]
+},
+"not to bother to explain|v|no voler perdre el temps en explicacions": {
+"amfitrio": "bother|v",
+"motiu": "El verb bother (no molestar-se a fer alguna cosa) dona sentit a la locució; explain és complement.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bother|n",
+"bother|v",
+"explain|v"
+]
+},
+"at the slightest|adv|a la mínima": {
+"amfitrio": "slightest|adj",
+"motiu": "«at the slightest» conté l'adjectiu superlatiu 'slightest', que dona sentit a la locució ('a la mínima').",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"slightest|adj",
+"slight|adj",
+"slight|n"
+]
+},
+"before the current era|adv|ANE ; a. de la n. e. ; a. n. e. ; abans de la nostra era": {
+"amfitrio": "era|n",
+"motiu": "El nom principal de «before the current era» és 'era'; 'before' i 'current' són modificadors.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"before|adv",
+"before|conj",
+"before|prep",
+"current|adj",
+"current|n",
+"era|n"
+]
+},
+"on a shoestring|adv|amb una sabata i una espardenya": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista; no es pot triar-ne cap.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"on a tightrope|adv|en la corda fluixa": {
+"amfitrio": null,
+"motiu": "No hi ha cap entrada possible a la llista; no es pot triar-ne cap.",
+"model": "claude-sonnet-5-5",
+"candidats": []
+},
+"at an appropriate time|adv|oportunament ; pertinentment": {
+"amfitrio": "time|n",
+"motiu": "El nom 'time' és el nucli semàntic de «at an appropriate time»; 'appropriate' només el modifica.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"appropriate|adj",
+"appropriate|v",
+"time|n",
+"time|v"
+]
+},
+"walking a tightrope|adv|en la corda fluixa": {
+"amfitrio": "walk|v",
+"motiu": "La locució és una forma de 'walk a tightrope', amb el verb 'walk' com a nucli; 'tightrope' no hi és com a entrada. 'Walk' verb és el lema de 'walking'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"walking|adj",
+"walking|n",
+"walk|n",
+"walk|v"
+]
+},
+"requiescat in pace|expr|descansa en pau ; requiescat in pace": {
+"amfitrio": null,
+"motiu": "«Requiescat in pace» és llatí i 'pace' aquí no és el nom anglès 'pace' (ritme); cap entrada no és correcta.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pace|n",
+"pace|v"
+]
+},
+"to feel one's oats|v|sentir-se algú ; sentir-se important": {
+"amfitrio": "oats|n",
+"motiu": "El nom 'oats' dona sentit a l'expressió idiomàtica 'feel one's oats'; 'feel' és un verb poc específic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"feel|n",
+"feel|v",
+"oats|n",
+"oat|n"
+]
+},
+"laughing out loud|expr|baquejar-se de riure ; petar-se de riure ; trencar-se de riure": {
+"amfitrio": "laugh|v",
+"motiu": "«Laughing out loud» deriva del verb 'laugh' (riure fort); és el nucli de l'expressió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"laugh|n",
+"laugh|v",
+"loud|adj",
+"loud|adv"
+]
+},
+"undeliverable as addressed|n|devolució": {
+"amfitrio": "address|n",
+"motiu": "En «undeliverable as addressed», 'addressed' ve d'adreça (correus); el nom 'address' és el més adequat com a amfitrió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"address|n",
+"address|v"
+]
+},
+"to be able to|v|poder ; saber ; ∅": {
+"amfitrio": "able|adj",
+"motiu": "«To be able to» té com a nucli l'adjectiu 'able', ja que 'be' és un verb lleuger.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"able|adj",
+"be able|v"
+]
+},
+"to be pissed off|v|atabalar-se ; emprenyar-se ; enfadar-se ; molestar-se ; picar-se": {
+"amfitrio": "pissed|adj",
+"motiu": "«Be pissed off» usa l'adjectiu participial 'pissed' com a nucli, amb 'be' com a verb lleuger i 'off' com a partícula.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pissed|adj",
+"piss|n",
+"piss|v"
+]
+},
+"to go to bed|v|retirar-se": {
+"amfitrio": "bed|n",
+"motiu": "El nom «bed» és el que dona sentit a la locució «go to bed», i «go» és un verb lleuger. Seguint el model d'Oxford, la locució va dins de l'entrada «bed».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bed|n",
+"go to|v",
+"go|n",
+"go|v"
+]
+},
+"to be to do with|expr|tenir a veure ; tractar": {
+"amfitrio": "do with|v",
+"motiu": "A la locució «be to do with» no hi ha cap nom. Els verbs «be» i «do» són lleugers, però «do with» és el verb fraseològic que dona sentit a l'expressió («tenir a veure amb»), i és l'única entrada que hi encaixa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"do with|v",
+"do|n",
+"do|v"
+]
+},
+"in broad daylight|adv|a ple dia ; en ple dia": {
+"amfitrio": "daylight|n",
+"motiu": "El nom principal que dona sentit a la locució és «daylight»; «broad» és només un modificador adjectiu. Per això la locució va a l'entrada del nom «daylight».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"broad|adj",
+"broad|n",
+"daylight|n"
+]
+},
+"to hit the bullseye|expr|encertar-la ; fer diana": {
+"amfitrio": null,
+"motiu": "El nom que dona sentit a la locució és «bullseye», però no és entre les entrades possibles. Només hi ha «hit», que és el verb principal però no el que aporta el sentit. Cap entrada és clarament la bona.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hit|n",
+"hit|v"
+]
+}
+}
+}

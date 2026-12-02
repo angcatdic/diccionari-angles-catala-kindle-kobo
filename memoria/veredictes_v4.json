@@ -1,0 +1,5043 @@
+{
+"font": "veredictes manuals a la v4 (veredictes_noms/grafies/verbs/adjectius.py) amb les formes finals que van quedar a la v4 (json9/json_18). Al pas 11 manen per sobre de totes les fonts: les visibles són la capçalera; les de nomes_lupa, només la lupa; les de fora, es treuen.",
+"veredictes": {
+"abide|v|": {
+"visibles": {
+"persona3": [
+"abides"
+],
+"passat": [
+"abided"
+],
+"participi": [
+"abided"
+],
+"gerundi": [
+"abiding"
+]
+},
+"nomes_lupa": [
+"abode"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'abode' es el passat arcaic/literari d'abide. El MW el llista."
+]
+},
+"absurd|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"absurder",
+"absurdest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more absurd' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"adapter|n|": {
+"visibles": {
+"plural": [
+"adapters"
+]
+},
+"nomes_lupa": [
+"adaptors"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA adaptors: plural d'adaptor"
+]
+},
+"alarm|v|": {
+"visibles": {
+"persona3": [
+"alarms"
+],
+"passat": [
+"alarmed"
+],
+"participi": [
+"alarmed"
+],
+"gerundi": [
+"alarming"
+]
+},
+"nomes_lupa": [
+"alarumed",
+"alaruming",
+"alarums"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'alarum' es la grafia arcaica d'alarm (shakespeariana), amb formes propies."
+]
+},
+"alert|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"alerter",
+"alertest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more alert' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"alight|v|": {
+"visibles": {
+"persona3": [
+"alights"
+],
+"passat": [
+"alighted"
+],
+"participi": [
+"alighted"
+],
+"gerundi": [
+"alighting"
+]
+},
+"nomes_lupa": [
+"alit"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'alit' es un passat estandard d'alight, gens marginal."
+]
+},
+"align|v|": {
+"visibles": {
+"persona3": [
+"aligns"
+],
+"passat": [
+"aligned"
+],
+"participi": [
+"aligned"
+],
+"gerundi": [
+"aligning"
+]
+},
+"nomes_lupa": [
+"alined",
+"alines",
+"alining"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'aline' es una grafia variant d'align que el MW llista."
+]
+},
+"alumna|n|": {
+"visibles": {
+"plural": [
+"alumnae"
+]
+},
+"nomes_lupa": [
+"alumnas"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: alumnas no es angles estandard"
+]
+},
+"alumnus|n|": {
+"visibles": {
+"plural": [
+"alumni"
+]
+},
+"nomes_lupa": [
+"alumnuses"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: alumnuses no es angles estandard"
+]
+},
+"ampule|n|": {
+"visibles": {
+"plural": [
+"ampules"
+]
+},
+"nomes_lupa": [
+"ampuls",
+"ampoules"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA ampoules: plural d'ampoule"
+]
+},
+"analogue|n|": {
+"visibles": {
+"plural": [
+"analogues"
+]
+},
+"nomes_lupa": [
+"analogs"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA analogs: plural d'analog"
+]
+},
+"Anglophile|n|": {
+"visibles": {
+"plural": [
+"Anglophiles"
+]
+},
+"nomes_lupa": [
+"Anglophils"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA Anglophils: plural d'Anglophil"
+]
+},
+"appall|v|": {
+"visibles": {
+"persona3": [
+"appalls"
+],
+"passat": [
+"appalled"
+],
+"participi": [
+"appalled"
+],
+"gerundi": [
+"appalling"
+]
+},
+"nomes_lupa": [
+"appals"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'appal' es la grafia britanica -> appals."
+]
+},
+"arch|adj|2": {
+"visibles": {},
+"nomes_lupa": [],
+"fora": [
+"archer",
+"archest"
+],
+"motius": [
+"adjectius NOMES_LUPA: col·lisio: 'archer' es un arquer. Real pero no s'ha de mostrar a la linia visible",
+"adjectius COL·LISIÓ: 'archer' es un arquer"
+]
+},
+"astute|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"astuter",
+"astutest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more astute' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"austere|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"austerer",
+"austerest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more austere' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"awake|v|": {
+"visibles": {
+"persona3": [
+"awakes"
+],
+"passat": [
+"awoke"
+],
+"participi": [
+"awoken"
+],
+"gerundi": [
+"awaking"
+]
+},
+"nomes_lupa": [
+"awaked"
+],
+"fora": [],
+"motius": [
+"verbs SI: el MW llista 'awaked' com a variant del passat/participi."
+]
+},
+"axis|n|1": {
+"visibles": {
+"plural": [
+"axes"
+]
+},
+"nomes_lupa": [
+"axises"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: nomes hi tenim l'eix i l'anatomia: axes visible, axises a la lupa"
+]
+},
+"backslide|v|": {
+"visibles": {
+"persona3": [
+"backslides"
+],
+"passat": [
+"backslid"
+],
+"participi": [
+"backslid"
+],
+"gerundi": [
+"backsliding"
+]
+},
+"nomes_lupa": [
+"backslidden"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'backslidden' es un participi variant real."
+]
+},
+"bandolier|n|": {
+"visibles": {
+"plural": [
+"bandoliers"
+]
+},
+"nomes_lupa": [
+"bandoleers"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA bandoleers: plural de bandoleer"
+]
+},
+"baptize|v|": {
+"visibles": {
+"persona3": [
+"baptizes"
+],
+"passat": [
+"baptized"
+],
+"participi": [
+"baptized"
+],
+"gerundi": [
+"baptizing"
+]
+},
+"nomes_lupa": [
+"baptised",
+"baptises",
+"baptising"
+],
+"fora": [],
+"motius": [
+"verbs SI: grafia britanica -ise."
+]
+},
+"bark|n|1": {
+"visibles": {
+"plural": [
+"barks"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA barques: plural de barque, i nomes del sentit del vaixell"
+]
+},
+"bark|n|2": {
+"visibles": {
+"plural": [
+"barks"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA barques: plural de barque, i nomes del sentit del vaixell"
+]
+},
+"bark|n|3": {
+"visibles": {
+"plural": [
+"barks"
+]
+},
+"nomes_lupa": [
+"barques"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA barques: plural de barque, i nomes del sentit del vaixell"
+]
+},
+"barkeep|n|": {
+"visibles": {
+"plural": [
+"barkeeps"
+]
+},
+"nomes_lupa": [
+"barkeepers"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA barkeepers: plural de barkeeper, que es una altra paraula: barkeep es la forma escapçada"
+]
+},
+"bigfoot|n|": {
+"visibles": {
+"plural": [
+"bigfoots",
+"bigfeet"
+]
+},
+"nomes_lupa": [
+"bigfoot"
+],
+"fora": [],
+"motius": [
+"noms AFEGIR_FORMA: la forma corrent es bigfoots; ni la nostra ni la de l'antic"
+]
+},
+"blend|v|": {
+"visibles": {
+"persona3": [
+"blends"
+],
+"passat": [
+"blended"
+],
+"participi": [
+"blended"
+],
+"gerundi": [
+"blending"
+]
+},
+"nomes_lupa": [
+"blent"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'blent' es el passat poetic/arcaic de blend. El MW el llista."
+]
+},
+"bless|v|": {
+"visibles": {
+"persona3": [
+"blesses"
+],
+"passat": [
+"blessed"
+],
+"participi": [
+"blessed"
+],
+"gerundi": [
+"blessing"
+]
+},
+"nomes_lupa": [
+"blest"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'blest' es una variant real (poetica)."
+]
+},
+"blow|v|1": {
+"visibles": {
+"persona3": [
+"blows"
+],
+"passat": [
+"blew"
+],
+"participi": [
+"blown"
+],
+"gerundi": [
+"blowing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: 'blowed' es dialectal/no estandard; el passat de blow es 'blew'. Nomes viu a la frase feta \"I'll be blowed\". 5 files."
+]
+},
+"blue-pencil|v|": {
+"visibles": {
+"persona3": [
+"blue-pencils"
+],
+"passat": [
+"blue-penciled",
+"blue-pencilled"
+],
+"participi": [
+"blue-penciled",
+"blue-pencilled"
+],
+"gerundi": [
+"blue-penciling",
+"blue-pencilling"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: doble L britanica."
+]
+},
+"bluff|adj|": {
+"visibles": {},
+"nomes_lupa": [],
+"fora": [
+"bluffer",
+"bluffest"
+],
+"motius": [
+"adjectius NOMES_LUPA: col·lisio: 'bluffer' es qui va de farol. Real pero no s'ha de mostrar a la linia visible",
+"adjectius COL·LISIÓ: 'bluffer' es qui va de farol"
+]
+},
+"boatswain|n|": {
+"visibles": {
+"plural": [
+"boatswains"
+]
+},
+"nomes_lupa": [
+"bo's'ns",
+"bos'ns",
+"bosuns",
+"bo'suns"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA bo'suns: plural de bo'sun"
+]
+},
+"bogey|n|": {
+"visibles": {
+"plural": [
+"bogeys"
+]
+},
+"nomes_lupa": [
+"bogies"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA bogies: plural de bogie"
+]
+},
+"brainchild|n|": {
+"visibles": {
+"plural": [
+"brainchildren"
+]
+},
+"nomes_lupa": [
+"brainchilds"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: brainchildren es la bona; brainchilds es invencio de l'antic"
+]
+},
+"broadcast|v|": {
+"visibles": {
+"persona3": [
+"broadcasts"
+],
+"passat": [
+"broadcast",
+"broadcasted"
+],
+"participi": [
+"broadcast",
+"broadcasted"
+],
+"gerundi": [
+"broadcasting"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: el MW diu explicitament 'broadcast also broadcasted'."
+]
+},
+"brunette|n|": {
+"visibles": {
+"plural": [
+"brunettes"
+]
+},
+"nomes_lupa": [
+"brunets"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA brunets: plural de brunet"
+]
+},
+"brusque|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"brusquer",
+"brusquest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more brusque' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"bullshit|v|": {
+"visibles": {
+"persona3": [
+"bullshits"
+],
+"passat": [
+"bullshit",
+"bullshitted"
+],
+"participi": [
+"bullshit",
+"bullshitted"
+],
+"gerundi": [
+"bullshitting"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: el MW dona 'bullshitted'."
+]
+},
+"bunkum|n|": {
+"visibles": {
+"plural": [
+"bunkums"
+]
+},
+"nomes_lupa": [
+"buncombes"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA buncombes: plural de buncombe"
+]
+},
+"burgeon|v|": {
+"visibles": {
+"persona3": [
+"burgeons"
+],
+"passat": [
+"burgeoned"
+],
+"participi": [
+"burgeoned"
+],
+"gerundi": [
+"burgeoning"
+]
+},
+"nomes_lupa": [
+"bourgeoned",
+"bourgeoning",
+"bourgeons"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'bourgeon' es una grafia variant que el MW llista."
+]
+},
+"bushel|v|": {
+"visibles": {
+"persona3": [
+"bushels"
+],
+"passat": [
+"busheled",
+"bushelled"
+],
+"participi": [
+"busheled",
+"bushelled"
+],
+"gerundi": [
+"busheling",
+"bushelling"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: doble L britanica."
+]
+},
+"businessperson|n|": {
+"visibles": {
+"plural": [
+"businesspeople",
+"businesspersons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: els -persons son angles estandard i la forma mes formal"
+]
+},
+"café|n|": {
+"visibles": {
+"plural": [
+"cafés"
+]
+},
+"nomes_lupa": [
+"cafes"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA cafes: plural de cafe (sense accent)"
+]
+},
+"caliph|n|": {
+"visibles": {
+"plural": [
+"caliphs"
+]
+},
+"nomes_lupa": [
+"califs"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA califs: plural de calif"
+]
+},
+"canvass|v|": {
+"visibles": {
+"persona3": [
+"canvasses"
+],
+"passat": [
+"canvassed"
+],
+"participi": [
+"canvassed"
+],
+"gerundi": [
+"canvassing"
+]
+},
+"nomes_lupa": [
+"canvases"
+],
+"fora": [],
+"motius": [
+"verbs SI: RESOLT 28/09: 'canvases' es del verb 'canvas' (una s), variant de canvass. Xoca amb el plural del NOM 'canvas', pero el mecanisme de ghosts resol la col·lisio entre POS, per tant no hi ha perjudici. Relacionat amb el possible intercanvi canvas/canvass anotat als errors d'XML."
+]
+},
+"catalog|n|": {
+"visibles": {
+"plural": [
+"catalogs"
+]
+},
+"nomes_lupa": [
+"catalogues"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA catalogues: plural de catalogue"
+]
+},
+"chagrin|v|": {
+"visibles": {
+"persona3": [
+"chagrins"
+],
+"passat": [
+"chagrinned",
+"chagrined"
+],
+"participi": [
+"chagrinned",
+"chagrined"
+],
+"gerundi": [
+"chagrinning",
+"chagrining"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: 'chagrined' amb una N es de fet la grafia mes estandard (la del MW)."
+]
+},
+"chancellery|n|": {
+"visibles": {
+"plural": [
+"chancelleries"
+]
+},
+"nomes_lupa": [
+"chancellories"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA chancellories: plural de chancellory"
+]
+},
+"chaperone|n|": {
+"visibles": {
+"plural": [
+"chaperones"
+]
+},
+"nomes_lupa": [
+"chaperons"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA chaperons: plural de chaperon"
+]
+},
+"chide|v|": {
+"visibles": {
+"persona3": [
+"chides"
+],
+"passat": [
+"chided"
+],
+"participi": [
+"chided"
+],
+"gerundi": [
+"chiding"
+]
+},
+"nomes_lupa": [
+"chid",
+"chidden"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'chid' i 'chidden' son passat i participi arcaics reals."
+]
+},
+"chili|n|": {
+"visibles": {
+"plural": [
+"chilies"
+]
+},
+"nomes_lupa": [
+"chilis",
+"chiles",
+"chillies"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA chiles: plural de chile",
+"grafies NOMES_LUPA chillies: plural de chilli"
+]
+},
+"clap|v|": {
+"visibles": {
+"persona3": [
+"claps"
+],
+"passat": [
+"clapped"
+],
+"participi": [
+"clapped"
+],
+"gerundi": [
+"clapping"
+]
+},
+"nomes_lupa": [
+"clapt"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'clapt' es arcaic pero real."
+]
+},
+"clip|v|1": {
+"visibles": {
+"persona3": [
+"clips"
+],
+"passat": [
+"clipped"
+],
+"participi": [
+"clipped"
+],
+"gerundi": [
+"clipping"
+]
+},
+"nomes_lupa": [
+"clipt"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'clipt' es arcaic pero real."
+]
+},
+"clip|v|2": {
+"visibles": {
+"persona3": [
+"clips"
+],
+"passat": [
+"clipped"
+],
+"participi": [
+"clipped"
+],
+"gerundi": [
+"clipping"
+]
+},
+"nomes_lupa": [
+"clipt"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'clipt' es arcaic pero real."
+]
+},
+"coltsfoot|n|": {
+"visibles": {
+"plural": [
+"coltsfoots"
+]
+},
+"nomes_lupa": [
+"coltsfeet"
+],
+"fora": [],
+"motius": [
+"noms ERROR_NOSTRE: es una planta, no un peu: fa coltsfoots"
+]
+},
+"compact|adj|2": {
+"visibles": {},
+"nomes_lupa": [
+"compacter",
+"compactest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more compact' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"concise|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"conciser",
+"concisest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more concise' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"conjurer|n|": {
+"visibles": {
+"plural": [
+"conjurers"
+]
+},
+"nomes_lupa": [
+"conjurors"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA conjurors: plural de conjuror"
+]
+},
+"conveyor|n|": {
+"visibles": {
+"plural": [
+"conveyors"
+]
+},
+"nomes_lupa": [
+"conveyers"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA conveyers: plural de conveyer"
+]
+},
+"cortege|n|": {
+"visibles": {
+"plural": [
+"corteges"
+]
+},
+"nomes_lupa": [
+"cortèges"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA cortèges: plural de cortège"
+]
+},
+"cost|v|": {
+"visibles": {
+"persona3": [
+"costs"
+],
+"passat": [
+"cost",
+"costed"
+],
+"participi": [
+"cost",
+"costed"
+],
+"gerundi": [
+"costing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: 'costed' es estandard en sentit comptable (\"we costed the project\")."
+]
+},
+"councillor|n|": {
+"visibles": {
+"plural": [
+"councillors"
+]
+},
+"nomes_lupa": [
+"councilors"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA councilors: plural de councilor"
+]
+},
+"counselor|n|": {
+"visibles": {
+"plural": [
+"counselors"
+]
+},
+"nomes_lupa": [
+"counsellors"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA counsellors: plural de counsellor"
+]
+},
+"coup d'état|n|": {
+"visibles": {
+"plural": [
+"coups d'état"
+]
+},
+"nomes_lupa": [
+"coup d'etat"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA coup d'etat: la mateixa grafia sense accent; queda visible 'coups d'état'"
+]
+},
+"crepe|n|": {
+"visibles": {
+"plural": [
+"crepes"
+]
+},
+"nomes_lupa": [
+"crêpes"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA crêpes: plural de crêpe"
+]
+},
+"crow|v|": {
+"visibles": {
+"persona3": [
+"crows"
+],
+"passat": [
+"crowed"
+],
+"participi": [
+"crowed"
+],
+"gerundi": [
+"crowing"
+]
+},
+"nomes_lupa": [
+"crew"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'crew' es el passat arcaic de crow (el gall). El MW el llista."
+]
+},
+"cuboctahedron|n|": {
+"visibles": {
+"plural": [
+"cuboctahedra",
+"cuboctahedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"cue|v|": {
+"visibles": {
+"persona3": [
+"cues"
+],
+"passat": [
+"cued"
+],
+"participi": [
+"cued"
+],
+"gerundi": [
+"cuing",
+"cueing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: el MW dona 'cuing or cueing'."
+]
+},
+"curtsy|n|": {
+"visibles": {
+"plural": [
+"curtsies"
+]
+},
+"nomes_lupa": [
+"curtseys"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA curtseys: plural de curtsey"
+]
+},
+"czar|n|": {
+"visibles": {
+"plural": [
+"czars"
+]
+},
+"nomes_lupa": [
+"tsars",
+"tzars"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA tsars: plural de tsar",
+"grafies NOMES_LUPA tzars: plural de tzar"
+]
+},
+"dare|v|": {
+"visibles": {
+"persona3": [
+"dares"
+],
+"passat": [
+"dared"
+],
+"participi": [
+"dared"
+],
+"gerundi": [
+"daring"
+]
+},
+"nomes_lupa": [
+"dare"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'dare' com a 3a persona invariable es un us modal real (\"he dare not\")."
+]
+},
+"dare|v|1": {
+"visibles": {
+"persona3": [
+"dares"
+],
+"passat": [
+"dared"
+],
+"participi": [
+"dared"
+],
+"gerundi": [
+"daring"
+]
+},
+"nomes_lupa": [
+"dare"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'dare' com a 3a persona invariable es un us modal real (\"he dare not\")."
+]
+},
+"decahedron|n|": {
+"visibles": {
+"plural": [
+"decahedra",
+"decahedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"demure|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"demurer",
+"demurest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more demure' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"derriere|n|": {
+"visibles": {
+"plural": [
+"derrieres"
+]
+},
+"nomes_lupa": [
+"derrières"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA derrières: plural de derrière"
+]
+},
+"devil|v|": {
+"visibles": {
+"persona3": [
+"devils"
+],
+"passat": [
+"deviled",
+"devilled"
+],
+"participi": [
+"deviled",
+"devilled"
+],
+"gerundi": [
+"deviling",
+"devilling"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: doble L britanica."
+]
+},
+"dialogue|n|": {
+"visibles": {
+"plural": [
+"dialogues"
+]
+},
+"nomes_lupa": [
+"dialogs"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA dialogs: plural de dialog"
+]
+},
+"disc|n|": {
+"visibles": {
+"plural": [
+"discs"
+]
+},
+"nomes_lupa": [
+"disks"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA disks: plural de disk"
+]
+},
+"distill|v|": {
+"visibles": {
+"persona3": [
+"distills"
+],
+"passat": [
+"distilled"
+],
+"participi": [
+"distilled"
+],
+"gerundi": [
+"distilling"
+]
+},
+"nomes_lupa": [
+"distils"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'distil' es la grafia britanica -> distils."
+]
+},
+"dogtooth|n|": {
+"visibles": {
+"plural": [
+"dogteeth"
+]
+},
+"nomes_lupa": [
+"dogtooths"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: dogteeth es la bona"
+]
+},
+"douse|v|1": {
+"visibles": {
+"persona3": [
+"douses"
+],
+"passat": [
+"doused"
+],
+"participi": [
+"doused"
+],
+"gerundi": [
+"dousing"
+]
+},
+"nomes_lupa": [
+"dowsed",
+"dowses",
+"dowsing"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'dowse' es una variant real de douse (atencio: 'dowse' tambe vol dir cercar aigua amb varetes)."
+]
+},
+"dovecote|n|": {
+"visibles": {
+"plural": [
+"dovecotes"
+]
+},
+"nomes_lupa": [
+"dovecots"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA dovecots: plural de dovecot"
+]
+},
+"draftsperson|n|": {
+"visibles": {
+"plural": [
+"draftspeople",
+"draftspersons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: els -persons son angles estandard i la forma mes formal"
+]
+},
+"echo|v|": {
+"visibles": {
+"persona3": [
+"echoes"
+],
+"passat": [
+"echoed"
+],
+"participi": [
+"echoed"
+],
+"gerundi": [
+"echoing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: l'estandard es 'echoes'; 'echos' no es al MW, es una falta d'ortografia habitual."
+]
+},
+"empanel|v|": {
+"visibles": {
+"persona3": [
+"empanels"
+],
+"passat": [
+"empaneled",
+"empanelled"
+],
+"participi": [
+"empaneled",
+"empanelled"
+],
+"gerundi": [
+"empaneling",
+"empanelling"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: doble L britanica."
+]
+},
+"enclose|v|": {
+"visibles": {
+"persona3": [
+"encloses"
+],
+"passat": [
+"enclosed"
+],
+"participi": [
+"enclosed"
+],
+"gerundi": [
+"enclosing"
+]
+},
+"nomes_lupa": [
+"inclosed",
+"incloses",
+"inclosing"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'inclose' es una variant arcaica que el MW llista."
+]
+},
+"entrée|n|": {
+"visibles": {
+"plural": [
+"entrées"
+]
+},
+"nomes_lupa": [
+"entrees"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA entrees: plural d'entree (sense accent)"
+]
+},
+"entrust|v|": {
+"visibles": {
+"persona3": [
+"entrusts"
+],
+"passat": [
+"entrusted"
+],
+"participi": [
+"entrusted"
+],
+"gerundi": [
+"entrusting"
+]
+},
+"nomes_lupa": [
+"intrusted",
+"intrusting",
+"intrusts"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'intrust' es una variant arcaica real."
+]
+},
+"epoxy|v|": {
+"visibles": {
+"persona3": [
+"epoxies"
+],
+"passat": [
+"epoxied",
+"epoxyed"
+],
+"participi": [
+"epoxied",
+"epoxyed"
+],
+"gerundi": [
+"epoxying"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: el MW dona 'epoxyed or epoxied'."
+]
+},
+"even|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"evener",
+"evenest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more even' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"flunky|n|": {
+"visibles": {
+"plural": [
+"flunkies"
+]
+},
+"nomes_lupa": [
+"flunkeys"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA flunkeys: plural de flunkey"
+]
+},
+"foot|n|": {
+"visibles": {
+"plural": [
+"feet"
+]
+},
+"nomes_lupa": [
+"foot"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: la forma 'foot' invariable es la de 'six foot tall'; a la lupa hi esta be"
+]
+},
+"fore|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"foremost"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: 'fore' ja es una forma comparativa; 'former' no es el seu comparatiu, es una altra paraula",
+"adjectius JA COMPARATIU: 'fore' ja es una forma comparativa; 'former' no es el seu comparatiu, es una altra paraula"
+]
+},
+"forgather|v|": {
+"visibles": {
+"persona3": [
+"forgathers"
+],
+"passat": [
+"forgathered"
+],
+"participi": [
+"forgathered"
+],
+"gerundi": [
+"forgathering"
+]
+},
+"nomes_lupa": [
+"foregathered",
+"foregathering"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'foregather' es la grafia variant."
+]
+},
+"forgo|v|": {
+"visibles": {
+"persona3": [
+"forgoes"
+],
+"passat": [
+"forewent"
+],
+"participi": [
+"forgone"
+],
+"gerundi": [
+"forgoing"
+]
+},
+"nomes_lupa": [
+"foregoes",
+"foregoing",
+"foregone",
+"forwent"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'forego' es la grafia variant, i 'forwent' es de fet el passat correcte de forgo (nosaltres tenim 'forewent')."
+]
+},
+"forswear|v|": {
+"visibles": {
+"persona3": [
+"forswears"
+],
+"passat": [
+"forswore"
+],
+"participi": [
+"forsworn"
+],
+"gerundi": [
+"forswearing"
+]
+},
+"nomes_lupa": [
+"foreswearing",
+"foreswears",
+"foreswore",
+"foresworn"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'foreswear' es la grafia variant."
+]
+},
+"fuse|v|2": {
+"visibles": {
+"persona3": [
+"fuses"
+],
+"passat": [
+"fused"
+],
+"participi": [
+"fused"
+],
+"gerundi": [
+"fusing"
+]
+},
+"nomes_lupa": [
+"fuzed",
+"fuzes",
+"fuzing"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'fuze' es una variant real (sobretot en detonadors)."
+]
+},
+"gauge|n|": {
+"visibles": {
+"plural": [
+"gauges"
+]
+},
+"nomes_lupa": [
+"gages"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA gages: plural de gage"
+]
+},
+"gibe|n|": {
+"visibles": {
+"plural": [
+"gibes"
+]
+},
+"nomes_lupa": [
+"jibes"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA jibes: plural de jibe"
+]
+},
+"ginkgo|n|": {
+"visibles": {
+"plural": [
+"ginkgoes",
+"ginkgos"
+]
+},
+"nomes_lupa": [
+"gingkoes",
+"gingkos"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA gingkoes: plural de gingko",
+"grafies NOMES_LUPA gingkos: plural de gingko"
+]
+},
+"goodbye|n|": {
+"visibles": {
+"plural": [
+"goodbyes"
+]
+},
+"nomes_lupa": [
+"goodbys"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA goodbys: plural de goodby"
+]
+},
+"gravel|v|": {
+"visibles": {
+"persona3": [
+"gravels"
+],
+"passat": [
+"graveled",
+"gravelled"
+],
+"participi": [
+"graveled",
+"gravelled"
+],
+"gerundi": [
+"graveling",
+"gravelling"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: doble L britanica."
+]
+},
+"greet|v|1": {
+"visibles": {
+"persona3": [
+"greets"
+],
+"passat": [
+"greeted"
+],
+"participi": [
+"greeted"
+],
+"gerundi": [
+"greeting"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: 'grat' i 'grutten' son formes escoceses de 'greet' amb el sentit de PLORAR: un altre verb. Posar-les aqui enganyaria."
+]
+},
+"grille|n|": {
+"visibles": {
+"plural": [
+"grilles"
+]
+},
+"nomes_lupa": [
+"grills"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA grills: plural de grill"
+]
+},
+"gruesome|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"gruesomer",
+"gruesomest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more gruesome' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"heave|v|": {
+"visibles": {
+"persona3": [
+"heaves"
+],
+"passat": [
+"heaved"
+],
+"participi": [
+"heaved"
+],
+"gerundi": [
+"heaving"
+]
+},
+"nomes_lupa": [
+"hove"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'hove' es el passat nautic estandard (\"hove to\")."
+]
+},
+"hexahedron|n|": {
+"visibles": {
+"plural": [
+"hexahedra",
+"hexahedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"hexakisoctahedron|n|": {
+"visibles": {
+"plural": [
+"hexakisoctahedra",
+"hexakisoctahedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"hexoctahedron|n|": {
+"visibles": {
+"plural": [
+"hexoctahedra",
+"hexoctahedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"hiccup|n|": {
+"visibles": {
+"plural": [
+"hiccups"
+]
+},
+"nomes_lupa": [
+"hiccoughs"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA hiccoughs: plural de hiccough"
+]
+},
+"hide|v|1": {
+"visibles": {
+"persona3": [
+"hides"
+],
+"passat": [
+"hid"
+],
+"participi": [
+"hidden",
+"hid"
+],
+"gerundi": [
+"hiding"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: 'hided' nomes existeix per al verb 'to hide' = assotar; per al sentit d'amagar el passat es 'hid'. 2 files."
+]
+},
+"hie|v|": {
+"visibles": {
+"persona3": [
+"hies"
+],
+"passat": [
+"hied"
+],
+"participi": [
+"hied"
+],
+"gerundi": [
+"hying",
+"hieing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: el MW dona 'hieing or hying'."
+]
+},
+"hijack|v|": {
+"visibles": {
+"persona3": [
+"hijacks"
+],
+"passat": [
+"hijacked"
+],
+"participi": [
+"hijacked"
+],
+"gerundi": [
+"hijacking"
+]
+},
+"nomes_lupa": [
+"highjacked",
+"highjacking",
+"highjacks"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'highjack' es una grafia variant real."
+]
+},
+"Hindu|n|": {
+"visibles": {
+"plural": [
+"Hindus"
+]
+},
+"nomes_lupa": [
+"Hindoos"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA Hindoos: plural de Hindoo"
+]
+},
+"horseshoe|v|": {
+"visibles": {
+"persona3": [
+"horseshoes"
+],
+"passat": [
+"horseshoed",
+"horseshod"
+],
+"participi": [
+"horseshoed",
+"horseshod"
+],
+"gerundi": [
+"horseshoeing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: 'horseshod' es un participi real."
+]
+},
+"humane|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"humaner",
+"humanest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more humane' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"icosahedron|n|": {
+"visibles": {
+"plural": [
+"icosahedra",
+"icosahedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"icosidodecahedron|n|": {
+"visibles": {
+"plural": [
+"icosidodecahedra",
+"icosidodecahedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"idyll|n|": {
+"visibles": {
+"plural": [
+"idylls"
+]
+},
+"nomes_lupa": [
+"idyls"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA idyls: plural d'idyl"
+]
+},
+"impanel|v|": {
+"visibles": {
+"persona3": [
+"impanels"
+],
+"passat": [
+"impaneled",
+"impanelled"
+],
+"participi": [
+"impaneled",
+"impanelled"
+],
+"gerundi": [
+"impaneling",
+"impanelling"
+]
+},
+"nomes_lupa": [
+"empaneled",
+"empaneling",
+"empanelled",
+"empanelling",
+"empanels"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'empanel' es la grafia variant (i mes frequent)."
+]
+},
+"impostor|n|": {
+"visibles": {
+"plural": [
+"impostors"
+]
+},
+"nomes_lupa": [
+"imposters"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA imposters: plural d'imposter"
+]
+},
+"inflame|v|": {
+"visibles": {
+"persona3": [
+"inflames"
+],
+"passat": [
+"inflamed"
+],
+"participi": [
+"inflamed"
+],
+"gerundi": [
+"inflaming"
+]
+},
+"nomes_lupa": [
+"enflamed",
+"enflames",
+"enflaming"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'enflame' es una grafia variant real."
+]
+},
+"inner|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"innermost"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: 'inner' ja es una forma comparativa",
+"adjectius JA COMPARATIU: 'inner' ja es una forma comparativa"
+]
+},
+"insane|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"insaner",
+"insanest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more insane' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"install|v|": {
+"visibles": {
+"persona3": [
+"installs"
+],
+"passat": [
+"installed"
+],
+"participi": [
+"installed"
+],
+"gerundi": [
+"installing"
+]
+},
+"nomes_lupa": [
+"instals"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'instal' es la grafia britanica."
+]
+},
+"instill|v|": {
+"visibles": {
+"persona3": [
+"instills"
+],
+"passat": [
+"instilled"
+],
+"participi": [
+"instilled"
+],
+"gerundi": [
+"instilling"
+]
+},
+"nomes_lupa": [
+"instils"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'instil' es la grafia britanica."
+]
+},
+"intense|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"intenser",
+"intensest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more intense' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"interweave|v|": {
+"visibles": {
+"persona3": [
+"interweaves"
+],
+"passat": [
+"interwove"
+],
+"participi": [
+"interwoven"
+],
+"gerundi": [
+"interweaving"
+]
+},
+"nomes_lupa": [
+"interweaved"
+],
+"fora": [],
+"motius": [
+"verbs SI: el MW llista 'interweaved' com a variant."
+]
+},
+"Inuit|n|": {
+"visibles": {
+"plural": [
+"Inuit",
+"Inuits"
+]
+},
+"nomes_lupa": [
+"Innuit",
+"Innuits"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA Innuits: plural d'Innuit",
+"grafies EXTRES_NOMES_LUPA Innuit: la grafia alternativa mateixa, germana d'Innuits"
+]
+},
+"jibe|v|": {
+"visibles": {
+"persona3": [
+"jibes"
+],
+"passat": [
+"jibed"
+],
+"participi": [
+"jibed"
+],
+"gerundi": [
+"jibing"
+]
+},
+"nomes_lupa": [
+"gybed",
+"gybes",
+"gybing"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'gybe' es la grafia britanica nautica."
+]
+},
+"kayo|v|": {
+"visibles": {
+"persona3": [
+"kayos",
+"kayoes"
+],
+"passat": [
+"kayoed"
+],
+"participi": [
+"kayoed"
+],
+"gerundi": [
+"kayoing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: el MW dona 'kayoes or kayos'."
+]
+},
+"kurtosis|n|": {
+"visibles": {
+"plural": [
+"kurtoses"
+]
+},
+"nomes_lupa": [
+"kurtosises"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: kurtoses es la bona"
+]
+},
+"lade|v|": {
+"visibles": {
+"persona3": [
+"lades"
+],
+"passat": [
+"laded"
+],
+"participi": [
+"laded",
+"laden"
+],
+"gerundi": [
+"lading"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: 'laden' es el participi de lade."
+]
+},
+"larva|n|": {
+"visibles": {
+"plural": [
+"larvae"
+]
+},
+"nomes_lupa": [
+"larvas"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: larvas es molt rar"
+]
+},
+"leaf|n|1": {
+"visibles": {
+"plural": [
+"leaves"
+]
+},
+"nomes_lupa": [
+"leafs"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: leafs nomes val per a noms propis (Maple Leafs) i per al verb"
+]
+},
+"leitmotiv|n|": {
+"visibles": {
+"plural": [
+"leitmotivs"
+]
+},
+"nomes_lupa": [
+"leitmotive",
+"leitmotifs"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA leitmotifs: plural de leitmotif"
+]
+},
+"let|v|1": {
+"visibles": {
+"persona3": [
+"lets"
+],
+"passat": [
+"let"
+],
+"participi": [
+"let"
+],
+"gerundi": [
+"letting"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: el passat de 'let' es 'let'. 'letted' es tan arcaic que a la practica es un error. 12 files."
+]
+},
+"level|adj|": {
+"visibles": {},
+"nomes_lupa": [],
+"fora": [
+"leveler",
+"levelest",
+"leveller",
+"levellest"
+],
+"motius": [
+"adjectius NOMES_LUPA: col·lisio: 'leveler' es un anivellador; i 'more level' es el corrent. Real pero no s'ha de mostrar a la linia visible",
+"adjectius COL·LISIÓ: 'leveler' es un anivellador; i 'more level' es el corrent"
+]
+},
+"license|v|": {
+"visibles": {
+"persona3": [
+"licenses"
+],
+"passat": [
+"licensed"
+],
+"participi": [
+"licensed"
+],
+"gerundi": [
+"licensing"
+]
+},
+"nomes_lupa": [
+"licenced",
+"licences",
+"licencing"
+],
+"fora": [],
+"motius": [
+"verbs SI: RESOLT 28/09: en angles britanic el VERB es 'license' i el NOM 'licence', per tant 'licenced' es discutible, pero el MW la llista com a variant i per a la lupa val la pena."
+]
+},
+"liquefy|v|": {
+"visibles": {
+"persona3": [
+"liquefies"
+],
+"passat": [
+"liquefied"
+],
+"participi": [
+"liquefied"
+],
+"gerundi": [
+"liquefying"
+]
+},
+"nomes_lupa": [
+"liquified",
+"liquifies",
+"liquifying"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'liquify' es una variant molt habitual que el MW recull."
+]
+},
+"lollygag|v|": {
+"visibles": {
+"persona3": [
+"lollygags"
+],
+"passat": [
+"lollygagged"
+],
+"participi": [
+"lollygagged"
+],
+"gerundi": [
+"lollygagging"
+]
+},
+"nomes_lupa": [
+"lallygagged",
+"lallygagging",
+"lallygags"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'lallygag' es la variant que el MW llista."
+]
+},
+"louse|n|": {
+"visibles": {
+"plural": [
+"lice"
+]
+},
+"nomes_lupa": [
+"louses"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: lice es la bona; louses es invencio"
+]
+},
+"lower|v|1": {
+"visibles": {
+"persona3": [
+"lowers"
+],
+"passat": [
+"lowered"
+],
+"participi": [
+"lowered"
+],
+"gerundi": [
+"lowering"
+]
+},
+"nomes_lupa": [
+"loured",
+"louring",
+"lours"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'lour' es la variant per al sentit d'enfosquir-se (el cel). Real per a aquell sentit."
+]
+},
+"mac|n|": {
+"visibles": {
+"plural": [
+"macs"
+]
+},
+"nomes_lupa": [
+"macks"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA macks: plural de mack"
+]
+},
+"marshal|v|": {
+"visibles": {
+"persona3": [
+"marshals"
+],
+"passat": [
+"marshaled",
+"marshalled"
+],
+"participi": [
+"marshaled",
+"marshalled"
+],
+"gerundi": [
+"marshaling",
+"marshalling"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: el 3a persona es 'marshals'; 'marshalls' amb doble L no es al MW (Marshall es un nom propi)."
+]
+},
+"matériel|n|": {
+"visibles": {
+"plural": [
+"matériels"
+]
+},
+"nomes_lupa": [
+"materiels"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA materiels: plural de materiel (sense accent)"
+]
+},
+"melt|v|": {
+"visibles": {
+"persona3": [
+"melts"
+],
+"passat": [
+"melted"
+],
+"participi": [
+"melted"
+],
+"gerundi": [
+"melting"
+]
+},
+"nomes_lupa": [
+"molten"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'molten' es el participi arcaic, encara ben viu com a adjectiu. 2 files."
+]
+},
+"meow|v|": {
+"visibles": {
+"persona3": [
+"meows"
+],
+"passat": [
+"meowed"
+],
+"participi": [
+"meowed"
+],
+"gerundi": [
+"meowing"
+]
+},
+"nomes_lupa": [
+"miaows"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'miaow' es la grafia britanica."
+]
+},
+"merchandise|v|": {
+"visibles": {
+"persona3": [
+"merchandises"
+],
+"passat": [
+"merchandised"
+],
+"participi": [
+"merchandised"
+],
+"gerundi": [
+"merchandising"
+]
+},
+"nomes_lupa": [
+"merchandized",
+"merchandizes",
+"merchandizing"
+],
+"fora": [],
+"motius": [
+"verbs SI: variant amb -ize."
+]
+},
+"mil|n|1": {
+"visibles": {
+"plural": [
+"mil"
+]
+},
+"nomes_lupa": [
+"mill"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA mill: altra grafia de mil (la unitat); queda visible 'mil', invariable"
+]
+},
+"missus|n|": {
+"visibles": {
+"plural": [
+"missuses"
+]
+},
+"nomes_lupa": [
+"missises"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA missises: plural de missis"
+]
+},
+"money|n|": {
+"visibles": {
+"plural": [
+"monies",
+"moneys"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"grafies VISIBLE monies: cap altra grafia no el pot produir: -ey->-ies"
+]
+},
+"monologue|n|": {
+"visibles": {
+"plural": [
+"monologues"
+]
+},
+"nomes_lupa": [
+"monologs"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA monologs: plural de monolog"
+]
+},
+"mouse|n|": {
+"visibles": {
+"plural": [
+"mice"
+]
+},
+"nomes_lupa": [
+"mouses"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: mice per a l'animal; mouses no"
+]
+},
+"nosedive|v|": {
+"visibles": {
+"persona3": [
+"nosedives"
+],
+"passat": [
+"nosedived"
+],
+"participi": [
+"nosedived"
+],
+"gerundi": [
+"nosediving"
+]
+},
+"nomes_lupa": [
+"nosedove"
+],
+"fora": [],
+"motius": [
+"verbs SI: el MW dona 'nosedived or nosedove'."
+]
+},
+"notable person|n|": {
+"visibles": {
+"plural": [
+"notable people"
+]
+},
+"nomes_lupa": [],
+"fora": [
+"persons"
+],
+"motius": [
+"grafies ESBORRAR persons: ha perdut la primera paraula; ve del ia_compta del 09"
+]
+},
+"numb|adj|": {
+"visibles": {},
+"nomes_lupa": [],
+"fora": [
+"number",
+"numbest"
+],
+"motius": [
+"adjectius NOMES_LUPA: col·lisio: 'number' es un numero -- la IA mateixa ho va notar. Real pero no s'ha de mostrar a la linia visible",
+"adjectius COL·LISIÓ: 'number' es un numero -- la IA mateixa ho va notar"
+]
+},
+"obscure|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"obscurer",
+"obscurest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more obscure' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"obtuse|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"obtuser",
+"obtusest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more obtuse' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"opaque|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"opaquer",
+"opaquest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more opaque' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"oriental person|n|": {
+"visibles": {
+"plural": [
+"oriental people"
+]
+},
+"nomes_lupa": [],
+"fora": [
+"persons"
+],
+"motius": [
+"grafies ESBORRAR persons: ha perdut la primera paraula; ve del ia_compta del 09"
+]
+},
+"overleap|v|": {
+"visibles": {
+"persona3": [
+"overleaps"
+],
+"passat": [
+"overleaped",
+"overleapt"
+],
+"participi": [
+"overleaped",
+"overleapt"
+],
+"gerundi": [
+"overleaping"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: 'overleapt' es real."
+]
+},
+"pâté|n|": {
+"visibles": {
+"plural": [
+"pâtés"
+]
+},
+"nomes_lupa": [
+"pates"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA pates: plural de pate (sense accent); i 'pate' es tambe una altra paraula, la closca del cap"
+]
+},
+"pay|v|1": {
+"visibles": {
+"persona3": [
+"pays"
+],
+"passat": [
+"paid"
+],
+"participi": [
+"paid"
+],
+"gerundi": [
+"paying"
+]
+},
+"nomes_lupa": [
+"payed"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'payed' es correcte en sentit nautic (\"payed out the rope\") i el MW la llista. 5 files."
+]
+},
+"pee|v|": {
+"visibles": {
+"persona3": [
+"pees"
+],
+"passat": [
+"peed"
+],
+"participi": [
+"peed"
+],
+"gerundi": [
+"peeing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: 'pee' com a forma flexionada es un artefacte; no aporta res."
+]
+},
+"pentahedron|n|": {
+"visibles": {
+"plural": [
+"pentahedra",
+"pentahedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"percent|n|": {
+"visibles": {
+"plural": [
+"percent"
+]
+},
+"nomes_lupa": [
+"per cent"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA per cent: la mateixa grafia separada; queda visible 'percent'"
+]
+},
+"peril|v|": {
+"visibles": {
+"persona3": [
+"perils"
+],
+"passat": [
+"periled",
+"perilled"
+],
+"participi": [
+"periled",
+"perilled"
+],
+"gerundi": [
+"periling",
+"perilling"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: doble L britanica."
+]
+},
+"pertussis|n|": {
+"visibles": {
+"plural": [
+"pertusses"
+]
+},
+"nomes_lupa": [
+"pertussises"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: pertusses es la bona"
+]
+},
+"phenomenon|n|": {
+"visibles": {
+"plural": [
+"phenomena"
+]
+},
+"nomes_lupa": [
+"phenomenons"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: nomes hi tenim el fenomen: phenomena visible, phenomenons a la lupa"
+]
+},
+"pic|n|": {
+"visibles": {
+"plural": [
+"pics",
+"pix"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"grafies VISIBLE pix: cap *pik no el pot produir; el MW imprimeix 'pic, plural pics also pix'. Del grup C de la 2a passada del 18"
+]
+},
+"pic|n|1": {
+"visibles": {
+"plural": [
+"pics",
+"pix"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"grafies VISIBLE pix: cap *pik no el pot produir; el MW imprimeix 'pic, plural pics also pix'. Del grup C de la 2a passada del 18"
+]
+},
+"piggyback|v|": {
+"visibles": {
+"persona3": [
+"piggybacks"
+],
+"passat": [
+"piggybacked"
+],
+"participi": [
+"piggybacked"
+],
+"gerundi": [
+"piggybacking"
+]
+},
+"nomes_lupa": [
+"pickabacked",
+"pickabacking",
+"pickabacks"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'pickaback' es la forma antiga que el MW llista."
+]
+},
+"plead|v|": {
+"visibles": {
+"persona3": [
+"pleads"
+],
+"passat": [
+"pleaded",
+"pled"
+],
+"participi": [
+"pleaded",
+"pled"
+],
+"gerundi": [
+"pleading"
+]
+},
+"nomes_lupa": [
+"plead"
+],
+"fora": [],
+"motius": [
+"verbs SI: el MW dona 'pleaded or pled or plead'."
+]
+},
+"plow|v|": {
+"visibles": {
+"persona3": [
+"plows"
+],
+"passat": [
+"plowed"
+],
+"participi": [
+"plowed"
+],
+"gerundi": [
+"plowing"
+]
+},
+"nomes_lupa": [
+"ploughed",
+"ploughing",
+"ploughs"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'plough' es la grafia britanica: molt frequent, important per a la cerca."
+]
+},
+"plunk|v|": {
+"visibles": {
+"persona3": [
+"plunks"
+],
+"passat": [
+"plunked"
+],
+"participi": [
+"plunked"
+],
+"gerundi": [
+"plunking"
+]
+},
+"nomes_lupa": [
+"plonked",
+"plonking",
+"plonks"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'plonk' es la variant britanica."
+]
+},
+"pommel|v|": {
+"visibles": {
+"persona3": [
+"pommels"
+],
+"passat": [
+"pommeled",
+"pommelled"
+],
+"participi": [
+"pommeled",
+"pommelled"
+],
+"gerundi": [
+"pommeling",
+"pommelling"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: doble L britanica."
+]
+},
+"practice|v|": {
+"visibles": {
+"persona3": [
+"practices"
+],
+"passat": [
+"practiced"
+],
+"participi": [
+"practiced"
+],
+"gerundi": [
+"practicing"
+]
+},
+"nomes_lupa": [
+"practised",
+"practises",
+"practising"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'practise' es la grafia britanica del verb. 2 files."
+]
+},
+"precise|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"preciser",
+"precisest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more precise' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"premiere|n|": {
+"visibles": {
+"plural": [
+"premieres"
+]
+},
+"nomes_lupa": [
+"premières"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA premières: plural de première"
+]
+},
+"prexy|n|": {
+"visibles": {
+"plural": [
+"prexies"
+]
+},
+"nomes_lupa": [
+"prexes"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA prexes: plural de prex"
+]
+},
+"profane|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"profaner",
+"profanest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more profane' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"profound|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"profounder",
+"profoundest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more profound' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"psych|v|": {
+"visibles": {
+"persona3": [
+"psychs",
+"psyches"
+],
+"passat": [
+"psyched"
+],
+"participi": [
+"psyched"
+],
+"gerundi": [
+"psyching"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: RESOLT 28/09: 'psyches' es del verb 'psyche', variant que el MW llista. Xoca amb el plural del nom 'psyche', pero els ghosts ho resolen. 2 files."
+]
+},
+"pupa|n|": {
+"visibles": {
+"plural": [
+"pupae"
+]
+},
+"nomes_lupa": [
+"pupas"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: pupas es molt rar"
+]
+},
+"pyritohedron|n|": {
+"visibles": {
+"plural": [
+"pyritohedra",
+"pyritohedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"Q and A|n|": {
+"visibles": {
+"plural": [
+"Q and A's"
+]
+},
+"nomes_lupa": [
+"Q & A's"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA Q & A's: plural de Q & A"
+]
+},
+"racket|n|1": {
+"visibles": {
+"plural": [
+"rackets"
+]
+},
+"nomes_lupa": [
+"racquets"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA racquets: plural de racquet"
+]
+},
+"racket|n|2": {
+"visibles": {
+"plural": [
+"rackets"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA racquets: plural de racquet"
+]
+},
+"raja|n|": {
+"visibles": {
+"plural": [
+"rajas"
+]
+},
+"nomes_lupa": [
+"rajahs"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA rajahs: plural de rajah"
+]
+},
+"rank|adj|": {
+"visibles": {},
+"nomes_lupa": [],
+"fora": [
+"ranker",
+"rankest"
+],
+"motius": [
+"adjectius NOMES_LUPA: col·lisio: 'ranker' es un soldat de tropa. Real pero no s'ha de mostrar a la linia visible",
+"adjectius COL·LISIÓ: 'ranker' es un soldat de tropa"
+]
+},
+"rap|v|2": {
+"visibles": {
+"persona3": [
+"raps"
+],
+"passat": [
+"rapped"
+],
+"participi": [
+"rapped"
+],
+"gerundi": [
+"rapping"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: 'rapt' es un adjectiu (rapt attention), no el passat de rap, que es 'rapped'."
+]
+},
+"rappel|v|": {
+"visibles": {
+"persona3": [
+"rappels"
+],
+"passat": [
+"rappelled",
+"rappeled"
+],
+"participi": [
+"rappelled",
+"rappeled"
+],
+"gerundi": [
+"rappelling",
+"rappeling"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: variant amb una sola L."
+]
+},
+"reave|v|": {
+"visibles": {
+"persona3": [
+"reaves"
+],
+"passat": [
+"reaved"
+],
+"participi": [
+"reaved"
+],
+"gerundi": [
+"reaving"
+]
+},
+"nomes_lupa": [
+"reft"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'reft' es el passat arcaic real."
+]
+},
+"reconnoiter|v|": {
+"visibles": {
+"persona3": [
+"reconnoiters"
+],
+"passat": [
+"reconnoitered"
+],
+"participi": [
+"reconnoitered"
+],
+"gerundi": [
+"reconnoitering"
+]
+},
+"nomes_lupa": [
+"reconnoitred",
+"reconnoitres",
+"reconnoitring"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'reconnoitre' es la grafia britanica."
+]
+},
+"redo|v|": {
+"visibles": {
+"persona3": [
+"redoes"
+],
+"passat": [
+"redid"
+],
+"participi": [
+"redone"
+],
+"gerundi": [
+"redoing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: l'estandard es 'redoes'; 'redos' es el plural del nom."
+]
+},
+"refit|v|": {
+"visibles": {
+"persona3": [
+"refits"
+],
+"passat": [
+"refitted"
+],
+"participi": [
+"refitted"
+],
+"gerundi": [
+"refitting"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: RESOLT 28/09: el MW dona 'refitted'. I com a passat invariable no aporta res a la cerca, perque la forma ja es identica a la capçalera."
+]
+},
+"reinforce|v|": {
+"visibles": {
+"persona3": [
+"reinforces"
+],
+"passat": [
+"reinforced"
+],
+"participi": [
+"reinforced"
+],
+"gerundi": [
+"reinforcing"
+]
+},
+"nomes_lupa": [
+"reenforced",
+"reenforces",
+"reenforcing"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'reenforce' es una grafia variant real."
+]
+},
+"relay|v|": {
+"visibles": {
+"persona3": [
+"relays"
+],
+"passat": [
+"relayed",
+"relaid"
+],
+"participi": [
+"relayed",
+"relaid"
+],
+"gerundi": [
+"relaying"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: 'relaid' es el passat de re-lay (tornar a posar), verb diferent de relay (transmetre). Util per a la cerca."
+]
+},
+"résumé|n|": {
+"visibles": {
+"plural": [
+"résumés"
+]
+},
+"nomes_lupa": [
+"resumes"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA resumes: plural de resume (sense accent); i 'resumes' es tambe el verb"
+]
+},
+"ride|v|": {
+"visibles": {
+"persona3": [
+"rides"
+],
+"passat": [
+"rode"
+],
+"participi": [
+"ridden"
+],
+"gerundi": [
+"riding"
+]
+},
+"nomes_lupa": [
+"rid"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'rid' es el passat arcaic de ride, que el MW llista. 2 files."
+]
+},
+"robust|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"robuster",
+"robustest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more robust' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"sake|n|1": {
+"visibles": {
+"plural": [
+"sakes"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA sakis: plural de saki (la beguda)"
+]
+},
+"sake|n|2": {
+"visibles": {
+"plural": [
+"sakes"
+]
+},
+"nomes_lupa": [
+"sakis"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA sakis: plural de saki (la beguda)"
+]
+},
+"savanna|n|": {
+"visibles": {
+"plural": [
+"savannas"
+]
+},
+"nomes_lupa": [
+"savannahs"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA savannahs: plural de savannah"
+]
+},
+"savor|v|": {
+"visibles": {
+"persona3": [
+"savors"
+],
+"passat": [
+"savored"
+],
+"participi": [
+"savored"
+],
+"gerundi": [
+"savoring"
+]
+},
+"nomes_lupa": [
+"savoured",
+"savouring",
+"savours"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'savour' es la grafia britanica."
+]
+},
+"scarf|v|": {
+"visibles": {
+"persona3": [
+"scarfs"
+],
+"passat": [
+"scarfed"
+],
+"participi": [
+"scarfed"
+],
+"gerundi": [
+"scarfing"
+]
+},
+"nomes_lupa": [
+"scarphed",
+"scarphing",
+"scarphs"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'scarph' es la variant de fusteria."
+]
+},
+"schoolmarm|n|": {
+"visibles": {
+"plural": [
+"schoolmarms"
+]
+},
+"nomes_lupa": [
+"schoolma'ams"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA schoolma'ams: plural de schoolma'am"
+]
+},
+"sedate|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"sedater",
+"sedatest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more sedate' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"seize|v|": {
+"visibles": {
+"persona3": [
+"seizes"
+],
+"passat": [
+"seized"
+],
+"participi": [
+"seized"
+],
+"gerundi": [
+"seizing"
+]
+},
+"nomes_lupa": [
+"seised",
+"seises",
+"seising"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'seise' es la variant juridica. 2 files."
+]
+},
+"sepulchre|n|": {
+"visibles": {
+"plural": [
+"sepulchres"
+]
+},
+"nomes_lupa": [
+"sepulchers"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA sepulchers: plural de sepulcher"
+]
+},
+"serene|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"serener",
+"serenest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more serene' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"shard|n|1": {
+"visibles": {
+"plural": [
+"shards"
+]
+},
+"nomes_lupa": [
+"sherds"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA sherds: plural de sherd"
+]
+},
+"sheaf|n|": {
+"visibles": {
+"plural": [
+"sheaves"
+]
+},
+"nomes_lupa": [
+"sheafs"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: sheaves es la bona"
+]
+},
+"shed|v|1": {
+"visibles": {
+"persona3": [
+"sheds"
+],
+"passat": [
+"shed"
+],
+"participi": [
+"shed"
+],
+"gerundi": [
+"shedding"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: el passat de shed es 'shed'; 'shedded' nomes val per a 'shed' = posar en un cobert. 3 files."
+]
+},
+"sheikh|n|": {
+"visibles": {
+"plural": [
+"sheikhs"
+]
+},
+"nomes_lupa": [
+"shuyookh",
+"sheiks"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA sheiks: plural de sheik"
+]
+},
+"shew|v|": {
+"visibles": {
+"persona3": [
+"shews"
+],
+"passat": [
+"shewed"
+],
+"participi": [
+"shewed"
+],
+"gerundi": [
+"shewing"
+]
+},
+"nomes_lupa": [
+"shewn"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'shewn' es el participi de 'shew', grafia arcaica de show."
+]
+},
+"shit|v|": {
+"visibles": {
+"persona3": [
+"shits"
+],
+"passat": [
+"shit",
+"shat"
+],
+"participi": [
+"shit",
+"shat"
+],
+"gerundi": [
+"shitting"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: RESOLT 28/09: 'shitten' es arcaic i gairebe nomes adjectival; el MW dona shitted/shit/shat."
+]
+},
+"shoe|v|": {
+"visibles": {
+"persona3": [
+"shoes"
+],
+"passat": [
+"shod",
+"shoed"
+],
+"participi": [
+"shod",
+"shoed"
+],
+"gerundi": [
+"shoeing"
+]
+},
+"nomes_lupa": [
+"shodden"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'shodden' es un participi variant real (shod/shodden)."
+]
+},
+"shortcut|v|": {
+"visibles": {
+"persona3": [
+"shortcuts"
+],
+"passat": [
+"shortcut",
+"shortcutted"
+],
+"participi": [
+"shortcut",
+"shortcutted"
+],
+"gerundi": [
+"shortcutting"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: el MW dona 'shortcut or shortcutted'."
+]
+},
+"shtick|n|": {
+"visibles": {
+"plural": [
+"shticks"
+]
+},
+"nomes_lupa": [
+"shtiks",
+"schticks"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA schticks: plural de schtick"
+]
+},
+"slew|v|": {
+"visibles": {
+"persona3": [
+"slews"
+],
+"passat": [
+"slewed"
+],
+"participi": [
+"slewed"
+],
+"gerundi": [
+"slewing"
+]
+},
+"nomes_lupa": [
+"slued",
+"slues",
+"sluing"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'slue' es una variant real de slew (girar)."
+]
+},
+"slough|v|": {
+"visibles": {
+"persona3": [
+"sloughs"
+],
+"passat": [
+"sloughed"
+],
+"participi": [
+"sloughed"
+],
+"gerundi": [
+"sloughing"
+]
+},
+"nomes_lupa": [
+"sluffed",
+"sluffing",
+"sluffs"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'sluff' es una variant real."
+]
+},
+"smooth|v|": {
+"visibles": {
+"persona3": [
+"smooths",
+"smoothes"
+],
+"passat": [
+"smoothed"
+],
+"participi": [
+"smoothed"
+],
+"gerundi": [
+"smoothing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI - ERROR NOSTRE: 'smooths' es la 3a persona ESTANDARD; nosaltres tenim 'smoothes', que es la variant. Aqui l'antic te rao. 3 files."
+]
+},
+"soiree|n|": {
+"visibles": {
+"plural": [
+"soirees"
+]
+},
+"nomes_lupa": [
+"soirées"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA soirées: plural de soirée"
+]
+},
+"solemn|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"solemner",
+"solemnest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more solemn' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"solid|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"solider",
+"solidest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more solid' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"somersault|v|": {
+"visibles": {
+"persona3": [
+"somersaults"
+],
+"passat": [
+"somersaulted"
+],
+"participi": [
+"somersaulted"
+],
+"gerundi": [
+"somersaulting"
+]
+},
+"nomes_lupa": [
+"summersaults"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'summersault' es una variant real, tot i que marginal."
+]
+},
+"spit|v|1": {
+"visibles": {
+"persona3": [
+"spits"
+],
+"passat": [
+"spitted"
+],
+"participi": [
+"spitted"
+],
+"gerundi": [
+"spitting"
+]
+},
+"nomes_lupa": [],
+"fora": [
+"spat",
+"spit"
+],
+"motius": [
+"verbs SI PER SENTIT: RESOLT 28/09: 'spitted' val NOMES per a 'spit' = enastar; per al sentit d'escopir el passat es spat/spit. I al sentit d'enastar el spat/spit que hi tenim es FALS i s'ha de treure. El repartiment el fa REPARTIMENT_PER_SENTIT del 13b, no el pas general."
+]
+},
+"spit|v|2": {
+"visibles": {
+"persona3": [
+"spits"
+],
+"passat": [
+"spat",
+"spit"
+],
+"participi": [
+"spat",
+"spit"
+],
+"gerundi": [
+"spitting"
+]
+},
+"nomes_lupa": [],
+"fora": [
+"spitted"
+],
+"motius": [
+"verbs SI PER SENTIT: RESOLT 28/09: 'spitted' val NOMES per a 'spit' = enastar; per al sentit d'escopir el passat es spat/spit. I al sentit d'enastar el spat/spit que hi tenim es FALS i s'ha de treure. El repartiment el fa REPARTIMENT_PER_SENTIT del 13b, no el pas general."
+]
+},
+"spokesperson|n|": {
+"visibles": {
+"plural": [
+"spokespeople",
+"spokespersons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: els -persons son angles estandard i la forma mes formal"
+]
+},
+"sportsperson|n|": {
+"visibles": {
+"plural": [
+"sportspeople",
+"sportspersons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: els -persons son angles estandard i la forma mes formal"
+]
+},
+"spue|v|": {
+"visibles": {
+"persona3": [
+"spues"
+],
+"passat": [
+"spued"
+],
+"participi": [
+"spued"
+],
+"gerundi": [
+"spuing",
+"spueing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: 'spue' es una variant de spew -> spueing."
+]
+},
+"staff|n|": {
+"visibles": {
+"plural": [
+"staffs",
+"staves"
+]
+},
+"nomes_lupa": [
+"staff"
+],
+"fora": [],
+"motius": [
+"grafies VISIBLE staves: plural irregular real ff->ves; 'stave' es un retroformat de 'staves'"
+]
+},
+"staff|n|1": {
+"visibles": {
+"plural": [
+"staffs",
+"staves"
+]
+},
+"nomes_lupa": [
+"staff"
+],
+"fora": [],
+"motius": [
+"grafies VISIBLE staves: plural irregular real ff->ves; 'stave' es un retroformat de 'staves'"
+]
+},
+"stay|v|1": {
+"visibles": {
+"persona3": [
+"stays"
+],
+"passat": [
+"stayed"
+],
+"participi": [
+"stayed"
+],
+"gerundi": [
+"staying"
+]
+},
+"nomes_lupa": [
+"staid"
+],
+"fora": [],
+"motius": [
+"verbs SI NOMES PER A LA LUPA: el MW dona 'stayed also staid', i historicament es cert, pero avui 'staid' es un ADJECTIU (\"a staid old gentleman\") i com a passat es arcaic. A mes l'antic n'ha fabricat 'staid afloat', 'staid on' i 'staid put', que no son angles de cap epoca. Util que la lupa el trobi, pero NO s'ha de mostrar al flex_head com si fos el passat normal. 4 files."
+]
+},
+"steamroller|v|": {
+"visibles": {
+"persona3": [
+"steamrollers"
+],
+"passat": [
+"steamrollered"
+],
+"participi": [
+"steamrollered"
+],
+"gerundi": [
+"steamrollering"
+]
+},
+"nomes_lupa": [
+"steamrolled",
+"steamrolling",
+"steamrolls"
+],
+"fora": [],
+"motius": [
+"verbs SI: son les formes de 'steamroll', la variant curta."
+]
+},
+"stick|v|1": {
+"visibles": {
+"persona3": [
+"sticks"
+],
+"passat": [
+"stuck"
+],
+"participi": [
+"stuck"
+],
+"gerundi": [
+"sticking"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: el passat de stick es 'stuck'; 'sticked' nomes existeix en argot d'impremta. 4 files."
+]
+},
+"stick|v|2": {
+"visibles": {
+"persona3": [
+"sticks"
+],
+"passat": [
+"stuck"
+],
+"participi": [
+"stuck"
+],
+"gerundi": [
+"sticking"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: el passat de stick es 'stuck'; 'sticked' nomes existeix en argot d'impremta. 4 files."
+]
+},
+"stimulus|n|": {
+"visibles": {
+"plural": [
+"stimuli"
+]
+},
+"nomes_lupa": [
+"stimuluses"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: stimuluses no es angles estandard"
+]
+},
+"stratum|n|": {
+"visibles": {
+"plural": [
+"strata"
+]
+},
+"nomes_lupa": [
+"stratums"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: stratums es dels errors que citen els llibres d'estil"
+]
+},
+"strip|v|": {
+"visibles": {
+"persona3": [
+"strips"
+],
+"passat": [
+"stripped"
+],
+"participi": [
+"stripped"
+],
+"gerundi": [
+"stripping"
+]
+},
+"nomes_lupa": [
+"stript"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'stript' es arcaic pero real. 4 files."
+]
+},
+"stubborn|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"stubborner",
+"stubbornest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more stubborn' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"sublime|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"sublimer",
+"sublimest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more sublime' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"superperson|n|": {
+"visibles": {
+"plural": [
+"superpeople",
+"superpersons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: els -persons son angles estandard i la forma mes formal"
+]
+},
+"surprise|v|": {
+"visibles": {
+"persona3": [
+"surprises"
+],
+"passat": [
+"surprised"
+],
+"participi": [
+"surprised"
+],
+"gerundi": [
+"surprising"
+]
+},
+"nomes_lupa": [
+"surprized",
+"surprizes",
+"surprizing"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'surprize' es la grafia arcaica amb -ize."
+]
+},
+"t-shirt|n|": {
+"visibles": {
+"plural": [
+"t-shirts"
+]
+},
+"nomes_lupa": [
+"tee shirts"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA tee shirts: plural de tee shirt"
+]
+},
+"T-shirt|n|": {
+"visibles": {
+"plural": [
+"T-shirts"
+]
+},
+"nomes_lupa": [
+"Tee shirts"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA Tee shirts: plural de Tee shirt"
+]
+},
+"talus|n|": {
+"visibles": {
+"plural": [
+"tali"
+]
+},
+"nomes_lupa": [
+"taluses"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: nomes hi tenim l'astragal: tali visible, taluses a la lupa"
+]
+},
+"text|v|": {
+"visibles": {
+"persona3": [
+"texts"
+],
+"passat": [
+"texted"
+],
+"participi": [
+"texted"
+],
+"gerundi": [
+"texting"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: 'text' com a passat es informal i no estandard; el passat es 'texted'."
+]
+},
+"tie|v|": {
+"visibles": {
+"persona3": [
+"ties"
+],
+"passat": [
+"tied"
+],
+"participi": [
+"tied"
+],
+"gerundi": [
+"tying",
+"tieing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: el MW dona 'tying or tieing'. 3 files."
+]
+},
+"timid|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"timider",
+"timidest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more timid' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"tinge|v|": {
+"visibles": {
+"persona3": [
+"tinges"
+],
+"passat": [
+"tinged"
+],
+"participi": [
+"tinged"
+],
+"gerundi": [
+"tingeing",
+"tinging"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: el MW dona 'tingeing or tinging'."
+]
+},
+"tittup|v|": {
+"visibles": {
+"persona3": [
+"tittups"
+],
+"passat": [
+"tittupped",
+"tittuped"
+],
+"participi": [
+"tittupped",
+"tittuped"
+],
+"gerundi": [
+"tittupping",
+"tittuping"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: variant amb una sola P."
+]
+},
+"toll|v|1": {
+"visibles": {
+"persona3": [
+"tolls"
+],
+"passat": [
+"tolled"
+],
+"participi": [
+"tolled"
+],
+"gerundi": [
+"tolling"
+]
+},
+"nomes_lupa": [
+"toled",
+"toles",
+"toling"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'tole' es una variant real de toll (atraure)."
+]
+},
+"toll|v|2": {
+"visibles": {
+"persona3": [
+"tolls"
+],
+"passat": [
+"tolled"
+],
+"participi": [
+"tolled"
+],
+"gerundi": [
+"tolling"
+]
+},
+"nomes_lupa": [
+"toled",
+"toles",
+"toling"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'tole' es una variant real de toll (atraure)."
+]
+},
+"tranquilize|v|": {
+"visibles": {
+"persona3": [
+"tranquilizes"
+],
+"passat": [
+"tranquilized"
+],
+"participi": [
+"tranquilized"
+],
+"gerundi": [
+"tranquilizing"
+]
+},
+"nomes_lupa": [
+"tranquillized",
+"tranquillizes",
+"tranquillizing"
+],
+"fora": [],
+"motius": [
+"verbs SI: doble L britanica."
+]
+},
+"travelogue|n|": {
+"visibles": {
+"plural": [
+"travelogues"
+]
+},
+"nomes_lupa": [
+"travelogs"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA travelogs: plural de travelog"
+]
+},
+"triakisoctahedron|n|": {
+"visibles": {
+"plural": [
+"triakisoctahedra",
+"triakisoctahedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"trisoctahedron|n|": {
+"visibles": {
+"plural": [
+"trisoctahedra",
+"trisoctahedrons"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"noms VISIBLE_TOTES_DUES: en matematiques s'escriuen -hedra i -hedrons indistintament"
+]
+},
+"twinge|v|": {
+"visibles": {
+"persona3": [
+"twinges"
+],
+"passat": [
+"twinged"
+],
+"participi": [
+"twinged"
+],
+"gerundi": [
+"twinging",
+"twingeing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: variant del gerundi."
+]
+},
+"tyke|n|": {
+"visibles": {
+"plural": [
+"tykes"
+]
+},
+"nomes_lupa": [
+"tikes"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA tikes: plural de tike"
+]
+},
+"unlade|v|": {
+"visibles": {
+"persona3": [
+"unlades"
+],
+"passat": [
+"unladed"
+],
+"participi": [
+"unladed",
+"unladen"
+],
+"gerundi": [
+"unlading"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: 'unladen' es el participi."
+]
+},
+"untie|v|": {
+"visibles": {
+"persona3": [
+"unties"
+],
+"passat": [
+"untied"
+],
+"participi": [
+"untied"
+],
+"gerundi": [
+"untying",
+"untieing"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs SI: variant del gerundi, com tie."
+]
+},
+"up|v|": {
+"visibles": {
+"persona3": [
+"ups"
+],
+"passat": [
+"upped"
+],
+"participi": [
+"upped"
+],
+"gerundi": [
+"upping"
+]
+},
+"nomes_lupa": [],
+"fora": [],
+"motius": [
+"verbs NO: 'up' com a forma flexionada es un artefacte."
+]
+},
+"upper|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"uppermost"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: 'upper' ja es una forma comparativa",
+"adjectius JA COMPARATIU: 'upper' ja es una forma comparativa"
+]
+},
+"vacillate|v|": {
+"visibles": {
+"persona3": [
+"vacillates"
+],
+"passat": [
+"vacillated"
+],
+"participi": [
+"vacillated"
+],
+"gerundi": [
+"vacillating"
+]
+},
+"nomes_lupa": [
+"vaclilates"
+],
+"fora": [],
+"motius": [
+"verbs SI - ERROR NOSTRE: 'vacillates' es la 3a persona correcta; nosaltres tenim 'vaclilates', que es una ERRADA tipografica. Cal CORREGIR-HO, no nomes afegir-hi la forma."
+]
+},
+"valence|n|1": {
+"visibles": {
+"plural": [
+"valences"
+]
+},
+"nomes_lupa": [
+"valencies"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA valencies: plural de valency"
+]
+},
+"veranda|n|": {
+"visibles": {
+"plural": [
+"verandas"
+]
+},
+"nomes_lupa": [
+"verandahs"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA verandahs: plural de verandah"
+]
+},
+"vex|v|": {
+"visibles": {
+"persona3": [
+"vexes"
+],
+"passat": [
+"vexed"
+],
+"participi": [
+"vexed"
+],
+"gerundi": [
+"vexing"
+]
+},
+"nomes_lupa": [
+"vext"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'vext' es arcaic pero real."
+]
+},
+"visualize|v|": {
+"visibles": {
+"persona3": [
+"visualizes"
+],
+"passat": [
+"visualized"
+],
+"participi": [
+"visualized"
+],
+"gerundi": [
+"visualizing"
+]
+},
+"nomes_lupa": [
+"visualises"
+],
+"fora": [],
+"motius": [
+"verbs SI: grafia britanica -ise."
+]
+},
+"vita|n|": {
+"visibles": {
+"plural": [
+"vitae"
+]
+},
+"nomes_lupa": [
+"vitas"
+],
+"fora": [],
+"motius": [
+"noms NOMES_LUPA: vitae es la bona (curriculum vitae)"
+]
+},
+"vivid|adj|": {
+"visibles": {},
+"nomes_lupa": [
+"vivider",
+"vividest"
+],
+"fora": [],
+"motius": [
+"adjectius NOMES_LUPA: la IA deia SI pero 'more vivid' es l'angles corrent d'avui; la forma sintetica es atestada pero literaria"
+]
+},
+"whatsit|n|": {
+"visibles": {
+"plural": [
+"whatsits"
+]
+},
+"nomes_lupa": [
+"what-is-its",
+"whatsises"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA whatsises: plural de whatsis"
+]
+},
+"whiskey|n|": {
+"visibles": {
+"plural": [
+"whiskeys"
+]
+},
+"nomes_lupa": [
+"whiskies"
+],
+"fora": [],
+"motius": [
+"grafies NOMES_LUPA whiskies: plural de whisky"
+]
+},
+"wind|v|1": {
+"visibles": {
+"persona3": [
+"winds"
+],
+"passat": [
+"winded"
+],
+"participi": [
+"winded"
+],
+"gerundi": [
+"winding"
+]
+},
+"nomes_lupa": [],
+"fora": [
+"wound"
+],
+"motius": [
+"verbs SI PER SENTIT: RESOLT 28/09: 'winded' es del sentit d'ensumar/deixar sense ale; el 'wind' d'embolicar fa 'wound'. Al sentit d'ensumar el 'wound' que hi tenim es FALS i s'ha de treure. El repartiment el fa REPARTIMENT_PER_SENTIT del 13b, no el pas general."
+]
+},
+"wind|v|2": {
+"visibles": {
+"persona3": [
+"winds"
+],
+"passat": [
+"wound"
+],
+"participi": [
+"wound"
+],
+"gerundi": [
+"winding"
+]
+},
+"nomes_lupa": [],
+"fora": [
+"winded"
+],
+"motius": [
+"verbs SI PER SENTIT: RESOLT 28/09: 'winded' es del sentit d'ensumar/deixar sense ale; el 'wind' d'embolicar fa 'wound'. Al sentit d'ensumar el 'wound' que hi tenim es FALS i s'ha de treure. El repartiment el fa REPARTIMENT_PER_SENTIT del 13b, no el pas general."
+]
+},
+"wobble|v|": {
+"visibles": {
+"persona3": [
+"wobbles"
+],
+"passat": [
+"wobbled"
+],
+"participi": [
+"wobbled"
+],
+"gerundi": [
+"wobbling"
+]
+},
+"nomes_lupa": [
+"wabbled",
+"wabbles",
+"wabbling"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'wabble' es una variant real."
+]
+},
+"work|v|": {
+"visibles": {
+"persona3": [
+"works"
+],
+"passat": [
+"worked"
+],
+"participi": [
+"worked"
+],
+"gerundi": [
+"working"
+]
+},
+"nomes_lupa": [
+"wrought"
+],
+"fora": [],
+"motius": [
+"verbs SI NOMES PER A LA LUPA: 'wrought' es el passat arcaic de work, viu a \"wrought iron\" i \"wrought havoc\". Util que la lupa el trobi, pero NO s'hauria de mostrar al flex_head com si fos el passat normal. 6 files."
+]
+},
+"wreathe|v|": {
+"visibles": {
+"persona3": [
+"wreathes"
+],
+"passat": [
+"wreathed"
+],
+"participi": [
+"wreathed"
+],
+"gerundi": [
+"wreathing"
+]
+},
+"nomes_lupa": [
+"wreaths"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'wreaths' es la 3a persona de 'wreath' com a verb; marginal pero real."
+]
+},
+"write|v|": {
+"visibles": {
+"persona3": [
+"writes"
+],
+"passat": [
+"wrote"
+],
+"participi": [
+"written"
+],
+"gerundi": [
+"writing"
+]
+},
+"nomes_lupa": [
+"writ"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'writ' es passat/participi arcaic, viu a \"writ large\". 2 files."
+]
+},
+"yak|v|": {
+"visibles": {
+"persona3": [
+"yaks"
+],
+"passat": [
+"yakked"
+],
+"participi": [
+"yakked"
+],
+"gerundi": [
+"yakking"
+]
+},
+"nomes_lupa": [
+"yacked",
+"yacking",
+"yacks"
+],
+"fora": [],
+"motius": [
+"verbs SI: 'yack' es una variant real."
+]
+}
+}
+}

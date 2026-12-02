@@ -1,0 +1,1496 @@
+[
+ {
+  "id": "R0001 R0031",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 11219,
+  "vella": "      <eng class=\"adj\" after=\"to\">unrelated to</eng>",
+  "nova": "      <eng class=\"adj\" after=\"to\">unrelated</eng>",
+  "que": "unrelated (after=to)"
+ },
+ {
+  "id": "R0002",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 64096,
+  "vella": "      <cat class=\"adj\" after=\"a\" feminine=\"abocada\">abocat a</cat>",
+  "nova": "      <cat class=\"adj\" after=\"a\" feminine=\"abocada\">abocat</cat>",
+  "que": "abocat (after=a)"
+ },
+ {
+  "id": "R0002",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 64102,
+  "vella": "      <cat class=\"adj\" after=\"a + infinitiu\" feminine=\"abocada\">abocat a</cat>",
+  "nova": "      <cat class=\"adj\" after=\"a + infinitiu\" feminine=\"abocada\">abocat</cat>",
+  "que": "abocat (after=a + infinitiu)"
+ },
+ {
+  "id": "R0162",
+  "tipus": "a mà (23/11)",
+  "fitxer": "expressions.xml",
+  "linia": 1592,
+  "vella": "      <cat class=\"expr\" after=\"de\">cada detall de</cat>",
+  "nova": "      <cat class=\"expr\" after=\"de\">cada detall</cat>",
+  "que": "cada detall (after=de)"
+ },
+ {
+  "id": "R0636",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 3793,
+  "vella": "      <cat class=\"v\" grammar=\"intr\" after=\"a\">anteposar-se a</cat>",
+  "nova": "      <cat class=\"v\" grammar=\"intr\" after=\"a\">anteposar-se</cat>",
+  "que": "anteposar-se (after=a)"
+ },
+ {
+  "id": "R0403",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 11217,
+  "vella": "      <cat class=\"f\" after=\"turca\">lira turca</cat>",
+  "nova": "      <cat class=\"f\" after=\"turca\">lira</cat>",
+  "que": "lira (after=turca)"
+ },
+ {
+  "id": "R0585",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 5552,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" after=\"humbly\">to ask humbly</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" after=\"humbly\">to ask</eng>",
+  "que": "to ask (after=humbly)"
+ },
+ {
+  "id": "R0517 R0534",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 4211,
+  "vella": "      <eng after=\"lips\" class=\"n_p\">full lips</eng>",
+  "nova": "      <eng class=\"pl_n\">full lips</eng>",
+  "que": "full lips: pl_n, sense after"
+ },
+ {
+  "id": "R0015",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 5931,
+  "vella": "      <eng class=\"adj\">swarming</eng>",
+  "nova": "      <eng class=\"n\">swarming</eng>",
+  "que": "swarming adj → n"
+ },
+ {
+  "id": "R0030",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 10904,
+  "vella": "      <eng class=\"n\">expert</eng>",
+  "nova": "      <eng class=\"n\" tags=\"attributive\">expert</eng>",
+  "que": "+ attributive"
+ },
+ {
+  "id": "R0040",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 18574,
+  "vella": "      <eng class=\"n\">lead</eng>",
+  "nova": "      <eng class=\"n\" tags=\"attributive\">lead</eng>",
+  "que": "+ attributive"
+ },
+ {
+  "id": "R0145",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17899,
+  "vella": "      <eng class=\"n\">stick</eng>",
+  "nova": "      <eng class=\"n\" tags=\"attributive\">stick</eng>",
+  "que": "+ attributive"
+ },
+ {
+  "id": "R0318",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 30609,
+  "vella": "      <eng class=\"n\">centenarian</eng>",
+  "nova": "      <eng class=\"n\" tags=\"attributive\">centenarian</eng>",
+  "que": "+ attributive"
+ },
+ {
+  "id": "R0034",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 15625,
+  "vella": "      <cat class=\"adv\" feminine=\"arrebossada\">arrebossat</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"arrebossada\">arrebossat</cat>",
+  "que": "arrebossat adv → adj"
+ },
+ {
+  "id": "R0048",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 28664,
+  "vella": "      <cat class=\"m\" feminine=\"inspiradora\">inspirador</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"inspiradora\">inspirador</cat>",
+  "que": "inspirador m → adj"
+ },
+ {
+  "id": "R0071",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 48892,
+  "vella": "      <eng class=\"adj\">past perfect</eng>",
+  "nova": "      <eng class=\"n\">past perfect</eng>",
+  "que": "past perfect adj → n"
+ },
+ {
+  "id": "R0071",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 48893,
+  "vella": "      <eng class=\"adj\">pluperfect</eng>",
+  "nova": "      <eng class=\"n\">pluperfect</eng>",
+  "que": "pluperfect adj → n"
+ },
+ {
+  "id": "R0244",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 2300,
+  "vella": "      <eng class=\"n\">Nebiim</eng>",
+  "nova": "      <eng class=\"prop_n\">Nebiim</eng>",
+  "que": "Nebiim n → prop_n"
+ },
+ {
+  "id": "R0120",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 15322,
+  "vella": "      <eng class=\"n\">real</eng>",
+  "nova": "      <eng class=\"adj\">real</eng>",
+  "que": "real n → adj"
+ },
+ {
+  "id": "R0120",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 15323,
+  "vella": "      <cat class=\"m\" feminine=\"efectiva\">efectiu</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"efectiva\">efectiu</cat>",
+  "que": "efectiu m → adj"
+ },
+ {
+  "id": "R0121",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 15337,
+  "vella": "      <eng class=\"n\">real</eng>",
+  "nova": "      <eng class=\"adj\">real</eng>",
+  "que": "real n → adj"
+ },
+ {
+  "id": "R0121",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 15338,
+  "vella": "      <cat class=\"m\" feminine=\"viva\">viu</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"viva\">viu</cat>",
+  "que": "viu m → adj"
+ },
+ {
+  "id": "23/11 prefix",
+  "tipus": "a mà (23/11)",
+  "fitxer": "affixes.xml",
+  "linia": 5,
+  "vella": "      <eng class=\"prefix\">anti-</eng>",
+  "nova": "      <eng class=\"pfx\">anti-</eng>",
+  "que": "prefix → pfx (com la resta)"
+ },
+ {
+  "id": "23/11 prefix",
+  "tipus": "a mà (23/11)",
+  "fitxer": "affixes.xml",
+  "linia": 6,
+  "vella": "      <cat class=\"prefix\">anti-</cat>",
+  "nova": "      <cat class=\"pfx\">anti-</cat>",
+  "que": "prefix → pfx (com la resta)"
+ },
+ {
+  "id": "R0035",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 15790,
+  "vella": "      <cat class=\"adj\" feminine=\"morta\">mort en combat</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"morta en combat\">mort en combat</cat>",
+  "que": "morta en combat"
+ },
+ {
+  "id": "R0036",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 15917,
+  "vella": "      <cat class=\"adj\" feminine=\"desapareguda\">desaparegut en combat</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"desapareguda en combat\">desaparegut en combat</cat>",
+  "que": "desapareguda en combat"
+ },
+ {
+  "id": "R0057",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 37775,
+  "vella": "      <cat class=\"adj\" after=\"atrevida\">atrevit</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"atrevida\">atrevit</cat>",
+  "que": "after → feminine"
+ },
+ {
+  "id": "R0057",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 37776,
+  "vella": "      <cat class=\"adj\" after=\"agosarada\">agosarat</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"agosarada\">agosarat</cat>",
+  "que": "after → feminine"
+ },
+ {
+  "id": "R0100",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 6853,
+  "vella": "      <cat class=\"adj\" after=\"somorta\">somort</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"somorta\">somort</cat>",
+  "que": "after → feminine"
+ },
+ {
+  "id": "R0253",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 5755,
+  "vella": "      <eng class=\"n\" feminine=\"adulteress adultress\">adulterer</eng>",
+  "nova": "      <eng class=\"n\" feminine=\"adulteress; adultress\">adulterer</eng>",
+  "que": "punt i coma"
+ },
+ {
+  "id": "R0269",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 13381,
+  "vella": "      <eng class=\"n\" feminine=\"aviatress aviatrix\">aviator</eng>",
+  "nova": "      <eng class=\"n\" feminine=\"aviatress; aviatrix\">aviator</eng>",
+  "que": "punt i coma"
+ },
+ {
+  "id": "R0472",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 45256,
+  "vella": "      <eng class=\"n\" feminine=\"right hand woman\">right-hand man</eng>",
+  "nova": "      <eng class=\"n\" feminine=\"right-hand woman\">right-hand man</eng>",
+  "que": "right-hand woman"
+ },
+ {
+  "id": "R0111",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 12823,
+  "vella": "    <e area=\"medicina_\" done=\"yes\" src=\"\" type=\"word\">",
+  "nova": "    <e area=\"medicina\" done=\"yes\" src=\"\" type=\"word\">",
+  "que": "àrea sense guió baix"
+ },
+ {
+  "id": "R0235",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-0.xml",
+  "linia": 52942,
+  "vella": "    <e src=\"\" type=\"word\" area=\"biologia_\" done=\"yes\" oldarea=\"ciències de la vida\" scientific_name=\"Coracias garrulus\">",
+  "nova": "    <e src=\"\" type=\"word\" area=\"biologia\" done=\"yes\" oldarea=\"ciències de la vida\" scientific_name=\"Coracias garrulus\">",
+  "que": "àrea sense guió baix"
+ },
+ {
+  "id": "R0523",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 813,
+  "vella": "    <e area=\"humanitats_\" done=\"yes\" src=\"\" type=\"word\" oldarea=\"Ciència &gt; Humanitats (3611)\">",
+  "nova": "    <e area=\"humanitats\" done=\"yes\" src=\"\" type=\"word\" oldarea=\"Ciència &gt; Humanitats (3611)\">",
+  "que": "àrea sense guió baix"
+ },
+ {
+  "id": "R0590",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 1329,
+  "vella": "      <eng class=\"expr\" tags=\"inform,al\">to pull up stakes</eng>",
+  "nova": "      <eng class=\"expr\" tags=\"informal\">to pull up stakes</eng>",
+  "que": "informal"
+ },
+ {
+  "id": "R0268",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 13285,
+  "vella": "      <eng class=\"n\" remark=\"Used in &lt;i&gt;of little&lt;i&gt; (or &lt;i&gt;no&lt;i&gt;) &lt;i&gt;avail&lt;i&gt; and &lt;i&gt;to little&lt;i&gt; (or &lt;i&gt;no&lt;i&gt;) &lt;i&gt;avail&lt;i&gt;.\" tags=\"formal\">avail</eng>",
+  "nova": "      <eng class=\"n\" remark=\"Used in of little (or no) avail and to little (or no) avail.\" tags=\"formal\">avail</eng>",
+  "que": "treure les <i> mal tancades del remark"
+ },
+ {
+  "id": "R0438",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 26349,
+  "vella": "    <e done=\"yes\" remark=\"lluitalluitalluita\" src=\"\" area=\"esports\" type=\"word\">",
+  "nova": "    <e done=\"yes\" remark=\"lluita\" src=\"\" area=\"esports\" type=\"word\">",
+  "que": "lluita"
+ },
+ {
+  "id": "R0567",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 6051,
+  "vella": "      <cat class=\"v\" grammar=\"intr\" after=\"de \">resultar</cat>",
+  "nova": "      <cat class=\"v\" grammar=\"intr\" after=\"de\">resultar</cat>",
+  "que": "espai sobrer"
+ },
+ {
+  "id": "R0613",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 4639,
+  "vella": "      <cat class=\"v\" grammar=\"intr_pron\" after=\"d'alǵu\">venjar-se</cat>",
+  "nova": "      <cat class=\"v\" grammar=\"intr_pron\" after=\"d'algú\">venjar-se</cat>",
+  "que": "d'algú"
+ },
+ {
+  "id": "R0276",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 16954,
+  "vella": "      <cat class=\"m\" after=\"de lllum\">raig</cat>",
+  "nova": "      <cat class=\"m\" after=\"de llum\">raig</cat>",
+  "que": "de llum"
+ },
+ {
+  "id": "R0596…R0605 R0640",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 2811,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" before=\"algú\" after=\"something\">to miss</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" before=\"someone\" after=\"something\">to miss</eng>",
+  "que": "before en anglès"
+ },
+ {
+  "id": "R0695",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 7949,
+  "vella": "    <e done=\"yes\" src=\"\" type=\"word\" def_eng=\"To come as a logical conseqüència.\" def_cat=\"Ser una conseqüència lògica.\">",
+  "nova": "    <e done=\"yes\" src=\"\" type=\"word\" def_eng=\"To come as a logical consequence.\" def_cat=\"Ser una conseqüència lògica.\">",
+  "que": "consequence"
+ },
+ {
+  "id": "R0701",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-notcommon.xml",
+  "linia": 1467,
+  "vella": "    <e done=\"yes\" src=\"\" type=\"word\" def_eng=\"To come as a logical conseqüència.\" def_cat=\"Ser una conseqüència lògica.\">",
+  "nova": "    <e done=\"yes\" src=\"\" type=\"word\" def_eng=\"To come as a logical consequence.\" def_cat=\"Ser una conseqüència lògica.\">",
+  "que": "consequence"
+ },
+ {
+  "id": "R0516",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-termcat.xml",
+  "linia": 261,
+  "vella": "      <example sent_eng=\"brandada de bacallà\" sent_cat=\"cod brandade\" />",
+  "nova": "      <example sent_eng=\"cod brandade\" sent_cat=\"brandada de bacallà\" />",
+  "que": "exemple: anglès ↔ català"
+ },
+ {
+  "id": "R0155",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adverbs.xml",
+  "linia": 5726,
+  "vella": "      <eng class=\"adv\">at the slightless</eng>",
+  "nova": "      <eng class=\"adv\">at the slightest</eng>",
+  "que": "at the slightless → at the slightest"
+ },
+ {
+  "id": "R0156",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adverbs.xml",
+  "linia": 9870,
+  "vella": "      <eng class=\"adv\">an the following ones</eng>",
+  "nova": "      <eng class=\"adv\">and the following ones</eng>",
+  "que": "an the following ones → and the following ones"
+ },
+ {
+  "id": "R0160",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adverbs.xml",
+  "linia": 19467,
+  "vella": "      <eng class=\"adv\">at a appropriate time</eng>",
+  "nova": "      <eng class=\"adv\">at an appropriate time</eng>",
+  "que": "at a appropriate time → at an appropriate time"
+ },
+ {
+  "id": "18/11",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adverbs.xml",
+  "linia": 18604,
+  "vella": "      <eng class=\"adv\">on a large-scale</eng>",
+  "nova": "      <eng class=\"adv\">on a large scale</eng>",
+  "que": "on a large-scale → on a large scale"
+ },
+ {
+  "id": "R0226",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-0.xml",
+  "linia": 46599,
+  "vella": "      <eng class=\"n\" tags=\"figurative\">trial baloon</eng>",
+  "nova": "      <eng class=\"n\" tags=\"figurative\">trial balloon</eng>",
+  "que": "trial baloon → trial balloon"
+ },
+ {
+  "id": "R0289",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 20977,
+  "vella": "      <eng class=\"n\">striped wrass</eng>",
+  "nova": "      <eng class=\"n\">striped wrasse</eng>",
+  "que": "striped wrass → striped wrasse"
+ },
+ {
+  "id": "R0341",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 39902,
+  "vella": "      <eng class=\"n\">RCD Espanyol suppoter</eng>",
+  "nova": "      <eng class=\"n\">RCD Espanyol supporter</eng>",
+  "que": "RCD Espanyol suppoter → RCD Espanyol supporter"
+ },
+ {
+  "id": "R0363",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 47992,
+  "vella": "      <eng class=\"n\">dead branch still attamerched to pine tree</eng>",
+  "nova": "      <eng class=\"n\">dead branch still attached to pine tree</eng>",
+  "que": "dead branch still attamerched to pine tree → dead branch still attached to pine tree"
+ },
+ {
+  "id": "R0390",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 60702,
+  "vella": "      <eng class=\"n\">tree</eng>",
+  "nova": "      <eng class=\"n\">three</eng>",
+  "que": "eng class=\"n\">tree</eng → eng class=\"n\">three</eng"
+ },
+ {
+  "id": "R0399",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 63025,
+  "vella": "      <eng class=\"n\">of Atlantis</eng>",
+  "nova": "      <eng class=\"n\">Atlantean</eng>",
+  "que": "of Atlantis → Atlantean"
+ },
+ {
+  "id": "R0432",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 22157,
+  "vella": "      <eng class=\"n\">undeliverable as adressed</eng>",
+  "nova": "      <eng class=\"n\">undeliverable as addressed</eng>",
+  "que": "undeliverable as adressed → undeliverable as addressed"
+ },
+ {
+  "id": "R0581",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 13188,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">to bothered</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to be bothered</eng>",
+  "que": "to bothered → to be bothered"
+ },
+ {
+  "id": "R0582",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 13190,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">to pissed off</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to be pissed off</eng>",
+  "que": "to pissed off → to be pissed off"
+ },
+ {
+  "id": "R0630",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 13536,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to markup</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to mark up</eng>",
+  "que": "to markup → to mark up"
+ },
+ {
+  "id": "R0633",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 14827,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to pocekt</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to pocket</eng>",
+  "que": "to pocekt → to pocket"
+ },
+ {
+  "id": "R0705",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-0.xml",
+  "linia": 31784,
+  "vella": "      <eng class=\"n\">revanch</eng>",
+  "nova": "      <eng class=\"n\">revanche</eng>",
+  "que": "revanch → revanche"
+ },
+ {
+  "id": "R0295",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 22518,
+  "vella": "      <eng class=\"n\" tags=\"technical\">saltation\"</eng>",
+  "nova": "      <eng class=\"n\" tags=\"technical\">saltation</eng>",
+  "que": "saltation\" → saltation"
+ },
+ {
+  "id": "R0536",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 628,
+  "vella": "      <eng class=\"num\" tags=\"Roman\">LXXII</eng>",
+  "nova": "      <eng class=\"num\" tags=\"Roman\">LXXIII</eng>",
+  "que": "LXXII</eng → LXXIII</eng"
+ },
+ {
+  "id": "R0542",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 1882,
+  "vella": "      <eng class=\"adj\">2nd</eng>",
+  "nova": "      <eng class=\"adj\">3rd</eng>",
+  "que": "eng class=\"adj\">2nd</eng → eng class=\"adj\">3rd</eng"
+ },
+ {
+  "id": "R0674…R0677",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 5163,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to cannnibalise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to cannibalise</eng>",
+  "que": "cannnibal- → cannibal-"
+ },
+ {
+  "id": "R0674…R0677",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 5169,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to cannnibalise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to cannibalise</eng>",
+  "que": "cannnibal- → cannibal-"
+ },
+ {
+  "id": "R0674…R0677",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 5176,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to cannnibalise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to cannibalise</eng>",
+  "que": "cannnibal- → cannibal-"
+ },
+ {
+  "id": "R0674…R0677",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 5181,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to cannnibalise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to cannibalise</eng>",
+  "que": "cannnibal- → cannibal-"
+ },
+ {
+  "id": "R0540",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 1808,
+  "vella": "      <eng class=\"num\" remark=\"short scale\">an octilion</eng>",
+  "nova": "      <eng class=\"num\" remark=\"short scale\">an octillion</eng>",
+  "que": "octillion"
+ },
+ {
+  "id": "R0540",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 1809,
+  "vella": "      <eng class=\"num\" remark=\"short scale\">one octilion</eng>",
+  "nova": "      <eng class=\"num\" remark=\"short scale\">one octillion</eng>",
+  "que": "octillion"
+ },
+ {
+  "id": "R0540",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 1810,
+  "vella": "      <eng class=\"num\" remark=\"short scale\">octilion</eng>",
+  "nova": "      <eng class=\"num\" remark=\"short scale\">octillion</eng>",
+  "que": "octillion"
+ },
+ {
+  "id": "R0543",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 2134,
+  "vella": "      <cat class=\"adj\" feminine=\"59a\">59è</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"69a\">69è</cat>",
+  "que": "59è → 69è"
+ },
+ {
+  "id": "R0537 R0538 R0539",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 1774,
+  "vella": "      <eng class=\"num\" remark=\"long scale\">a billiard</eng>",
+  "nova": "      <eng class=\"num\" remark=\"long scale\">a trilliard</eng>",
+  "que": "escala del 10²¹"
+ },
+ {
+  "id": "R0537 R0538 R0539",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 1775,
+  "vella": "      <eng class=\"num\" remark=\"long scale\">one billiard</eng>",
+  "nova": "      <eng class=\"num\" remark=\"long scale\">one trilliard</eng>",
+  "que": "escala del 10²¹"
+ },
+ {
+  "id": "R0537 R0538 R0539",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 1776,
+  "vella": "      <eng class=\"num\" remark=\"long scale\">billiard</eng>",
+  "nova": "      <eng class=\"num\" remark=\"long scale\">trilliard</eng>",
+  "que": "escala del 10²¹"
+ },
+ {
+  "id": "R0537 R0538 R0539",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 1777,
+  "vella": "      <eng class=\"num\" remark=\"short scale\">a quadrillion</eng>",
+  "nova": "      <eng class=\"num\" remark=\"short scale\">a sextillion</eng>",
+  "que": "escala del 10²¹"
+ },
+ {
+  "id": "R0537 R0538 R0539",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 1778,
+  "vella": "      <eng class=\"num\" remark=\"short scale\">one quadrillion</eng>",
+  "nova": "      <eng class=\"num\" remark=\"short scale\">one sextillion</eng>",
+  "que": "escala del 10²¹"
+ },
+ {
+  "id": "R0537 R0538 R0539",
+  "tipus": "a mà (23/11)",
+  "fitxer": "numerals.xml",
+  "linia": 1779,
+  "vella": "      <eng class=\"num\" remark=\"short scale\">quadrillion</eng>",
+  "nova": "      <eng class=\"num\" remark=\"short scale\">sextillion</eng>",
+  "que": "escala del 10²¹"
+ },
+ {
+  "id": "18/11 moult",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 18969,
+  "vella": "      <eng class=\"n\" tags=\"UK\">molting</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">molting</eng>",
+  "que": "molting UK → US"
+ },
+ {
+  "id": "18/11 moult",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 18970,
+  "vella": "      <eng class=\"n\" tags=\"US\">moult</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">moult</eng>",
+  "que": "moult US → UK"
+ },
+ {
+  "id": "R0699",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 9451,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to subtilize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to subtilise</eng>",
+  "que": "to subtilise (UK)"
+ },
+ {
+  "id": "R0703",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-notcommon.xml",
+  "linia": 2919,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to subtilize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to subtilise</eng>",
+  "que": "to subtilise (UK)"
+ },
+ {
+  "id": "R0570",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 7029,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">to parlance</eng>",
+  "nova": null,
+  "que": "treure «to parlance»"
+ },
+ {
+  "id": "R0671",
+  "tipus": "a mà (23/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 5106,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">retaliate</eng>",
+  "nova": null,
+  "que": "treure el duplicat sense «to»"
+ },
+ {
+  "id": "R0513",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 79998,
+  "vella": "      <eng class=\"n\">write off</eng>",
+  "nova": null,
+  "que": "treure «write off» (ja hi ha write-off)"
+ },
+ {
+  "id": "R0374",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 55219,
+  "vella": "      <eng class=\"n\">push off</eng>",
+  "nova": "      <eng class=\"n\">push-off</eng>",
+  "que": "push-off"
+ },
+ {
+  "id": "R0451",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 35429,
+  "vella": "      <eng class=\"n\">push off</eng>",
+  "nova": "      <eng class=\"n\">push-off</eng>",
+  "que": "push-off"
+ },
+ {
+  "id": "R0411",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 9279,
+  "vella": "      <eng class=\"n\" tags=\"colloquial\">talking to</eng>",
+  "nova": "      <eng class=\"n\" tags=\"colloquial\">talking-to</eng>",
+  "que": "talking-to"
+ },
+ {
+  "id": "R0243",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 2071,
+  "vella": "      <eng class=\"n\">Nor/Tagbo/Tongbo/Torbi</eng>",
+  "nova": "      <eng class=\"n\">Nor</eng>\n      <eng class=\"n\">Tagbo</eng>\n      <eng class=\"n\">Tongbo</eng>\n      <eng class=\"n\">Torbi</eng>",
+  "que": "quatre <eng>"
+ },
+ {
+  "id": "R0161",
+  "tipus": "a mà (23/11)",
+  "fitxer": "adverbs.xml",
+  "linia": 20439,
+  "vella": "      <eng class=\"adv\">políticament</eng>",
+  "nova": "      <eng class=\"adv\">politically</eng>",
+  "que": "políticament → politically (es fusiona amb l'<e> bo)"
+ },
+ {
+  "id": "R0153",
+  "tipus": "D04 llengua",
+  "fitxer": "adverbs.xml",
+  "linia": 1710,
+  "vella": "      <eng class=\"expr\">en poques paraules</eng>",
+  "nova": null,
+  "que": "treure l'<eng> (és català)"
+ },
+ {
+  "id": "R0153",
+  "tipus": "D04 llengua",
+  "fitxer": "adverbs.xml",
+  "linia": 1713,
+  "vella": "      <cat class=\"expr\">per dir-ho ras i curt</cat>",
+  "nova": "      <cat class=\"expr\">per dir-ho ras i curt</cat>\n      <cat class=\"expr\">en poques paraules</cat>",
+  "que": "afegir-lo com a <cat>"
+ },
+ {
+  "id": "R0159",
+  "tipus": "D04 llengua",
+  "fitxer": "adverbs.xml",
+  "linia": 18104,
+  "vella": "      <eng class=\"adv\">per alguna raó</eng>",
+  "nova": null,
+  "que": "treure l'<eng> (és català)"
+ },
+ {
+  "id": "R0159",
+  "tipus": "D04 llengua",
+  "fitxer": "adverbs.xml",
+  "linia": 18105,
+  "vella": "      <cat class=\"adv\">per la raó que sigui</cat>",
+  "nova": "      <cat class=\"adv\">per la raó que sigui</cat>\n      <cat class=\"adv\">per alguna raó</cat>",
+  "que": "afegir-lo com a <cat>"
+ },
+ {
+  "id": "R0304",
+  "tipus": "D04 llengua",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 26031,
+  "vella": "      <eng class=\"n\">grup empresarial</eng>",
+  "nova": null,
+  "que": "treure l'<eng> (és català)"
+ },
+ {
+  "id": "R0304",
+  "tipus": "D04 llengua",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 26032,
+  "vella": "      <cat class=\"f\">empresa comercial</cat>",
+  "nova": "      <cat class=\"f\">empresa comercial</cat>\n      <cat class=\"m\">grup empresarial</cat>",
+  "que": "afegir-lo com a <cat>"
+ },
+ {
+  "id": "R0370",
+  "tipus": "D04 llengua",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 51391,
+  "vella": "      <eng class=\"n\">devastació</eng>",
+  "nova": null,
+  "que": "treure l'<eng> (és català)"
+ },
+ {
+  "id": "R0370",
+  "tipus": "D04 llengua",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 51395,
+  "vella": "      <cat class=\"m\">estrall</cat>",
+  "nova": "      <cat class=\"m\">estrall</cat>\n      <cat class=\"f\">devastació</cat>",
+  "que": "afegir-lo com a <cat>"
+ },
+ {
+  "id": "R0388",
+  "tipus": "D04 llengua",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 60351,
+  "vella": "      <eng class=\"n\" feminine=\"fitòloga\">fitòleg</eng>",
+  "nova": null,
+  "que": "treure l'<eng> (és català)"
+ },
+ {
+  "id": "R0388",
+  "tipus": "D04 llengua",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 60355,
+  "vella": "      <cat class=\"m\" feminine=\"botànica\">botànic</cat>",
+  "nova": "      <cat class=\"m\" feminine=\"botànica\">botànic</cat>\n      <cat class=\"m\" feminine=\"fitòloga\">fitòleg</cat>",
+  "que": "afegir-lo com a <cat>"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 32619,
+  "vella": "      <example sent_eng=\"high-spped film\" sent_cat=\"pel·lícula d'alta sensibilitat\" />",
+  "nova": "      <example sent_eng=\"high-speed film\" sent_cat=\"pel·lícula d'alta sensibilitat\" />",
+  "que": "high-spped film → high-speed film"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 20091,
+  "vella": "      <example sent_eng=\"a warn winter\" sent_cat=\"un hivern suau\" />",
+  "nova": "      <example sent_eng=\"a warm winter\" sent_cat=\"un hivern suau\" />",
+  "que": "a warn winter → a warm winter"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-0.xml",
+  "linia": 7174,
+  "vella": "      <example sent_eng=\"rifle frontsight\" sent_cat=\"punt de mira del rifle\" />",
+  "nova": "      <example sent_eng=\"rifle front sight\" sent_cat=\"punt de mira del rifle\" />",
+  "que": "rifle frontsight → rifle front sight"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 51241,
+  "vella": "      <example sent_eng=\"the task at a hotel\" sent_cat=\"el taulell d'un hotel\" />",
+  "nova": "      <example sent_eng=\"the desk at a hotel\" sent_cat=\"el taulell d'un hotel\" />",
+  "que": "the task at a → the desk at a"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 51242,
+  "vella": "      <example sent_eng=\"the task at an airport\" sent_cat=\"el taulell d'un aeroport\" />",
+  "nova": "      <example sent_eng=\"the desk at an airport\" sent_cat=\"el taulell d'un aeroport\" />",
+  "que": "the task at a → the desk at a"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 60249,
+  "vella": "      <example sent_eng=\"the last fragmanets of the spring\" sent_cat=\"les acaballes de la primavera\" />",
+  "nova": "      <example sent_eng=\"the last fragments of the spring\" sent_cat=\"les acaballes de la primavera\" />",
+  "que": "the last fragmanets of the spring → the last fragments of the spring"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 13596,
+  "vella": "      <example sent_eng=\"The countess wanted to rake revenge for the murder.\" sent_cat=\"La comtessa volia venjar l'assassinat.\" />",
+  "nova": "      <example sent_eng=\"The countess wanted to take revenge for the murder.\" sent_cat=\"La comtessa volia venjar l'assassinat.\" />",
+  "que": "wanted to rake revenge → wanted to take revenge"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 64671,
+  "vella": "      <example sent_eng=\"vanishing small probability\" sent_cat=\"probabilitat íntima\" />",
+  "nova": "      <example sent_eng=\"vanishingly small probability\" sent_cat=\"probabilitat ínfima\" />",
+  "que": "vanishing small probability\" sent_cat=\"p → vanishingly small probability\" sent_cat="
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-notcommon.xml",
+  "linia": 369,
+  "vella": "      <example sent_eng=\"It aches me to them argue.\" sent_cat=\"Em dol veure'ls discutir.\" />",
+  "nova": "      <example sent_eng=\"It aches me to see them argue.\" sent_cat=\"Em dol veure'ls discutir.\" />",
+  "que": "It aches me to them argue. → It aches me to see them argue."
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 6851,
+  "vella": "      <example sent_eng=\"It aches me to them argue.\" sent_cat=\"Em dol veure'ls discutir.\" />",
+  "nova": "      <example sent_eng=\"It aches me to see them argue.\" sent_cat=\"Em dol veure'ls discutir.\" />",
+  "que": "It aches me to them argue. → It aches me to see them argue."
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 3652,
+  "vella": "      <example sent_eng=\"addressable registres\" sent_cat=\"registres adreçables\" />",
+  "nova": "      <example sent_eng=\"addressable registers\" sent_cat=\"registres adreçables\" />",
+  "que": "addressable registres → addressable registers"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 7635,
+  "vella": "      <example sent_eng=\"turbulent instint\" sent_cat=\"instint indòmit\" />",
+  "nova": "      <example sent_eng=\"turbulent instinct\" sent_cat=\"instint indòmit\" />",
+  "que": "turbulent instint → turbulent instinct"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 10129,
+  "vella": "      <example sent_eng=\"lead sprano\" sent_cat=\"soprano solista\" />",
+  "nova": "      <example sent_eng=\"lead soprano\" sent_cat=\"soprano solista\" />",
+  "que": "lead sprano → lead soprano"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 10130,
+  "vella": "      <example sent_eng=\"lead sprano\" sent_cat=\"soprano principal\" />",
+  "nova": "      <example sent_eng=\"lead soprano\" sent_cat=\"soprano principal\" />",
+  "que": "lead sprano → lead soprano"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 24621,
+  "vella": "      <example sent_eng=\"a corking opotunity\" sent_cat=\"una oportunitat immillorable\" />",
+  "nova": "      <example sent_eng=\"a corking opportunity\" sent_cat=\"una oportunitat immillorable\" />",
+  "que": "a corking opotunity → a corking opportunity"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 4298,
+  "vella": "      <example sent_eng=\"compound fractura\" sent_cat=\"fractura oberta\" />",
+  "nova": "      <example sent_eng=\"compound fracture\" sent_cat=\"fractura oberta\" />",
+  "que": "compound fractura → compound fracture"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 7849,
+  "vella": "      <example sent_eng=\"a fancy neibourhood\" sent_cat=\"un barri fi\" />",
+  "nova": "      <example sent_eng=\"a fancy neighbourhood\" sent_cat=\"un barri fi\" />",
+  "que": "a fancy neibourhood → a fancy neighbourhood"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 20600,
+  "vella": "      <example sent_eng=\"an exclusiva agreement\" sent_cat=\"un contracte en exclusiva\" />",
+  "nova": "      <example sent_eng=\"an exclusive agreement\" sent_cat=\"un contracte en exclusiva\" />",
+  "que": "an exclusiva agreement → an exclusive agreement"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 29373,
+  "vella": "      <example sent_eng=\"carton of cigarrettes\" sent_cat=\"un cartó de paquets de tabac\" />",
+  "nova": "      <example sent_eng=\"carton of cigarettes\" sent_cat=\"un cartó de paquets de tabac\" />",
+  "que": "carton of cigarrettes → carton of cigarettes"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 61988,
+  "vella": "      <example sent_eng=\"huddles of childrens\" sent_cat=\"colles de xiquets\" />",
+  "nova": "      <example sent_eng=\"huddles of children\" sent_cat=\"colles de xiquets\" />",
+  "que": "huddles of childrens → huddles of children"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 6575,
+  "vella": "      <example sent_eng=\"Paremsan shavings\" sent_cat=\"encenalls de parmesà\" />",
+  "nova": "      <example sent_eng=\"Parmesan shavings\" sent_cat=\"encenalls de parmesà\" />",
+  "que": "Paremsan shavings → Parmesan shavings"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 32821,
+  "vella": "      <example sent_eng=\"coffe pod\" sent_cat=\"càpsula de cafè\" />",
+  "nova": "      <example sent_eng=\"coffee pod\" sent_cat=\"càpsula de cafè\" />",
+  "que": "coffe pod → coffee pod"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "prepositions.xml",
+  "linia": 162,
+  "vella": "      <example sent_eng=\"Next to coffe, tea is my favourite drink.\" sent_cat=\"El te és la meva beguda preferida juntament amb el cafè.\" />",
+  "nova": "      <example sent_eng=\"Next to coffee, tea is my favourite drink.\" sent_cat=\"El te és la meva beguda preferida juntament amb el cafè.\" />",
+  "que": "Next to coffe, → Next to coffee,"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 37571,
+  "vella": "      <example sent_eng=\"prowess in batlle\" sent_cat=\"valor en combat\" />",
+  "nova": "      <example sent_eng=\"prowess in battle\" sent_cat=\"valor en combat\" />",
+  "que": "prowess in batlle → prowess in battle"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 43238,
+  "vella": "      <example sent_eng=\"ADN replication\" sent_cat=\"duplicació de l'ADN\" />",
+  "nova": "      <example sent_eng=\"DNA replication\" sent_cat=\"duplicació de l'ADN\" />",
+  "que": "ADN replication → DNA replication"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 60437,
+  "vella": "      <example sent_eng=\"Acording to one stat, more people now work remotely than ever before.\" sent_cat=\"Segons una estadística, ara hi ha més gent que mai que treballa a distància.\" />",
+  "nova": "      <example sent_eng=\"According to one stat, more people now work remotely than ever before.\" sent_cat=\"Segons una estadística, ara hi ha més gent que mai que treballa a distància.\" />",
+  "que": "Acording to one stat → According to one stat"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 61716,
+  "vella": "      <example sent_eng=\"strand of knowdledge\" sent_cat=\"línia de pensament\" />",
+  "nova": "      <example sent_eng=\"strand of knowledge\" sent_cat=\"línia de pensament\" />",
+  "que": "strand of knowdledge → strand of knowledge"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 61717,
+  "vella": "      <example sent_eng=\"strand of knowdledge\" sent_cat=\"àmbit de pensament\" />",
+  "nova": "      <example sent_eng=\"strand of knowledge\" sent_cat=\"àmbit de pensament\" />",
+  "que": "strand of knowdledge → strand of knowledge"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 61718,
+  "vella": "      <example sent_eng=\"strand of knowdledge\" sent_cat=\"tendència de pensament\" />",
+  "nova": "      <example sent_eng=\"strand of knowledge\" sent_cat=\"tendència de pensament\" />",
+  "que": "strand of knowdledge → strand of knowledge"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 61719,
+  "vella": "      <example sent_eng=\"strand of knowdledge\" sent_cat=\"corrent de pensament\" />",
+  "nova": "      <example sent_eng=\"strand of knowledge\" sent_cat=\"corrent de pensament\" />",
+  "que": "strand of knowdledge → strand of knowledge"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 63800,
+  "vella": "      <example sent_eng=\"cementery superintendent\" sent_cat=\"zelador de cementeri\" />",
+  "nova": "      <example sent_eng=\"cemetery superintendent\" sent_cat=\"zelador de cementeri\" />",
+  "que": "cementery superintendent → cemetery superintendent"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 71240,
+  "vella": "      <example sent_eng=\"cicycle tray\" sent_cat=\"cistella de bicicleta\" />",
+  "nova": "      <example sent_eng=\"bicycle tray\" sent_cat=\"cistella de bicicleta\" />",
+  "que": "cicycle tray → bicycle tray"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 75420,
+  "vella": "      <example sent_eng=\"viands in a resturant's menu\" sent_cat=\"plats d'una carta o menú de restaurant\" />",
+  "nova": "      <example sent_eng=\"viands in a restaurant's menu\" sent_cat=\"plats d'una carta o menú de restaurant\" />",
+  "que": "in a resturant's menu → in a restaurant's menu"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 3730,
+  "vella": "      <example sent_eng=\"to celebrate a festivty\" sent_cat=\"celebrar una festa\" />",
+  "nova": "      <example sent_eng=\"to celebrate a festivity\" sent_cat=\"celebrar una festa\" />",
+  "que": " festivty →  festivity"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 3731,
+  "vella": "      <example sent_eng=\"to keep a festivty\" sent_cat=\"guardar una festivitat\" />",
+  "nova": "      <example sent_eng=\"to keep a festivity\" sent_cat=\"guardar una festivitat\" />",
+  "que": " festivty →  festivity"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 4371,
+  "vella": "      <example sent_eng=\"The government featherbeded the automobile industry.\" sent_cat=\"El govern va privilegiar la indústria de l'automòbil.\" />",
+  "nova": "      <example sent_eng=\"The government featherbedded the automobile industry.\" sent_cat=\"El govern va privilegiar la indústria de l'automòbil.\" />",
+  "que": "The government featherbeded → The government featherbedded"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 888,
+  "vella": "      <example sent_eng=\"to ride a motorcicle\" sent_cat=\"conduir una motocicleta\" />",
+  "nova": "      <example sent_eng=\"to ride a motorcycle\" sent_cat=\"conduir una motocicleta\" />",
+  "que": "to ride a motorcicle → to ride a motorcycle"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 889,
+  "vella": "      <example sent_eng=\"to ride a motorcicle\" sent_cat=\"pilotar una motocicleta\" />",
+  "nova": "      <example sent_eng=\"to ride a motorcycle\" sent_cat=\"pilotar una motocicleta\" />",
+  "que": "to ride a motorcicle → to ride a motorcycle"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 12018,
+  "vella": "      <example sent_eng=\"The Cardassian are a fictional species in Star Trek.\" sent_cat=\"Els cardassians són una espècie de ficció de Star Trek.\" />",
+  "nova": "      <example sent_eng=\"The Cardassians are a fictional species in Star Trek.\" sent_cat=\"Els cardassians són una espècie de ficció de Star Trek.\" />",
+  "que": "The Cardassian are  → The Cardassians are "
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 61360,
+  "vella": "      <example sent_eng=\"a weak gintonic\" sent_cat=\"un gintònic poc carregat\" />",
+  "nova": "      <example sent_eng=\"a weak gin and tonic\" sent_cat=\"un gintònic poc carregat\" />",
+  "que": "a weak gintonic → a weak gin and tonic"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 61117,
+  "vella": "      <example sent_eng=\"She has an extensive career in biomedics.\" sent_cat=\"Té una trajectòria dilatada en biomedicina.\" />",
+  "nova": "      <example sent_eng=\"She has an extensive career in biomedicine.\" sent_cat=\"Té una trajectòria dilatada en biomedicina.\" />",
+  "que": "career in biomedics. → career in biomedicine."
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 12314,
+  "vella": "      <example sent_eng=\"The dominicans are from Dominica.\" sent_cat=\"Els dominiquesos són de Dominica.\" />",
+  "nova": "      <example sent_eng=\"Dominicans are from Dominica.\" sent_cat=\"Els dominiquesos són de Dominica.\" />",
+  "que": "The dominicans are from Dominica. → Dominicans are from Dominica."
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 1568,
+  "vella": "      <example sent_eng=\"His voice was thick with emotion as he said goodbye.\" sent_cat=\"Tenía una veu engolada per l'emoció mentre s'acomiadava.\" />",
+  "nova": "      <example sent_eng=\"His voice was thick with emotion as he said goodbye.\" sent_cat=\"Tenia una veu engolada per l'emoció mentre s'acomiadava.\" />",
+  "que": "sent_cat=\"Tenía una veu → sent_cat=\"Tenia una veu"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 66230,
+  "vella": "      <example sent_eng=\"wireless phone\" sent_cat=\"teleon sense fil\" />",
+  "nova": "      <example sent_eng=\"wireless phone\" sent_cat=\"telèfon sense fil\" />",
+  "que": "teleon sense fil → telèfon sense fil"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 66585,
+  "vella": "      <example sent_eng=\"an infelicitous choice\" sent_cat=\"ana elecció desafortunada\" />",
+  "nova": "      <example sent_eng=\"an infelicitous choice\" sent_cat=\"una elecció desafortunada\" />",
+  "que": "ana elecció desafortunada → una elecció desafortunada"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-0.xml",
+  "linia": 376,
+  "vella": "      <example sent_eng=\"Anthropic is laser-focused on recursive self-improvement\" sent_cat=\"Anthorpic està extremadament enfocat a l'automillora recursiva.\" />",
+  "nova": "      <example sent_eng=\"Anthropic is laser-focused on recursive self-improvement\" sent_cat=\"Anthropic està extremadament enfocat a l'automillora recursiva.\" />",
+  "que": "sent_cat=\"Anthorpic està → sent_cat=\"Anthropic està"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-0.xml",
+  "linia": 4949,
+  "vella": "      <example sent_eng=\"The play was a classic melodrama with clear heroes and villains.\" sent_cat=\"L'obra era un melodrama clàssic amb herois i villans clars.\" />",
+  "nova": "      <example sent_eng=\"The play was a classic melodrama with clear heroes and villains.\" sent_cat=\"L'obra era un melodrama clàssic amb herois i vilans clars.\" />",
+  "que": "amb herois i villans clars → amb herois i vilans clars"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 1614,
+  "vella": "      <example sent_eng=\"an horrible nightmare\" sent_cat=\"un malson horrible\" />",
+  "nova": "      <example sent_eng=\"a terrible nightmare\" sent_cat=\"un malson horrible\" />",
+  "que": "an horrible nightmare → a terrible nightmare"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 1930,
+  "vella": "      <example sent_eng=\"faint color\" sent_cat=\"color pàl·lid\" />",
+  "nova": "      <example sent_eng=\"fair color\" sent_cat=\"color pàl·lid\" />",
+  "que": "faint color\" sent_cat=\"color pàl·lid → fair color\" sent_cat=\"color pàl·lid"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 18162,
+  "vella": "      <example sent_eng=\"the fringe benefits of failure\" sent_cat=\"els beneficis ocults del fracàs\" />",
+  "nova": "      <example sent_eng=\"the hidden benefits of failure\" sent_cat=\"els beneficis ocults del fracàs\" />",
+  "que": "the fringe benefits of failure\" sent_cat → the hidden benefits of failure\" sent_cat"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 61753,
+  "vella": "      <example sent_eng=\"abhorrence hostility\" sent_cat=\"hostilitat declarada\" />",
+  "nova": "      <example sent_eng=\"rampant hostility\" sent_cat=\"hostilitat declarada\" />",
+  "que": "abhorrence hostility → rampant hostility"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 1139,
+  "vella": "      <example sent_eng=\"chilly breeze\" sent_cat=\"brisa fresca\" />",
+  "nova": "      <example sent_eng=\"cool breeze\" sent_cat=\"brisa fresca\" />",
+  "que": "chilly breeze → cool breeze"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 18501,
+  "vella": "      <example sent_eng=\"a 300-odd pages\" sent_cat=\"un llibre de si fa no fa 300 pàgines\" />",
+  "nova": "      <example sent_eng=\"a 300-odd-page book\" sent_cat=\"un llibre de si fa no fa 300 pàgines\" />",
+  "que": "a 300-odd pages → a 300-odd-page book"
+ },
+ {
+  "id": "27/11 exemple",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 18502,
+  "vella": "      <example sent_eng=\"a 300-odd pages\" sent_cat=\"un llibre d'unes 300 pàgines\" />",
+  "nova": "      <example sent_eng=\"a 300-odd-page book\" sent_cat=\"un llibre d'unes 300 pàgines\" />",
+  "que": "a 300-odd pages → a 300-odd-page book"
+ },
+ {
+  "id": "27/11 usage",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 9264,
+  "vella": "      <eng class=\"v\" grammar=\"intr\" after=\"into something\">to crash into</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\" after=\"into something\">to crash</eng>",
+  "que": "crash (after=into something)"
+ },
+ {
+  "id": "27/11 usage",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 5500,
+  "vella": "      <eng class=\"v\" grammar=\"intr\" after=\"from something\">to result from</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\" after=\"from something\">to result</eng>",
+  "que": "result (after=from something)"
+ },
+ {
+  "id": "27/11 usage",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 11769,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" after=\"algú\">to spell</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" after=\"someone\">to spell</eng>",
+  "que": "after en anglès"
+ },
+ {
+  "id": "27/11 usage",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 57708,
+  "vella": "      <cat class=\"f\" after=\"of animals\">bandada</cat>",
+  "nova": "      <cat class=\"f\" after=\"d'animals\">bandada</cat>",
+  "que": "after en català"
+ },
+ {
+  "id": "27/11 usage",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 6333,
+  "vella": "      <cat class=\"v\" grammar=\"intr\" before=\"something\">sortir</cat>",
+  "nova": "      <cat class=\"v\" grammar=\"intr\" before=\"alguna cosa\">sortir</cat>",
+  "que": "before en català"
+ },
+ {
+  "id": "27/11 tommyrot",
+  "tipus": "a mà (23/11)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 19923,
+  "vella": "      <eng class=\"n\" tags=\"old informal\">tommyrot</eng>",
+  "nova": null,
+  "que": "treure el segon tommyrot"
+ },
+ {
+  "id": "R0674…R0677",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 5162,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to cannnibalize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to cannibalize</eng>",
+  "que": "cannnibalize → cannibalize"
+ },
+ {
+  "id": "R0674…R0677",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 5168,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to cannnibalize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to cannibalize</eng>",
+  "que": "cannnibalize → cannibalize"
+ },
+ {
+  "id": "R0674…R0677",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 5175,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to cannnibalize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to cannibalize</eng>",
+  "que": "cannnibalize → cannibalize"
+ },
+ {
+  "id": "R0674…R0677",
+  "tipus": "exemples (27/11)",
+  "fitxer": "verbs-done.xml",
+  "linia": 5180,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to cannnibalize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to cannibalize</eng>",
+  "que": "cannnibalize → cannibalize"
+ },
+ {
+  "id": "30/11 light",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 57894,
+  "vella": "    <e done=\"yes\" src=\"\" def_cat=\"Brillantorbrillantor.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_cat=\"Brillantor.\" type=\"word\">",
+  "que": "Brillantor."
+ },
+ {
+  "id": "30/11 daylight",
+  "tipus": "exemples (27/11)",
+  "fitxer": "adverbs.xml",
+  "linia": 13647,
+  "vella": "      <eng class=\"adv\">in broad day light</eng>",
+  "nova": "      <eng class=\"adv\">in broad daylight</eng>",
+  "que": "in broad daylight"
+ }
+]

@@ -1,0 +1,3274 @@
+{
+"respostes": {
+"wicked|adj|endimoniat": {
+"etim": "1",
+"motiu": "'Endimoniat' és 'malvat per naturalesa', sentit moral/maligne de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4084_1"
+},
+"wicked|adj|impur ; perniciós": {
+"etim": "1",
+"motiu": "'Esperit impur' i 'perniciós' corresponen al sentit d'maldat moral.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4085_1"
+},
+"wicked|adj|infame": {
+"etim": "1",
+"motiu": "'Crueltat infame' és maldat moral, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4086_1"
+},
+"wicked|adj|lleig": {
+"etim": "1",
+"motiu": "'Pecat lleig' és moralment reprovable, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4087_1"
+},
+"wicked|adj|molt bo ; molt impressionant": {
+"etim": "1",
+"motiu": "'Molt bo, molt impressionant' correspon al sentit eslàngic 'excel·lent; genial' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4089_1"
+},
+"wicked|adj|mordaç ; punyent": {
+"etim": "1",
+"motiu": "'Mordaç, punyent' correspon a 'dur, sever' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4090_1"
+},
+"wicked|adj|garneu ; murri": {
+"etim": "1",
+"motiu": "'Murri, garneu' és el sentit de 'entremaliat' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4091_1"
+},
+"gun|n|d'armes ; de les armes ; de les armes de foc": {
+"etim": "1",
+"motiu": "Ús atributiu de 'gun' com a arma de foc (control d'armes), etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_598_1"
+},
+"gun|n|armamentístic": {
+"etim": "1",
+"motiu": "'Gun industry' fa referència a la indústria d'armes de foc, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_599_3"
+},
+"gun|n|arma de foc": {
+"etim": "1",
+"motiu": "'Arma de foc' és el sentit d'arma de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5377_3"
+},
+"booby|n|bonifaci ; bonàs": {
+"etim": "1",
+"motiu": "'Bonifaci, bonàs' correspon a persona ximple o babau, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_786_1"
+},
+"bootless|adj|infructuós": {
+"etim": "2",
+"motiu": "'Infructuós' equival a 'profitless; unavailing', etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_792_1"
+},
+"bootless|adj|ineficaç ; infructuós ; intranscendent ; inútil ; no servir de res ; ociós ; superflu ; va": {
+"etim": "2",
+"motiu": "Definició 'sense profit ni efecte', etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_6017_1"
+},
+"crap|n|de poc valor ; inútil": {
+"etim": "1",
+"motiu": "'De poc valor; inútil' correspon a 'something worthless' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_1856_1"
+},
+"goofy|adj|babau ; beneit ; curt ; encantat ; obtús ; ximplet": {
+"etim": "1",
+"motiu": "'Babau, ximplet' correspon a 'silly' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_3000_1"
+},
+"media|n|informatiu": {
+"etim": "2",
+"motiu": "'Media coverage' fa referència als mitjans de comunicació, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_3066_1"
+},
+"pig|n|bòfia ; guri ; guripa ; pasma ; poli ; policia": {
+"etim": "1",
+"motiu": "'Pig' com a policia és sentit pejoratiu derivat de l'animal, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4275_5"
+},
+"leading|n|emplomat": {
+"etim": "3",
+"motiu": "«Leading» en indústria (emplomat) fa referència al plom; en el context de la impremta, l'etim 3 és l'espaiat entre línies de tipus. Però «emplomat» és el recobriment de plom, que no és cap dels etims donats amb seguretat; per tant dubtós.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1574_1"
+},
+"lead|n|fet principal ; notícia principal": {
+"etim": "2",
+"motiu": "«Lead» com a notícia principal o pista deriva de l'acte de guiar o de la posició capdavantera (etim 2).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1584_1"
+},
+"busted|adj|desllorigat": {
+"etim": null,
+"motiu": "«Desllorigat» (desarticulat) no encaixa clarament; podria ser 'broken' però és insegur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_4405_1"
+},
+"busted|adj|aixafat ; avariat ; espatllat": {
+"etim": "2",
+"motiu": "Espatllat, avariat, aixafat corresponen a 'broken' (etim 2).",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_4406_1"
+},
+"busted|adj|espatlat ; espatllat": {
+"etim": "2",
+"motiu": "Espatllat = broken, sentit de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_519_2"
+},
+"tree|n|ala ; aler ; tres": {
+"etim": null,
+"motiu": "Es tracta de 'TREE' com a abreviatura de small forward en basquetbol; l'etim 2 és una forma en majúscules d'un altre mot, no clarament aplicable.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10430_2"
+},
+"white|adj|alb": {
+"etim": null,
+"motiu": "«Alb» és un cultisme poètic per a blanc; encaixaria amb l'etim 1 però la traducció és poc específica.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4081_1"
+},
+"epic|adj|espectacular ; fenomenal ; sensacional": {
+"etim": "1",
+"motiu": "Sentit col·loquial 'extremely impressive' (etim 1).",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4140_1"
+},
+"epic|adj|de grans proporcions ; descomunal": {
+"etim": "1",
+"motiu": "Sentit col·loquial 'extending beyond the usual' (etim 1).",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4141_1"
+},
+"root|n|administrador ; superusuari": {
+"etim": null,
+"motiu": "Superusuari en informàtica no correspon a cap definició dels etims donats.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_907_2"
+},
+"tram|n|tramviari": {
+"etim": "1",
+"motiu": "Tramviari com a atributiu: relatiu al tramvia (etim 1).",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_12669_1"
+},
+"wood|n|contracanxa": {
+"etim": "1",
+"motiu": "En l'esport (frontó, pilota), «wood» és la fusta de la contracanxa; és el sentit de fusta com a material o part de la pista. No és gaire clar, però l'etim 1 és l'únic possible.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13877_1"
+},
+"tonic|adj|fresc ; refrescant ; vigoritzant ; vitalitzant": {
+"etim": "1",
+"motiu": "Tònic com a revigoritzant, refrescant, correspon a «restorative, invigorating» de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_479_6"
+},
+"broke|adj|anar escurat ; anar fluix d'armilla ; ballar-la magra": {
+"etim": "1",
+"motiu": "Expressions per a 'sense diners' (anar escurat, ballar-la magra) corresponen a «without any money, penniless».",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4176_1"
+},
+"core|n|noio": {
+"etim": "1",
+"motiu": "En metal·lúrgia, el noiot (noio) és la part interior del motlle; correspon a la part central o interior d'una cosa.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7149_1"
+},
+"master|n|cap ; general": {
+"etim": "1",
+"motiu": "Cap d'una organització: persona que té el control, sentit de «master» com a qui controla.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2655_1"
+},
+"master|n|amo": {
+"etim": "1",
+"motiu": "«Amo» és el propietari o qui té control, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2657_1"
+},
+"real|n|efectiu": {
+"etim": null,
+"motiu": "Sentit adjectival ('efectiu', real); cap dels etims nominals no hi correspon.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3100_1"
+},
+"real|n|viu": {
+"etim": null,
+"motiu": "Sentit adjectival ('viu', palpable); cap etim nominal no hi correspon.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3103_1"
+},
+"solid|n|voluminós": {
+"etim": null,
+"motiu": "«Voluminós» és un sentit adjectiu; els etims donats són de nom, no hi ha correspondència clara.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3525_1"
+},
+"sound|n|enraonat ; sensat": {
+"etim": null,
+"motiu": "«Sensat» és l'adjectiu sound 'sòlid, fonamentat', d'un altre etim (germànic, 'sund'), no llistat entre els etims nominals.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3547_1"
+},
+"spreading|n|esponerós ; frondós": {
+"etim": null,
+"motiu": "Els sentits 'esponerós; frondós' són adjectivals (plantes que s'estenen) i cap etim nominal no hi correspon clarament.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3597_1"
+},
+"spreading|n|ostentós": {
+"etim": null,
+"motiu": "'Ostentós' és adjectiu; no correspon a cap dels etims nominals.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3598_1"
+},
+"stern|n|categòric": {
+"etim": null,
+"motiu": "'Categòric' és el sentit adjectival de stern (sever); els etims donats són nominals (popa, xatrac).",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3629_1"
+},
+"stern|n|decidit ; ferm": {
+"etim": null,
+"motiu": "'Ferm; decidit' és sentit adjectival; no correspon als etims nominals (popa, xatrac).",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3630_1"
+},
+"stern|n|sobri": {
+"etim": null,
+"motiu": "'Sobri' és sentit adjectival; cap etim nominal no hi correspon.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3631_1"
+},
+"stick|n|esquemàtic": {
+"etim": "1",
+"motiu": "'Stick drawing' (dibuix esquemàtic) deriva de stick com a pal o bastó prim, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3632_1"
+},
+"stick|n|bandera": {
+"etim": "1",
+"motiu": "La bandera de golf (flagstick) és un pal, per tant correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10340_3"
+},
+"stick|n|kiki ; peta ; porro": {
+"etim": "1",
+"motiu": "El porro com a 'stick' de marihuana és metàfora de pal o cilindre prim; es pot associar a l'etim 1, tot i que és poc segur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_961_4"
+},
+"weed|n|arvense": {
+"etim": "1",
+"motiu": "Weed com a mala herba (arvense, plantes de camps); correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_4070_1"
+},
+"stir|n|enrenou": {
+"etim": "1",
+"motiu": "'Enrenou' (fuss, commotion) correspon a agitació, tumult de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_39_3"
+},
+"fray|n|avalot ; batibull ; brogit ; cridòria ; tumult ; xafarranxo": {
+"etim": "3",
+"motiu": "Tumult, avalot, cridòria corresponen a la commoció sorollosa, baralla i brogit de l'etim 3.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_22_2"
+},
+"fray|n|altercació ; altercat ; avalot ; contesa ; gresca": {
+"etim": "3",
+"motiu": "Altercació, contesa, gresca (affray) corresponen a la baralla o discussió de l'etim 3.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_1060_3"
+},
+"racket|n|canyaret ; descontrol ; guirigall ; merder ; sagramental": {
+"etim": "2",
+"motiu": "Merder, guirigall (ruckus, rumpus) corresponen al soroll fort o escàndol de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_23_3"
+},
+"hurricane|n|arremorament ; tumult": {
+"etim": "1",
+"motiu": "Hurricane com a metàfora de gran tumult o allau correspon a 'A great forceful onrush' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_43_1"
+},
+"hubbub|n|bonior ; remor": {
+"etim": "1",
+"motiu": "'bonior; remor' corresponen a soroll confús, el sentit d'uproar/racket.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_47_1"
+},
+"rattling|n|traüt": {
+"etim": null,
+"motiu": "'traüt' (sacseig o cop de rodes) no encaixa clarament amb cap dels dos etims; no n'estic segur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_48_1"
+},
+"rattling|n|sotragueig ; trontoll": {
+"etim": "1",
+"motiu": "Trontoll i sotragueig són el moviment i soroll de coses que sonen o sacsegen, derivat de rattle.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_49_1"
+},
+"denier|n|negacionista": {
+"etim": "2",
+"motiu": "Negacionista: persona que nega l'existència d'alguna cosa.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_68_1"
+},
+"fish|n|animal de mar ; animal marí": {
+"etim": "1",
+"motiu": "Animal marí és un animal aquàtic, sentit zoològic de peix.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_145_1"
+},
+"fish|n|personatge": {
+"etim": null,
+"motiu": "'Queer fish' és un personatge estrany; sentit figurat que no apareix clarament entre els etims llistats.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_148_1"
+},
+"fish|n|peix petit": {
+"etim": null,
+"motiu": "Peix petit en contextos d'internet i finances (minnow, inversor petit) és figurat; no ho puc assignar amb seguretat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_151_1"
+},
+"ripple|n|murmuri ; remor ; remoreig ; xiu-xiu": {
+"etim": "1",
+"motiu": "Murmuri/remor com a so semblant a l'aigua ondulant i onada d'emoció.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_160_1"
+},
+"ripple|n|uns quants": {
+"etim": "1",
+"motiu": "Ondulació o onada d'aplaudiments; sentit figurat derivat de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_161_1"
+},
+"ripple|n|reverberació": {
+"etim": "1",
+"motiu": "Reverberació de llum com a ondulació; etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_162_1"
+},
+"ripple|n|estremiment ; tremolor": {
+"etim": "1",
+"motiu": "Estremiment dels músculs com a ondulació; etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_163_1"
+},
+"ripple|n|arrissament": {
+"etim": "1",
+"motiu": "Arrissament en telecomunicacions és una petita oscil·lació d'un senyal estable.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_166_1"
+},
+"ripple|n|ona de percussió": {
+"etim": "1",
+"motiu": "Ona de percussió és una pertorbació ondulatòria; etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_167_1"
+},
+"barker|n|pregoner ; xarlatà": {
+"etim": "1",
+"motiu": "Pregoner que crida els vianants, per exemple en un circ.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_177_1"
+},
+"barker|n|lladrador": {
+"etim": "1",
+"motiu": "Lladrador: algú o alguna cosa que lladra.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_179_1"
+},
+"grip|n|maleta ; valisa": {
+"etim": null,
+"motiu": "Grip com a maleta (antic) no apareix explícitament entre els etims.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_206_2"
+},
+"grip|n|agulla de ganxo ; agulla de monyo ; agulla dels cabells ; clip": {
+"etim": "1",
+"motiu": "Agulla de cabells que subjecta; dispositiu que agafa.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_209_4"
+},
+"grip|n|encaixada ; estreta de mans": {
+"etim": "1",
+"motiu": "Encaixada de mans: manera d'agafar amb la mà.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_211_1"
+},
+"grip|n|abraçada": {
+"etim": "1",
+"motiu": "Abraçada és una manera d'agafar.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_212_1"
+},
+"grip|n|subjecció": {
+"etim": "1",
+"motiu": "Subjecció: manera de subjectar o agafar.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_213_2"
+},
+"grip|n|urpa": {
+"etim": "1",
+"motiu": "Urpa: domini o poder d'agafar, sentit figurat d'agafada.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_214_1"
+},
+"grip|n|força a les mans ; grapa ; pressió de la mà": {
+"etim": "1",
+"motiu": "Força a les mans: capacitat d'agafar.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_215_1"
+},
+"grip|n|control": {
+"etim": "1",
+"motiu": "Control, sentit figurat d'agafar fort.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_216_1"
+},
+"grip|n|maquinista": {
+"etim": "1",
+"motiu": "Maquinista de cinema; el Wiktionary dóna 'machiniste' a l'etim 1 (fr).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_217_1"
+},
+"grip|n|maneta": {
+"etim": "1",
+"motiu": "Maneta: lloc per agafar, un mànec.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_218_1"
+},
+"grip|n|pinça": {
+"etim": "1",
+"motiu": "Pinça: dispositiu que agafa.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_221_1"
+},
+"grip|n|empunyadura ; puny": {
+"etim": "1",
+"motiu": "Puny del manillar: part del mànec on s'agafa amb la mà.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_222_1"
+},
+"grip|n|empunyadura ; mànec ; puny": {
+"etim": "1",
+"motiu": "Empunyadura de raqueta: part del mànec que ocupa la mà.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_225_1"
+},
+"sealer|n|segellador": {
+"etim": "1",
+"motiu": "Segellador: eina per segellar.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_248_1"
+},
+"sealer|n|emprimació": {
+"etim": "1",
+"motiu": "Emprimació: revestiment que evita l'absorció de les capes d'acabat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_249_1"
+},
+"cache|n|botí ; dipòsit": {
+"etim": "1",
+"motiu": "Dipòsit amagat de provisions: coincideix amb l'etim 1 (reserva protegida i sovint amagada).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_308_1"
+},
+"crowd|n|caterva ; colla ; estol ; grup": {
+"etim": "1",
+"motiu": "Colla, grup de gent: correspon al grup de persones de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_314_1"
+},
+"break|n|esbarjo ; pati": {
+"etim": "1",
+"motiu": "Temps d'esbarjo entre classes a l'escola: correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3977_1"
+},
+"rest|n|recolzador": {
+"etim": null,
+"motiu": "Recolzador en fusteria (stay): no coincideix clarament amb cap definició; l'etim 3 és «el que resta» i l'etim 1 és repòs, i el sentit de suport és dubtós.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_7592_1"
+},
+"con|n|engalipada ; enredada ; ensarronada ; mala jugada ; putada ; tripijoc": {
+"etim": "4",
+"motiu": "Ensarronada, engany: correspon a «fraud» de l'etim 4.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_379_1"
+},
+"con|n|enganyifa ; enredada ; ensarronada ; entabanament ; estafa ; estafada ; tripijoc": {
+"etim": "4",
+"motiu": "Estafa, enganyifa: correspon a «fraud» de l'etim 4.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_494_2"
+},
+"berry|n|fruit silvestre ; fruita del bosc": {
+"etim": "1",
+"motiu": "Fruita del bosc: fruit petit i suculent de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_398_1"
+},
+"berry|n|gra ; llavor": {
+"etim": "1",
+"motiu": "Gra de cafè o de blat: coincideix amb «coffee bean» i fruit d'una sola llavor de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_400_1"
+},
+"law|n|manament ; precepte": {
+"etim": "1",
+"motiu": "Manament, precepte: regla que cal obeir, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_433_2"
+},
+"fiat|n|decret": {
+"etim": "1",
+"motiu": "Decret, ordre autoritzada: etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_443_1"
+},
+"fiat|n|dictat": {
+"etim": "1",
+"motiu": "Dictat, ordre d'autoritat: etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8937_2"
+},
+"fiat|n|fíat": {
+"etim": "1",
+"motiu": "Fíat, mandat creador per decret: etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8938_1"
+},
+"cheat|n|enganyabadocs ; martingala ; trampa": {
+"etim": "2",
+"motiu": "Trampa en un joc o examen: correspon a l'acte d'enganyar (etim 2).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_495_1"
+},
+"rig|n|enganyabadocs ; martingala ; trampa": {
+"etim": null,
+"motiu": "El sentit de 'trampa' com a verb (manipular, fer trampa) no apareix entre els etims de 'rig' com a substantiu; cap definició no hi encaixa clarament.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_495_3"
+},
+"rig|n|camió articulat ; camió tractor amb semiremolc ; tràiler": {
+"etim": "1",
+"motiu": "Camió articulat (semi-trailer truck): sentit 'a large truck' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_5439_9"
+},
+"house|n|dinastia ; solar": {
+"etim": "1",
+"motiu": "Dinastia o llinatge (house): extensió del sentit de casa/llar com a família; encaixa amb l'etim 1 (el 3 és música).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_577_2"
+},
+"stock|n|llinatge ; nissaga ; solar": {
+"etim": null,
+"motiu": "Sentit de llinatge/estirp de 'stock'; cap definició dels etims no el cobreix (l'etim 1 és magatzem/subministrament, el 2 una estocada).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_575_3"
+},
+"stock|n|estirp ; llinatge ; tronc": {
+"etim": null,
+"motiu": "Llinatge/estirp (stock com a ascendència) no consta entre les definicions de cap etim llistat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_579_4"
+},
+"line|n|cua ; fila": {
+"etim": "1",
+"motiu": "Cua de gent: extensió de 'line' com a fila contínua, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_6658_2"
+},
+"vent|n|dau": {
+"etim": null,
+"motiu": "Dau en castells: sentit tècnic no cobert pels etims llistats.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13118_1"
+},
+"mess|n|ferida lletja ; malisser ; nafra": {
+"etim": null,
+"motiu": "Nafra o ferida greu: no coincideix amb cap definició dels etims de 'mess'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2928_1"
+},
+"muddle|n|batibull ; embolic ; embull ; garbuix": {
+"etim": "1",
+"motiu": "Embolic, confusió, garbuix: coincideix amb 'a mixture; a confusion; a garble'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_676_2"
+},
+"muddle|n|complicació ; galimaties": {
+"etim": "1",
+"motiu": "Galimaties, complicació: sentit de confusió, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_677_2"
+},
+"cobble|n|llamborda": {
+"etim": "1",
+"motiu": "Llamborda = cobblestone, que correspon a l'etim 1 (pedra de paviment); l'etim 2 és una barca de pesca.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_695_2"
+},
+"slip|n|lapsus": {
+"etim": "1",
+"motiu": "Lapsus (error, equivocació) correspon a 'a mistake or error' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1048_2"
+},
+"ticking|n|tic-tac": {
+"etim": "2",
+"motiu": "Tic-tac és el so d'un rellotge, que correspon a l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11953_2"
+},
+"yam|n|batata ; moniato": {
+"etim": "1",
+"motiu": "Moniato/batata = sweet potato, que és un dels sentits de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1166_2"
+},
+"outlook|n|caràcter ; disposició ; esperit ; manera de veure la vida ; manera de veure les coses ; tarannà": {
+"etim": "1",
+"motiu": "Disposició mental, manera de veure les coses: 'an attitude or point of view' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1250_1"
+},
+"pontoon|n|pantalà": {
+"etim": "1",
+"motiu": "Pantalà és una estructura flotant de desembarcament, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1269_1"
+},
+"pontoon|n|blackjack ; vint-i-u": {
+"etim": "2",
+"motiu": "Blackjack/vint-i-u és el joc de cartes, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3252_2"
+},
+"primer|n|enceb": {
+"etim": "2",
+"motiu": "Enceb és la substància o dispositiu per encendre explosius, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1291_1"
+},
+"preference|n|gust": {
+"etim": "1",
+"motiu": "Gust com a inclinació o valoració personal: 'a strong liking or personal valuation', etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1295_2"
+},
+"can|n|anques ; cul ; darrere ; natgera ; natges ; pandero ; paner ; paner ; panera ; pompis ; tafanari": {
+"etim": "2",
+"motiu": "El sentit 'natges' correspon a l'accepció 'Buttocks' de l'etim 2 (can = pompis).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8722_22"
+},
+"bore|n|avorriment ; lata ; llauna ; murga ; tabarra": {
+"etim": "1",
+"motiu": "Sentit de persona o cosa avorrida (tabarra, murga), que correspon a l'accepció 'one who inspires boredom' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1330_1"
+},
+"stop|n|aturada ; interrupció": {
+"etim": "1",
+"motiu": "Interrupció o aturada correspon a 'an action of stopping; interruption' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1487_2"
+},
+"halt|n|arrest ; detenció": {
+"etim": "2",
+"motiu": "Detenció o arrest és una aturada o cessació, propera a l'etim 2 ('cessation'), tot i que el sentit exacte no hi és explícit.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1485_4"
+},
+"halt|n|aturada ; interrupció": {
+"etim": "2",
+"motiu": "Interrupció o aturada correspon a 'a cessation, either temporary or permanent' de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1487_3"
+},
+"check|n|clevill ; clivell ; clivella ; escletxa ; esquerda ; fenedura ; fissura": {
+"etim": null,
+"motiu": "Clivell o fissura no correspon a cap dels etims llistats; probablement és un altre etim de 'check' (esquerda) que no hi consta.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5460_1"
+},
+"cat|n|fèlid": {
+"etim": "1",
+"motiu": "Fèlid és un mamífer de la família Felidae, com l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1496_1"
+},
+"cat|n|gat ; moix": {
+"etim": "1",
+"motiu": "Gat (moix) és l'animal domèstic, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1224_1"
+},
+"painter|n|puma": {
+"etim": "3",
+"motiu": "Puma, 'mountain lion', és l'etim 3 de 'painter' (dialectal).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1499_6"
+},
+"tap|n|aixeta": {
+"etim": "1",
+"motiu": "Aixeta (faucet) és el dispositiu per controlar el flux d'un fluid, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1514_2"
+},
+"rush|n|apressament ; precipitació ; pressa ; urgència ; ímpetu": {
+"etim": "1",
+"motiu": "Pressa, precipitació: correspon a 'general haste' de l'etim 1 (moviment sobtat, pressa).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1569_3"
+},
+"booger|n|moc sec": {
+"etim": "1",
+"motiu": "Moc sec: peça de mucositat nasal, primera accepció de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_1957_1"
+},
+"booger|n|butoni ; home del sac ; ogre ; papau ; papu ; saginer": {
+"etim": "1",
+"motiu": "Home del sac, ogre: 'a monster, a bogey', accepció de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_9961_6"
+},
+"darn|n|sargit": {
+"etim": "2",
+"motiu": "Sargit: lloc reparat amb sargit, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_2079_1"
+},
+"darn|n|un rave": {
+"etim": "1",
+"motiu": "'Un rave' en sentit informal, equivalent a 'damn' (no donar-ne ni un rave): etim 1 'Damn'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8120_2"
+},
+"hawker|n|falconer": {
+"etim": "2",
+"motiu": "Falconer: qui cria i ensinistra falcons, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_2173_2"
+},
+"hawker|n|marxant ; marxantó ; quincallaire ; quincaller ; venedor ambulant": {
+"etim": "1",
+"motiu": "Quincallaire, venedor ambulant: peddler, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_4959_1"
+},
+"baloney|n|bajanada ; barrabassada ; bestiesa ; bogeria ; burrada ; collonada ; disbarat ; estupidesa ; falòrnia ; menuderia ; neciesa ; niciesa ; parida ; poca-soltada ; romanços ; rucada ; ruqueria ; ximpleria": {
+"etim": "2",
+"motiu": "Bajanada, disbarat: 'nonsense', etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3318_9"
+},
+"pupil|n|acòlit ; deixeble": {
+"etim": "1",
+"motiu": "Deixeble, acòlit (disciple): aprenent sota un mestre, etim 1 (alumne).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_2264_1"
+},
+"ward|n|circumscripció electoral": {
+"etim": null,
+"motiu": "Circumscripció electoral: accepció de districte; l'etim 2 no la recull explícitament (en tot cas deriva de la custòdia), així que no n'estic segur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_11050_1"
+},
+"megrim|n|migranya": {
+"etim": "1",
+"motiu": "Migranya: 'a headache; a migraine', etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_2606_2"
+},
+"shower|n|exhibidor ; expositor": {
+"etim": "2",
+"motiu": "Exhibidor/expositor: 'one who shows' (persona o objecte que mostra).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_2723_2"
+},
+"shower|n|festa de naixement ; festa prenatal": {
+"etim": "1",
+"motiu": "Baby shower: festa associada a un esdeveniment de la vida, sentit de 'party' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2272_2"
+},
+"snag|n|complicació ; entrebanc ; impediment ; nosa ; pega": {
+"etim": "1",
+"motiu": "Entrebanc, pega, complicació: 'problema o dificultat'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_2891_3"
+},
+"snag|n|salsitxa": {
+"etim": "2",
+"motiu": "Salsitxa: 'a sausage' de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_2894_1"
+},
+"overthrow|n|adversitat ; contratemps ; patacada ; revés": {
+"etim": null,
+"motiu": "Revés, contratemps: cap definició d'etim 1 o 2 no recull aquest sentit de 'setback'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_2893_3"
+},
+"overthrow|n|entrada passada": {
+"etim": "2",
+"motiu": "Entrada passada en esports: llançament que va massa lluny (overthrow en criquet/beisbol).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2111_2"
+},
+"weld|n|soldadura": {
+"etim": "2",
+"motiu": "Soldadura: la unió feta soldant.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3247_1"
+},
+"conk|n|pentinat molt popular entre els homes afroamericans entre els anys 20 i els 60": {
+"etim": "2",
+"motiu": "Pentinat amb alisat químic del cabell cresp.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3255_1"
+},
+"conk|n|nas gros ; nàpia ; tarota": {
+"etim": "1",
+"motiu": "Nas gros: 'a nose, especially a large one'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_6771_3"
+},
+"pike|n|punt d'estrella": {
+"etim": "1",
+"motiu": "Punt d'estrella en fusteria: probablement una peça punxeguda, però la correspondència no és clara.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5278_1"
+},
+"spade|n|pica": {
+"etim": "2",
+"motiu": "Pica en cartes: carta amb el símbol ♠.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3307_2"
+},
+"fan|n|admirador ; simpatitzant": {
+"etim": "2",
+"motiu": "Admirador, simpatitzant: persona aficionada a algú.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3408_1"
+},
+"fan|n|afició": {
+"etim": "2",
+"motiu": "Afició: conjunt de fans/aficionats.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3409_1"
+},
+"mackerel|n|cavalla ; verat": {
+"etim": "1",
+"motiu": "Verat i cavalla són peixos de la família dels escòmbrids (Scomber scombrus), que correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3421_1"
+},
+"mackerel|n|cavalla": {
+"etim": "1",
+"motiu": "Cavalla és el peix; correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2295_1"
+},
+"strip|n|llistó ; tira": {
+"etim": "1",
+"motiu": "Tira o llistó és una peça llarga i estreta de material, que correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3565_1"
+},
+"strip|n|historieta ; historieta còmica ; historieta il·lustrada ; tira còmica": {
+"etim": "1",
+"motiu": "Tira còmica (comic strip) és un sentit de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10981_2"
+},
+"chop|n|xop": {
+"etim": null,
+"motiu": "El xop en hoquei sobre herba és un cop (chop). Es podria associar a l'etim 1 (cop), però l'ús concret no hi consta, així que no n'estic segur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5618_1"
+},
+"fratricide|n|fratricida": {
+"etim": "2",
+"motiu": "Fratricida és la persona que comet fratricidi; correspon a l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3672_1"
+},
+"fratricide|n|fratricidi": {
+"etim": "1",
+"motiu": "Fratricidi és l'acte de matar el germà; correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3673_1"
+},
+"mush|n|massa tova i espessa": {
+"etim": "1",
+"motiu": "Massa tova i espessa és la substància semilíquida, que correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3696_1"
+},
+"font|n|pica baptismal ; pila baptismal": {
+"etim": "1",
+"motiu": "Pica baptismal és el receptacle de l'església per al baptisme; correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3762_1"
+},
+"font|n|pica d'aigua beneita": {
+"etim": "1",
+"motiu": "Pica d'aigua beneita és el receptacle eclesiàstic per a l'aigua beneita; correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3763_1"
+},
+"gram|n|llegum": {
+"etim": "2",
+"motiu": "Llegum correspon a la planta lleguminosa (cigró) i les seves llavors, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3787_1"
+},
+"flush|n|apogeu ; auge": {
+"etim": "3",
+"motiu": "Apogeu o auge (prime, bloom) deriva del sentit de flux o esclat d'un sentiment o vigor, etim 3.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_8586_8"
+},
+"flush|n|abundància ; esclat ; plètora ; profusió": {
+"etim": "3",
+"motiu": "Abundància o esclat és el sentit de flux sobtat o allau, etim 3.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10385_1"
+},
+"flip|n|mortal ; salt mortal": {
+"etim": "1",
+"motiu": "Salt mortal (somersault): maniobra en què un objecte o persona gira cap sobre cap; correspon a la primera definició de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4024_2"
+},
+"mandarin|n|saltamartí ; tossut": {
+"etim": null,
+"motiu": "Ninot de joguina que es redreça (saltamartí) no correspon a cap definició dels etims; la figureta xinesa amb cap mòbil és un altre objecte.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4030_1"
+},
+"pot|n|cànnabis ; haixix ; herba ; maria ; marihuana": {
+"etim": "2",
+"motiu": "Marihuana: coincideix exactament amb l'etim 2 de pot.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5913_2"
+},
+"soup|n|brou ; caldo ; escudella ; sopa": {
+"etim": "1",
+"motiu": "Brou, caldo, sopa: plat líquid de cuina, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4114_3"
+},
+"soup|n|boira espessa": {
+"etim": "1",
+"motiu": "Boira espessa: l'etim 1 inclou 'thick fog or cloud'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9987_1"
+},
+"stud|n|tatxa de guarnir": {
+"etim": "2",
+"motiu": "Tatxa de guarnir: petit objecte que sobresurt, botó ornamental; etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4123_1"
+},
+"strain|n|distensió muscular": {
+"etim": "2",
+"motiu": "Distensió muscular: lesió per esforç violent; etim 2 de strain.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4164_1"
+},
+"grain|n|textura": {
+"etim": "1",
+"motiu": "Textura: grain com a textura lineal d'un material; etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4236_1"
+},
+"spur|n|ramet de maig": {
+"etim": null,
+"motiu": "Ramet de maig és un sentit botànic que no queda clar amb cap etim de spur; millor null.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10282_1"
+},
+"first|n|primícia": {
+"etim": "1",
+"motiu": "«Primícia» correspon a 'something that has never happened before; a new occurrence' (una primícia, una novetat), dins l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4299_1"
+},
+"footer|n|caminant ; vianant": {
+"etim": "1",
+"motiu": "Vianant o caminant correspon a 'footgoer; pedestrian' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_4962_3"
+},
+"fly|n|bragueta": {
+"etim": null,
+"motiu": "La bragueta (fly de la roba) no apareix explícitament entre les definicions dels etims llistats; probablement ve de l'etim 3 (peça de tela que cobreix), però no n'estic segur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4485_1"
+},
+"fly|n|cabriolé": {
+"etim": null,
+"motiu": "El cabriolé (carruatge lleuger) pot relacionar-se amb l'etim 3 (flight/calesa), però la definició no hi és explícita, així que no n'estic segur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4486_1"
+},
+"pedology|n|ciència del sòl ; pedologia": {
+"etim": "1",
+"motiu": "Ciència del sòl: l'estudi dels sòls, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4590_2"
+},
+"pedology|n|paidologia ; pedologia": {
+"etim": "2",
+"motiu": "Paidologia: estudi del comportament i desenvolupament dels infants, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4591_2"
+},
+"flake|n|escatat": {
+"etim": "1",
+"motiu": "Escatat en arqueologia: eina prehistòrica d'escata de pedra, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_4707_1"
+},
+"flake|n|element ; excèntric ; extravagant ; individu ; personatge ; subjecte ; tipus": {
+"etim": "1",
+"motiu": "Persona peculiar o excèntrica: correspon a 'person who is impractical, flighty...' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5360_5"
+},
+"sleeper|n|felipa ; travessa": {
+"etim": "2",
+"motiu": "Felipa/travessa de ferrocarril: 'railroad tie', etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9598_1"
+},
+"buzzard|n|voltor": {
+"etim": "1",
+"motiu": "Voltor: ocell carronyaire (buitre americà), etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4451_1"
+},
+"asshole|n|floriol ; florí ; fogó ; forat del cul ; furó ; ullera": {
+"etim": "1",
+"motiu": "Forat del cul vulgar: l'anus, etim 1. Les altres traduccions (fogó, ullera...) fan referència a l'etim 2 (cendrer sota la graella), però el sentit principal és l'anus.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_5557_1"
+},
+"pasty|n|tapamugrons": {
+"etim": "3",
+"motiu": "Tapamugrons (pastie): peça de roba que cobreix el mugró; l'etim 3 és variant de pastie.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_5585_1"
+},
+"pasty|n|cresta": {
+"etim": null,
+"motiu": "'Cresta' amb sinònim patty en alimentació no encaixa clarament; l'etim 2 és el pastís de carn, però la traducció no hi coincideix.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_4827_2"
+},
+"bust|n|caiguda ; crisi ; depressió": {
+"etim": "1",
+"motiu": "Bust com a fracàs o crisi econòmica (boom and bust) correspon a l'etim 1 (empresa fallida, fracàs).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_5587_1"
+},
+"bust|n|batuda policial": {
+"etim": "1",
+"motiu": "Batuda policial: acte d'arrest o ràtzia policial, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4395_1"
+},
+"stonk|n|accions": {
+"etim": "2",
+"motiu": "Accions en borsa: stonk com a stock, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_5681_1"
+},
+"stonk|n|bombardeig concentrat ; descàrrega massiva d'artilleria": {
+"etim": "1",
+"motiu": "Bombardeig d'artilleria intens, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_5682_1"
+},
+"cornet|n|cornet ; cucurull ; cucurutxo ; cucurutxo de gelat ; gelat de cucurutxo": {
+"etim": "1",
+"motiu": "Cucurutxo de gelat: cornet de gelat, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7179_3"
+},
+"pants|n|brossa": {
+"etim": "1",
+"motiu": "Pants com a brossa, cosa sense valor, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_5796_1"
+},
+"ambo|n|ambulància": {
+"etim": "2",
+"motiu": "Ambulància, informal, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_1368_2"
+},
+"ring|n|fogonet ; foguer ; fogó": {
+"etim": "1",
+"motiu": "Fogó de cuina: burner on a kitchen stove, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_6534_2"
+},
+"gill|n|abisme ; avenc ; fossa": {
+"etim": "3",
+"motiu": "Gill com a barranc (ghyll), etim 3; les traduccions fossa, abisme, avenc hi encaixen.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5427_2"
+},
+"flat|n|bambolina ; bastidor": {
+"etim": "1",
+"motiu": "Bastidor i bambolina són elements de decorat teatral (flat = decorat pla); no correspon a l'etim 2 (habitatge). L'etim 1 parla de superfície plana; és la connexió més propera, però la definició exacta no hi és.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_6023_1"
+},
+"flat|n|apartament ; pis": {
+"etim": "2",
+"motiu": "Pis, apartament: habitatge dins d'un edifici.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_9687_1"
+},
+"graft|n|suborn ; subornació ; subornament": {
+"etim": "3",
+"motiu": "Suborn, corrupció: etim 3 (corrupció, suborn).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2311_2"
+},
+"jack|n|eguasser ; guarà ; somer": {
+"etim": null,
+"motiu": "Guarà (ase mascle) correspon a jack com a ase mascle, que no apareix en cap etim llistat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_6855_1"
+},
+"jack|n|calés": {
+"etim": null,
+"motiu": "Calés (diners) no coincideix clarament amb cap definició.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_857_1"
+},
+"jack|n|jack": {
+"etim": null,
+"motiu": "Traducció 'jack' sense context; no es pot determinar.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_863_1"
+},
+"jack|n|absolutament res ; no res ; res ; zero": {
+"etim": null,
+"motiu": "'Jack' com a 'res' (jack shit) no apareix a cap etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "24_58_12"
+},
+"jackass|n|eguasser ; guarà ; somer": {
+"etim": "1",
+"motiu": "Guarà, eguasser: ase mascle, primera definició de jackass.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_6855_2"
+},
+"pit|n|nau": {
+"etim": null,
+"motiu": "Nau en l'àrea de pell: sentit tècnic (pit = part de la pell) que no consta als etims.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5411_1"
+},
+"hoe|n|puta": {
+"etim": "2",
+"motiu": "Puta: hoe com a grafia alternativa de ho (prostituta).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3208_3"
+},
+"slop|n|ensabonada": {
+"etim": null,
+"motiu": "Ensabonada no correspon clarament a cap definició de slop.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_7352_1"
+},
+"hack|n|taxi": {
+"etim": "3",
+"motiu": "Taxi: vehicle de lloguer, hackney cab.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_7658_4"
+},
+"balk|n|destorb ; entrebanc ; fre ; impediment ; nosa ; obstacle": {
+"etim": "1",
+"motiu": "El sentit d'obstacle o impediment correspon a 'A hindrance or disappointment; a check' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_7662_4"
+},
+"dill|n|idiota": {
+"etim": "3",
+"motiu": "'idiota' equival a 'A fool' (etim 3); l'etim 1 és la planta.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_9008_1"
+},
+"host|n|forma ; hòstia": {
+"etim": "3",
+"motiu": "Hòstia/forma en religió és el pa consagrat de l'Eucaristia.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13375_1"
+},
+"statuary|n|estatuària": {
+"etim": "1",
+"motiu": "'estatuària' és l'art de fer estàtues o les estàtues en conjunt.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_7985_1"
+},
+"statuary|n|estatuari": {
+"etim": "2",
+"motiu": "'estatuari' és la persona que fa o ven estàtues.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_7986_1"
+},
+"nicker|n|assaïnet ; aïnada ; eguí ; renill": {
+"etim": "2",
+"motiu": "Renill és el so suau d'un cavall (neigh, whinny).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_8158_4"
+},
+"nicker|n|lliura ; lliura esterlina": {
+"etim": "1",
+"motiu": "Lliura esterlina: nicker com a pound sterling.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5927_7"
+},
+"stool|n|inodor ; tassa de vàter ; vàter": {
+"etim": null,
+"motiu": "El sentit de vàter/tassa de vàter no apareix entre els sentits de l'etim 1 tal com estan definits; és dubtós.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_8170_7"
+},
+"stool|n|femtes": {
+"etim": "1",
+"motiu": "Femtes (excrements) es relaciona amb l'etim 1 (stool com a femta, it=feci, escremento).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10668_1"
+},
+"boob|n|animalada ; barrabassada ; disbarat ; una de grossa": {
+"etim": "1",
+"motiu": "Barrabassada, disbarat equival a 'A mistake' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3621_1"
+},
+"tit|n|ase ; enze ; estúpid ; gamarús ; idiota ; poca-solta": {
+"etim": "1",
+"motiu": "Persona estúpida correspon a 'An idiot; a fool' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10910_1"
+},
+"freak|n|fantasma": {
+"etim": "1",
+"motiu": "'Fantasma' en el sentit de persona estranya o presumida; correspon a la persona fora del comú (freak).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_8303_1"
+},
+"jock|n|atleta ; esportista": {
+"etim": "2",
+"motiu": "Atleta o esportista (pejoratiu): el sentit d'atleta jove, entusiasta de l'esport, és a l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10959_3"
+},
+"jock|n|escocès": {
+"etim": "1",
+"motiu": "Escocès: 'A Scotsman' és a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_946_1"
+},
+"hide|n|aguait": {
+"etim": "2",
+"motiu": "Aguait: estructura coberta per observar animals, a l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_8590_1"
+},
+"hide|n|amagatall": {
+"etim": "2",
+"motiu": "Amagatall: cambra secreta per amagar-se o amagar objectes, a l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_8591_1"
+},
+"pal|n|individu ; paio ; soci ; tio ; tipus": {
+"etim": null,
+"motiu": "Pal com a 'tipus, individu' (home) no coincideix amb cap etim llistat (acrònims o paul).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_9183_2"
+},
+"pal|n|col·lega ; company ; germà ; soci": {
+"etim": null,
+"motiu": "Pal com a 'company, col·lega' (amic) no apareix als etims llistats.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4138_5"
+},
+"pal|n|amic ; col·lega ; conegut": {
+"etim": null,
+"motiu": "Pal com a 'amic' no apareix als etims llistats.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_4599_1"
+},
+"geezer|n|individu ; paio ; soci ; tio ; tipus": {
+"etim": "1",
+"motiu": "Geezer com a 'home, tipus' correspon a 'A male person' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_9183_4"
+},
+"bull|n|bull": {
+"etim": null,
+"motiu": "Bull com a embotit (botifarra blanca) no correspon a cap etim; l'etim 1 és el bou/toro.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4271_1"
+},
+"bull|n|bòfia ; guri ; guripa ; pasma ; poli ; policia": {
+"etim": "1",
+"motiu": "Policia: a les traduccions de l'etim 1 hi ha 'poli, madero, cogne', sentit figurat de bull.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4275_1"
+},
+"presser|n|conferència de premsa ; roda de premsa": {
+"etim": "2",
+"motiu": "Conferència de premsa: 'A press conference' a l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_9882_4"
+},
+"presser|n|premsa": {
+"etim": "1",
+"motiu": "Premsa (màquina industrial): dispositiu que prem, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_9883_1"
+},
+"presser|n|premsador": {
+"etim": "1",
+"motiu": "Premsador: dispositiu que prem, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_9884_1"
+},
+"slug|n|bala": {
+"etim": "1",
+"motiu": "Bala: projectil disparat amb una arma de foc, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_9898_2"
+},
+"slug|n|URL amigable ; identificador d'URL": {
+"etim": null,
+"motiu": "Slug d'URL no apareix a les definicions dels etims.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9707_2"
+},
+"slug|n|slug": {
+"etim": null,
+"motiu": "Slug com a unitat de massa (metrologia) no és a cap etim llistat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9709_1"
+},
+"medic|n|doctor ; facultatiu ; físic ; metge": {
+"etim": "1",
+"motiu": "Metge, doctor: correspon a la definició de 'physician'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_9979_3"
+},
+"roll|n|fons ; fortuna personal ; possibles ; recursos econòmics": {
+"etim": null,
+"motiu": "'Roll' com a fons de diners (bankroll, rotllo de bitllets) no apareix clarament; podria ser de l'etim 2 (rotlle de bitllets), però no n'estic segur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2523_2"
+},
+"roll|n|marrell": {
+"etim": null,
+"motiu": "'Marrell' (arqueologia) no es pot assignar amb seguretat a cap etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_7922_1"
+},
+"hooker|n|bagassa ; barjaula ; barram ; cortesà ; dona de la vida ; dona pública ; meretriu ; meuca ; prostitut ; puta ; puteta ; xaper": {
+"etim": "2",
+"motiu": "Prostituta: coincideix amb la definició 'A prostitute'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_6410_12"
+},
+"reed|n|balca ; boga": {
+"etim": "1",
+"motiu": "Planta alta semblant a una herba que creix prop de l'aigua (boga, balca; bulrush, cattail): correspon a la primera definició.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4283_3"
+},
+"pin|n|bandera": {
+"etim": "1",
+"motiu": "Bandera del forat de golf: és un objecte semblant a un pal (pin), de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10340_2"
+},
+"pin|n|agulla ; agulla de pit ; fermall": {
+"etim": "1",
+"motiu": "Agulla de pit, fermall: objecte de fixació de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4120_3"
+},
+"jitter|n|soroll de fase ; tremolor": {
+"etim": "1",
+"motiu": "Jitter com a variació no desitjada del senyal (soroll de fase).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10403_1"
+},
+"jitter|n|fluctuació del senyal": {
+"etim": "1",
+"motiu": "Fluctuació del senyal: variació abrupta i no desitjada de les característiques del senyal.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10404_1"
+},
+"flicker|n|ombra": {
+"etim": null,
+"motiu": "Sentit figurat 'ombra' (seed, shadow) poc clar; no encaixa amb cap etim amb seguretat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10413_2"
+},
+"flicker|n|aleteig ; parpelleig": {
+"etim": "1",
+"motiu": "Aleteig, parpelleig: llum o moviment inestable, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13564_3"
+},
+"bob|n|xíling": {
+"etim": "3",
+"motiu": "Xíling: 'A shilling' a l'etim 3.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_89_3"
+},
+"pump|n|sabata de saló ; saló": {
+"etim": "2",
+"motiu": "'Court shoe' (sabata de saló) correspon al tipus de sabata de dona sense empenya, que és l'etim 2 de pump.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7381_2"
+},
+"coil|n|mola": {
+"etim": "1",
+"motiu": "'Mola' (de rellotge, de matalàs) és una espiral, el sentit d'objecte enrotllat en forma d'hèlix.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_6133_1"
+},
+"count|n|comte": {
+"etim": "2",
+"motiu": "'Comte' com a títol nobiliari correspon a l'etim 2 (nobleman).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7316_1"
+},
+"service|n|expressions": {
+"etim": null,
+"motiu": "El sentit 'Greeting' no correspon a cap definició dels etims de service.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8872_1"
+},
+"card|n|cartolina": {
+"etim": "1",
+"motiu": "Cartolina és un tros de paper rígid pla, sentit de l'etim 1 (flat piece of stiff paper).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4842_1"
+},
+"nut|n|cacauet": {
+"etim": "1",
+"motiu": "Cacauet com a beina/fruit de la planta; és un fruit sec, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3987_2"
+},
+"bond|n|bot": {
+"etim": null,
+"motiu": "'Bot' en esports no encaixa amb cap definició dels etims de bond mostrats; sentit de salt, no clar.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3599_1"
+},
+"butt|n|ase dels cops ; blanc de les crítiques": {
+"etim": null,
+"motiu": "'Blanc de les crítiques' és figurat, relacionat amb target; l'etimologia no es pot assegurar (etim 3 de butt, de l'antic francès but, no es llista).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4419_1"
+},
+"butt|n|bolig ; petit": {
+"etim": null,
+"motiu": "Bolig (cochonnet, jack) no correspon clarament a cap etim llistat; procedeix de but 'meta'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4422_1"
+},
+"butt|n|burlot ; rialla ; riota": {
+"etim": null,
+"motiu": "Riota/objecte de burla prové de l'antic francès but 'blanc', no llistat entre els etims.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4424_2"
+},
+"butt|n|aturafletxes": {
+"etim": null,
+"motiu": "Aturafletxes en tir amb arc, de l'antic francès but 'meta'; cap etim no hi correspon clarament.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4425_1"
+},
+"butt|n|objectiu": {
+"etim": null,
+"motiu": "'Objectiu' ve del but 'meta', no llistat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4426_1"
+},
+"butt|n|anques ; cul ; darrere ; natgera ; natges ; pandero ; paner ; paner ; panera ; pompis ; tafanari": {
+"etim": "1",
+"motiu": "Cul, natges: sentit 'buttocks' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8722_12"
+},
+"butt|n|cigarret ; cigarreta ; cigarro": {
+"etim": "1",
+"motiu": "Burilla/cigarret: extrem gruixut o residu, de l'etim 1 (butt de cigarreta).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10313_4"
+},
+"butt|n|blanc ; diana": {
+"etim": null,
+"motiu": "Diana/blanc de tir: sentit de 'target', no llistat en cap etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11478_2"
+},
+"set|n|aclimatació ; acomodació ; adaptació ; afinament ; ajust ; ajustament ; ajustatge ; canvi ; correcció ; graduació ; modificació ; retoc": {
+"etim": null,
+"motiu": "Sentit d'ajustament/retoc (verbal 'setting'); cap etim de 'set' substantiu no el cobreix clarament.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_923_3"
+},
+"set|n|ajustament ; tremp": {
+"etim": null,
+"motiu": "'Tremp' i ajustament (tecnologia): sentit de 'setting' no clarament assignable a cap etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_927_2"
+},
+"set|n|amplada de caràcter": {
+"etim": null,
+"motiu": "Amplada de caràcter en tipografia (set width); cap definició d'etim no ho recull explícitament.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8910_3"
+},
+"set|n|solidificació": {
+"etim": null,
+"motiu": "Solidificació (setting/hardening); cap etim no ho recull explícitament.",
+"model": "claude-sonnet-5-5",
+"id_v5": "21_487_3"
+},
+"lift|n|motllada": {
+"etim": null,
+"motiu": "'Motllada' en indústria no correspon a cap definició dels etims de 'lift'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1815_1"
+},
+"base|n|bigalot": {
+"etim": null,
+"motiu": "'Bigalot' (peça de la base?) no encaixa amb cap definició clara.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2660_1"
+},
+"base|n|centre": {
+"etim": "1",
+"motiu": "'Centre' correspon a la base com a lloc des d'on es prenen decisions o seu.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2663_1"
+},
+"base|n|variada ; vidriada": {
+"etim": null,
+"motiu": "Peix (variada, vidriada, 'common two-banded seabream'): cap etim no ho cobreix; probablement un altre etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2664_1"
+},
+"base|n|envàs": {
+"etim": null,
+"motiu": "Terme d'esgrima ('envàs'); cap etim no el cobreix clarament.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2666_1"
+},
+"trap|n|bec ; boca": {
+"etim": null,
+"motiu": "'Trap' com a boca (argot); no apareix en cap etim llistat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4187_6"
+},
+"trap|n|calessa petita": {
+"etim": null,
+"motiu": "Calessa petita (pony trap): vehicle d'origen diferent al de les definicions donades.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_12410_1"
+},
+"trap|n|sifó": {
+"etim": null,
+"motiu": "Sifó (u-bend) en arquitectura/fontaneria; l'etim 1 només té 'sifón' en traduccions, però no queda clar.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_12781_2"
+},
+"story|n|pis ; planta": {
+"etim": "3",
+"motiu": "Pis/planta d'un edifici: 'story' com a variant ortogràfica de 'storey'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "21_272_4"
+},
+"dip|n|carterista ; escurabutxaques ; pispa ; tallabosses": {
+"etim": null,
+"motiu": "Carterista; cap etim de 'dip' no ho recull explícitament, tot i que podria ser un derivat de 'dip' (ficar la mà).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5243_3"
+},
+"bowman|n|arquer ; assagetador ; tirador": {
+"etim": "1",
+"motiu": "Arquer: home que usa un arc.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_1746_2"
+},
+"limb|n|cama ; pota": {
+"etim": "1",
+"motiu": "Cama/pota com a extremitat d'un animal o persona.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1864_1"
+},
+"noodle|n|clepsa ; coco": {
+"etim": "2",
+"motiu": "Clepsa o coco (cap) en sentit antic i col·loquial, que correspon a 'el cervell; el cap' de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2126_4"
+},
+"pram|n|cotxet": {
+"etim": "1",
+"motiu": "Cotxet de nadó: correspon a la primera definició de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2271_3"
+},
+"pram|n|cotxet ; cotxet de bebè ; cotxet de nen petit": {
+"etim": "1",
+"motiu": "Cotxet de bebè: és el sentit del vehicle per a nadons de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5966_1"
+},
+"scale|n|planxa ; àngel": {
+"etim": null,
+"motiu": "Planxa o àngel en gimnàstica és un moviment que no encaixa clarament amb cap etim de scale.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8386_1"
+},
+"orb|n|ull": {
+"etim": "1",
+"motiu": "Ull, sentit literari: 'l'ull vist com una entitat lluminosa i esfèrica' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10300_2"
+},
+"dike|n|gallimarsot ; homenot ; lesbiana": {
+"etim": "2",
+"motiu": "Lesbiana o homenot en sentit pejoratiu: dona masculina, lesbiana, de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4406_3"
+},
+"boot|n|maleter ; portaequipatge": {
+"etim": null,
+"motiu": "Maleter (trunk) no figura en cap definició dels etims donats, tot i que probablement derivi de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3666_1"
+},
+"smack|n|cavall ; heroïna": {
+"etim": "1",
+"motiu": "Heroïna: sentit 'Heroin' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10606_4"
+},
+"deal|n|tauló": {
+"etim": "3",
+"motiu": "Tauló de fusta tova: correspon a 'plank of softwood' de l'etim 3.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8223_1"
+},
+"king|n|campió del món ; plusmarquista mundial": {
+"etim": "1",
+"motiu": "'Campió del món' és un sentit figurat de king (persona que ocupa la posició preeminent), dins l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1186_2"
+},
+"sod|n|brètol ; cabró ; desgraciat ; fastigós ; fill de puta ; malparit": {
+"etim": "2",
+"motiu": "Sod com a insult ('desgraciat', 'cabró') correspon a l'etim 2 (persona, sodomita, bugger).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2714_2"
+},
+"sod|n|gleva ; terròs": {
+"etim": "1",
+"motiu": "'Gleva', 'terròs' és el sod de gespa o terra, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10947_1"
+},
+"sod|n|sodomita": {
+"etim": "2",
+"motiu": "'Sodomita' correspon directament a 'Sodomite; bugger', etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9869_4"
+},
+"git|n|brètol ; cabró ; desgraciat ; fastigós ; fill de puta ; malparit": {
+"etim": "1",
+"motiu": "Git com a persona estúpida o detestable, insult, correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2714_3"
+},
+"git|n|brètol ; cabró ; canalla ; pocavergonya ; rata": {
+"etim": "1",
+"motiu": "Persona menyspreable, correspon a l'etim 1 de git.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8000_5"
+},
+"cell|n|mòbil ; telèfon cel·lular ; telèfon mòbil": {
+"etim": "2",
+"motiu": "Mòbil, telèfon mòbil, correspon a 'cellular phone', etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5143_7"
+},
+"beaver|n|cony ; parrús ; vulva": {
+"etim": "1",
+"motiu": "Beaver com a vulva o cony és un sentit vulgar; les traduccions franceses i italianes de l'etim 1 inclouen sentits com 'chatte', 'figa', 'minou'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2874_1"
+},
+"pic|n|perforador": {
+"etim": null,
+"motiu": "'Perforador' en arqueologia, amb sinònim 'bec', no correspon a cap dels etims de pic (imatge, mesura turca); és probablement un altre origen.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2877_2"
+},
+"holler|n|bagol ; bram ; bramul ; crit ; rugit": {
+"etim": "1",
+"motiu": "Crit, bram, rugit correspon a 'yell, shout', etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2969_6"
+},
+"holler|n|clot ; clotada ; coma ; depressió ; foia ; fondal ; fondalada ; reclot ; sot": {
+"etim": "2",
+"motiu": "Fondalada, vall, és la forma alternativa de hollow (vall estreta), etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8673_6"
+},
+"low|n|bram ; bramul ; braol ; bruel ; mugiment ; mugit": {
+"etim": null,
+"motiu": "El bram o mugit del bestiar és un altre sentit de low (verb o substantiu), que no apareix entre els etims donats.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2970_4"
+},
+"ti|n|cinturó ; ti": {
+"etim": null,
+"motiu": "El sentit és 'cinturó' de taekwondo (ti, del coreà); cap dels dos etims (solfeig, siglas, planta) no hi correspon.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2984_2"
+},
+"sauce|n|beguda alcohòlica ; mam": {
+"etim": "1",
+"motiu": "Sauce com a beguda alcohòlica (colꞏloquial) correspon a l'accepció 'alcohol, booze' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3053_2"
+},
+"spat|n|llavor d'ostra": {
+"etim": "2",
+"motiu": "Llavor d'ostra: la posta de mol·luscs, especialment ostres, correspon a l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10054_1"
+},
+"note|n|bitllet ; bitllet de banc": {
+"etim": "1",
+"motiu": "Bitllet de banc: comunicació escrita o compromís de pagament, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3118_2"
+},
+"crab|n|mosquetó": {
+"etim": "4",
+"motiu": "Mosquetó/carabiner: truncament de carabiner, etim 4.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3130_3"
+},
+"scout|n|fàmul": {
+"etim": "1",
+"motiu": "Fàmul a Oxford (ensenyament): servent de col·legi, accepció de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8518_1"
+},
+"bird|n|polpeta": {
+"etim": "1",
+"motiu": "Polpeta (paupiette) com a aliment d'ocell/carn, probablement relacionat amb etim 1, però no és clar; es tria etim 1 com a únic etim d'ocell animal.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3175_1"
+},
+"bird|n|mossa ; nena ; xavala ; xicota": {
+"etim": "1",
+"motiu": "Xicota, noia: 'girl or woman' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8116_6"
+},
+"bloomers|pl_n|bombatxos": {
+"etim": "1",
+"motiu": "Bombatxos: peça de vestir femenina dividida, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3408_1"
+},
+"bloomers|pl_n|bragues ; calces ; calcetes ; enagos ; sinagües": {
+"etim": "1",
+"motiu": "Roba interior femenina: calces curtes, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3409_5"
+},
+"drawers|pl_n|bragues ; calces ; calcetes ; enagos ; sinagües": {
+"etim": "2",
+"motiu": "Roba interior (bragues, calces); correspon a 'drawers' com a peça de roba per a les cames, etim 2, no al simple plural de drawer.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3409_4"
+},
+"drawers|pl_n|calçotets ; calçotets de camal ; calçotets llargs ; shorts": {
+"etim": "2",
+"motiu": "Calçotets llargs; coincideix amb la definició d'underpants de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_9798_5"
+},
+"boards|pl_n|empostissat ; parquet": {
+"etim": "1",
+"motiu": "Empostissat o parquet, planxes de fusta; és el plural de board en sentit material.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3494_1"
+},
+"boards|pl_n|escenari ; taules": {
+"etim": "1",
+"motiu": "'The boards' = l'escenari de teatre; coincideix amb l'etim 1 (a stage).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3495_2"
+},
+"boards|pl_n|coberta ; pasta ; tapa": {
+"etim": "1",
+"motiu": "Coberta o tapa d'un llibre; coincideix amb 'hardcover binding on a book' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7432_3"
+},
+"stage|n|doble estafa ; doble estrep": {
+"etim": null,
+"motiu": "Terme de circ (doble estrep); cap definició de l'etim 1 no el recull explícitament, tot i que probablement és un sentit derivat de l'etim 1. No és clar.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10351_1"
+},
+"bog|n|lavabo": {
+"etim": "1",
+"motiu": "Lavabo, 'a place to defecate' (latrina), definició inclosa a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10066_2"
+},
+"hood|n|barri ; barriada ; veïnat": {
+"etim": "3",
+"motiu": "Barri o veïnat; coincideix amb l'etim 3 (neighborhood).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3735_7"
+},
+"loot|n|cacaus ; calerets ; calerons ; calés ; cuques ; diners ; doblers ; panís ; pasta ; peles ; pinyons ; pistrincs ; pàfies ; quartos": {
+"etim": "1",
+"motiu": "Diners; l'etim 1 inclou 'Synonym of money'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3625_8"
+},
+"loot|n|botí": {
+"etim": "1",
+"motiu": "Botí; sinònim de booty, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2152_1"
+},
+"lolly|n|cacaus ; calerets ; calerons ; calés ; cuques ; diners ; doblers ; panís ; pasta ; peles ; pinyons ; pistrincs ; pàfies ; quartos": {
+"etim": "1",
+"motiu": "Diners; l'etim 1 de lolly inclou 'Money'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3625_16"
+},
+"booty|n|natges": {
+"etim": "2",
+"motiu": "Natges; coincideix amb 'The buttocks' de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3667_2"
+},
+"bowler|n|barret fort ; bolet ; bombí ; capell fort": {
+"etim": "2",
+"motiu": "Barret rodó (bombí, capell fort): correspon a la bowler hat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3787_1"
+},
+"boxcar|n|vagó de càrrega ; vagó de mercaderies": {
+"etim": "1",
+"motiu": "Vagó de mercaderies tancat; és el sentit ferroviari.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3815_1"
+},
+"boxcar|n|vagó": {
+"etim": "1",
+"motiu": "Vagó de mercaderies (àrea ferrocarrils); és el sentit ferroviari.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13388_3"
+},
+"bracket|n|parèntesi": {
+"etim": "1",
+"motiu": "Parèntesis: signe gràfic, un dels caràcters de bracket.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3866_1"
+},
+"bracket|n|claudàtor": {
+"etim": "1",
+"motiu": "Claudàtor: signe gràfic, un dels caràcters de bracket.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3867_1"
+},
+"brew|n|te": {
+"etim": "1",
+"motiu": "Te (informal): una tassa de te, sentit de brew com a beguda.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11557_2"
+},
+"broad|n|broad": {
+"etim": "1",
+"motiu": "Broad, àrea geografia: llac poc profund de Norfolk i Suffolk.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4100_1"
+},
+"broad|n|dona ; paia": {
+"etim": "2",
+"motiu": "Dona (pejoratiu): dona o noia, sentit pejoratiu de broad.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4101_1"
+},
+"bud|n|col·lega ; company ; germà ; soci": {
+"etim": "2",
+"motiu": "Company, col·lega, germà (informal): sentit de bud com a amic.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4138_3"
+},
+"gob|n|bec ; boca": {
+"etim": "2",
+"motiu": "Boca, bec: gob com a boca.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4187_3"
+},
+"gob|n|llop de mar ; mariner ; marí": {
+"etim": "4",
+"motiu": "Llop de mar, mariner: gob com a mariner.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2541_9"
+},
+"bugger|n|pesat": {
+"etim": "1",
+"motiu": "Pesat: persona o cosa molesta, sentit de bugger com a persona fastigosa.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4224_1"
+},
+"bum|n|anques ; cul ; darrere ; natgera ; natges ; pandero ; paner ; paner ; panera ; pompis ; tafanari": {
+"etim": "1",
+"motiu": "Natges, cul: coincideix amb l'etim 1 (the buttocks).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8722_14"
+},
+"channel|n|cercle": {
+"etim": null,
+"motiu": "'Cercle' no correspon a cap dels sentits de channel; possible error de l'entrada.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5323_1"
+},
+"trappings|pl_n|coberta": {
+"etim": null,
+"motiu": "'Coberta' amb caparison/housing podria ser la cobertura ornamental del cavall (etim 1), però la traducció és poc clara.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4730_2"
+},
+"trappings|pl_n|faramalla ; oripells": {
+"etim": "1",
+"motiu": "Faramalla i oripells corresponen a 'something which gives the appearance of something' (ornaments, trappings).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_12419_1"
+},
+"grounds|pl_n|corral ; cortal ; cortiol": {
+"etim": "2",
+"motiu": "Corral/terreny que envolta un edifici: 'collective land areas that compose a larger area'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_14007_2"
+},
+"grounds|pl_n|base ; fonament": {
+"etim": "2",
+"motiu": "Base, fonament: 'basis or justification for something'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "21_112_1"
+},
+"do|n|celebració ; festa": {
+"etim": "1",
+"motiu": "Festa, celebració: 'a party, celebration, social function'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5128_3"
+},
+"neck|n|consola": {
+"etim": "1",
+"motiu": "La consola d'un instrument de corda és l'extensió on es munta el diapasó, sentit de neck en instruments de corda.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3700_1"
+},
+"char|n|carbó vegetal": {
+"etim": "1",
+"motiu": "Carbó vegetal: substància carbonitzada.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5408_1"
+},
+"char|n|dona de fer feines ; dona de la neteja": {
+"etim": "3",
+"motiu": "Dona de fer feines: charlady/charwoman.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5422_3"
+},
+"char|n|te": {
+"etim": "5",
+"motiu": "Te: forma alternativa de cha ('tea').",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11557_3"
+},
+"tab|n|compte": {
+"etim": "2",
+"motiu": "Compte del restaurant: 'a restaurant bill'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11353_1"
+},
+"crack|n|cruixit": {
+"etim": "1",
+"motiu": "'Cruixit' (crunch, creak) correspon al so agut d'un material que es trenca, sentit de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7764_3"
+},
+"son|n|mà ; son": {
+"etim": null,
+"motiu": "En taekwondo 'son' vol dir 'mà' (coreà), cap dels etims no hi correspon.",
+"model": "claude-sonnet-5-5",
+"id_v5": "21_479_2"
+},
+"kid|n|nen ; nin ; xiquet": {
+"etim": "1",
+"motiu": "Nen, xiquet: infant; sentit de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10718_2"
+},
+"kid|n|boix ; marrec ; menut ; minyó ; nano ; vailet": {
+"etim": "1",
+"motiu": "Menut, marrec, nano: nen o jove; etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10727_1"
+},
+"kid|n|cabridella ; cabrit ; cabritilla ; xot": {
+"etim": "1",
+"motiu": "Cabridella/cabritilla: pell de cabrit; deriva de 'kid' com a jove cabra, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1149_1"
+},
+"clink|n|calabós ; centre penitenciari ; càrcer ; establiment penitenciari ; garjola ; institució penal ; penal ; presidi ; presó": {
+"etim": "2",
+"motiu": "Presó: 'clink' com a presó, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_6179_12"
+},
+"chow|n|chow-chow": {
+"etim": "1",
+"motiu": "Chow-chow és la raça de gos, inclosa en l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5637_1"
+},
+"chow|n|manduca ; pitança ; teca": {
+"etim": "1",
+"motiu": "Manduca, pitança: menjar; etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5638_1"
+},
+"year|n|promoció": {
+"etim": "1",
+"motiu": "Promoció d'estudiants durant un any; sentit de període de temps/any, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5803_3"
+},
+"mood|n|to": {
+"etim": "1",
+"motiu": "'To' d'un assaig: caràcter emocional d'una obra; etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3349_1"
+},
+"mount|n|entrada": {
+"etim": null,
+"motiu": "Entrada en gimnàstica i natació artística: acció de pujar, no hi ha correspondència clara.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3452_1"
+},
+"swag|n|fanfarroneria ; fums ; suficiència ; ínfules": {
+"etim": "2",
+"motiu": "Fanfarroneria, ínfules i suficiència corresponen a 'style; fashionable appearance or manner', l'actitud de swagger; encaixa millor amb l'etim 2 que amb les peces de tela o el botí.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_6064_3"
+},
+"cock|n|gall": {
+"etim": "1",
+"motiu": "Gall = rooster, mascle d'au; etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_6066_1"
+},
+"cock|n|carall ; cigala ; eina ; pardal ; penis ; pera ; piu ; pixa ; tita ; titola ; vit": {
+"etim": "1",
+"motiu": "Penis; l'etim 1 inclou 'A penis'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10820_3"
+},
+"cock|n|clau de pas": {
+"etim": "1",
+"motiu": "Clau de pas = stopcock, vàlvula o aixeta; etim 1 inclou 'valve or tap'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10673_2"
+},
+"strand|n|tija": {
+"etim": "2",
+"motiu": "Tija (botànica) és un element llarg i fi, proper a 'individual length of fine string-like substance'; no correspon a la vora del mar. Associació una mica indirecta.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10727_1"
+},
+"compact|n|compacte ; cotxe compacte": {
+"etim": "2",
+"motiu": "Cotxe compacte: 'automobile larger than a subcompact but smaller than an intermediate'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_6419_1"
+},
+"rib|n|riscle ; rodalia": {
+"etim": null,
+"motiu": "Els sentits de música (riscle, rodalia) no semblen correspondre amb cap definició de rib; dubtós.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_7740_1"
+},
+"rib|n|solista": {
+"etim": null,
+"motiu": "Solista en armament no encaixa amb cap definició; probablement una dada errònia.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_7741_1"
+},
+"settee|n|banc escon ; escon ; escó": {
+"etim": null,
+"motiu": "Banc escon (settle bench) és un tipus de seient amb respatller, proper a 'sofa' de l'etim 1, però el sentit és una mica diferent; el sinònim és settle, no sofà. Prefereixo no arriscar-me.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8927_1"
+},
+"mug|n|bast ; beneit ; bèstia ; groller ; ignorant ; neci ; pallús ; talòs ; ximple ; ximplet": {
+"etim": "1",
+"motiu": "Stupid person; l'etim 1 inclou 'A stupid or contemptible person'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_4943_8"
+},
+"spread|n|cobertor ; cobrellit ; vànova": {
+"etim": "1",
+"motiu": "Vànova, cobrellit = 'A piece of material used as a cover (bedspread)'; etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7304_1"
+},
+"spread|n|crema per a untar ; pasta per a untar": {
+"etim": "1",
+"motiu": "Crema per a untar = something spread (pâte à tartiner, alimento untable); etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10257_1"
+},
+"trend|n|avatars": {
+"etim": null,
+"motiu": "'avatars' (política) no correspon clarament a cap definició de l'etim 1 (tendència) ni a l'etim 2 (llana neta); sentit dubtós.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_12491_1"
+},
+"crank|n|clorhidrat de metamfetamina ; metamfetamina": {
+"etim": "2",
+"motiu": "Metamfetamina: l'etim 2 inclou 'Synonym of methamphetamine'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2974_6"
+},
+"poop|n|caca ; cagarro ; merda ; tifa": {
+"etim": "1",
+"motiu": "Caca, merda: matèria fecal, correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7503_3"
+},
+"nub|n|cul": {
+"etim": null,
+"motiu": "'cul' no coincideix clarament amb cap definició de nub (podria ser un sentit derivat, però no és segur).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3943_1"
+},
+"pith|n|albedo ; blanc ; escorça blanca": {
+"etim": "1",
+"motiu": "Albedo de la fruita cítrica: definició de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2761_2"
+},
+"fanny|n|cony ; figa ; parrús ; patata ; vulva ; xona": {
+"etim": "1",
+"motiu": "Vulva: genitals femenins, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7870_7"
+},
+"fanny|n|anques ; cul ; darrere ; natgera ; natges ; pandero ; paner ; paner ; panera ; pompis ; tafanari": {
+"etim": "1",
+"motiu": "Cul, natges: segon sentit de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8722_18"
+},
+"flow|n|colada": {
+"etim": null,
+"motiu": "'colada' (arqueologia, defile) no encaixa clarament amb les definicions donades; sentit dubtós.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8420_2"
+},
+"doll|n|mossa ; nena ; xavala ; xicota": {
+"etim": "1",
+"motiu": "Xicota, nena: jove atractiva, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8116_3"
+},
+"tare|n|arvella ; veça": {
+"etim": "1",
+"motiu": "Veça/arvella: la planta Vicia sativa (common vetch); correspon a l'etim 1 (vetch, tare).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13180_4"
+},
+"make|n|barreja": {
+"etim": null,
+"motiu": "Sentit de 'make' com a barreja de cartes (shuffle); cap etim no hi correspon clarament.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9281_3"
+},
+"dick|n|caracollons ; imbècil": {
+"etim": null,
+"motiu": "'Caracollons' i 'imbècil' no encaixen amb seguretat en cap definició; l'etim 1 inclou 'jerk' però 'caracollons' és interjecció.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8936_1"
+},
+"divvy|n|idiota": {
+"etim": "2",
+"motiu": "Idiota = persona ximple.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_9514_1"
+},
+"divvy|n|porció ; ració": {
+"etim": "1",
+"motiu": "Porció/ració = dividend, share or portion.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_9515_1"
+},
+"gaffer|n|carcamal ; carronya ; carrossa ; fòssil ; vell xaruc ; vella glòria": {
+"etim": "2",
+"motiu": "Persona vella inútil: old person (geezer).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_9547_1"
+},
+"gaffer|n|capatàs ; contramestre ; encarregat ; patró ; sobreestant": {
+"etim": "2",
+"motiu": "Contramestre/capatàs: leader, boss, foreman.",
+"model": "claude-sonnet-5-5",
+"id_v5": "21_293_3"
+},
+"kennel|n|canera ; caseta del gos ; gossera": {
+"etim": "1",
+"motiu": "Caseta del gos: house or shelter for a dog.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_9555_2"
+},
+"kennel|n|canera ; gossera": {
+"etim": "1",
+"motiu": "Canera/gossera: facility where dogs are kept.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10683_1"
+},
+"gold|n|groc interior ; or": {
+"etim": "1",
+"motiu": "Or / groc interior en tir amb arc: bullseye of an archery target.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_9673_2"
+},
+"duck|n|esquivada": {
+"etim": null,
+"motiu": "Esquivada en esgrima és l'acte d'ajupir-se (verb duck); cap etim nominal no ho recull.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10014_1"
+},
+"fag|n|cigarret ; cigarreta ; cigarro": {
+"etim": "1",
+"motiu": "Cigarret (col·loquial): correspon al sentit 'A cigarette' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10313_3"
+},
+"sucker|n|caramel de pal ; piruleta ; pirulí ; xupa-xup": {
+"etim": null,
+"motiu": "Piruleta (all-day sucker): cap definició no ho recull explícitament; l'etim 2 és massa genèric ('thing/person') i l'etim 1 no menciona la llaminadura.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2106_3"
+},
+"fess|n|ves": {
+"etim": "2",
+"motiu": "Ves en heràldica és la faixa horitzontal del escut (fess).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10812_1"
+},
+"nip|n|japonès": {
+"etim": "6",
+"motiu": "Japonès, pejoratiu: Nip, persona japonesa.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3827_1"
+},
+"nip|n|gust ; sabor": {
+"etim": null,
+"motiu": "Sabor/gust d'un condiment: cap etim de nip no correspon clarament; l'etim 2 és de beguda/menjar petit.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_7337_8"
+},
+"gage|n|cànnabis ; haixix ; herba ; maria ; marihuana": {
+"etim": "4",
+"motiu": "Marihuana: sentit 'Marijuana' de l'etim 4.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5913_7"
+},
+"slew|n|garbuix": {
+"etim": "4",
+"motiu": "Garbuix de cotxes: gran quantitat, etim 4.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9611_1"
+},
+"slew|n|plec": {
+"etim": null,
+"motiu": "Plec de fulls de paper: no coincideix amb cap definició; possiblement vinculat a altre sentit, però no segur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9614_1"
+},
+"wad|n|lleterada": {
+"etim": "1",
+"motiu": "Lleterada: ejaculació de semen, sentit de l'etim 1 de wad.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13365_1"
+},
+"twit|n|cretí ; soca ; talòs ; tanoca": {
+"etim": "1",
+"motiu": "Persona ximple (nitwit, numbskull): 'annoying or foolish person' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10783_4"
+},
+"twit|n|ase ; enze ; estúpid ; gamarús ; idiota ; poca-solta": {
+"etim": "1",
+"motiu": "Persona estúpida: 'annoying or foolish person' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10910_12"
+},
+"sissy|n|doneta": {
+"etim": "1",
+"motiu": "'Doneta' com a sinònim de pansy/cissy: home afeminat o covard, que correspon a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10809_2"
+},
+"rap|n|acusació ; culpa": {
+"etim": "1",
+"motiu": "Acusació o culpa (blame) correspon a 'the blame for something' de l'etim 1. L'etim 6 (acrònim d'arrest) no encaixa amb 'culpa'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10872_2"
+},
+"rap|n|rap": {
+"etim": "1",
+"motiu": "Rap com a gènere musical, definit a l'etim 1 ('Rap music').",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_6865_1"
+},
+"poke|n|dropo ; dròpol ; faenafuig ; gandul ; malfaener ; malfeiner ; mandra ; mandrós ; matapà ; peresós ; ronsa ; ronsejaire": {
+"etim": "1",
+"motiu": "Persona mandrosa (lazy person, dawdler), definida a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1528_8"
+},
+"poke|n|atiador ; burxa ; forroll ; furga ; salamandra": {
+"etim": "1",
+"motiu": "Atiador: eina per atiar el foc, derivada de 'poke' com a acció d'atiar. Cap etim no ho defineix explícitament, però l'etim 1 (prod, jab) és el més proper. Hi ha dubte, però l'etim 1 és el més plausible.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5680_1"
+},
+"jerk|n|imbècil ; malnat ; malparit": {
+"etim": "1",
+"motiu": "Persona desagradable o estúpida (imbècil, malparit), definida a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3378_1"
+},
+"jug|n|còdol": {
+"etim": null,
+"motiu": "'Còdol' en esports no correspon a cap etim de jug; probablement és un error d'alineació.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1016_1"
+},
+"jumper|n|pitxi": {
+"etim": "2",
+"motiu": "Pitxi (pinafore dress) correspon a 'one-piece sleeveless dress; pinafore' de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1029_1"
+},
+"jumper|n|jersei ; suèter": {
+"etim": "2",
+"motiu": "Jersei o suèter correspon a 'woollen sweater or pullover' de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1030_1"
+},
+"mode|n|modalitat": {
+"etim": "1",
+"motiu": "Modalitat com a 'particular means of accomplishing something' (mode of transportation), etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3353_1"
+},
+"kicker|n|peu": {
+"etim": null,
+"motiu": "'Peu' en hoquei no correspon clarament a cap etim; el sentit sembla d'una altra paraula (potser un error d'alineació).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1140_1"
+},
+"kip|n|galliner": {
+"etim": "2",
+"motiu": "Lloc molt desordenat: correspon a 'una casa o habitació molt desordenada' de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1197_1"
+},
+"kitty|n|aposta ; diners apostats ; pot": {
+"etim": "2",
+"motiu": "Pot de diners d'un joc: coincideix amb 'pool of money' / pot de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5895_3"
+},
+"knoll|n|pista de recepció ; recepció": {
+"etim": null,
+"motiu": "Sentit esportiu (pista de recepció, esquí/salt) que no correspon a cap dels dos etims.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1261_1"
+},
+"lark|n|broma": {
+"etim": "2",
+"motiu": "Broma: correspon a 'prank' de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1437_1"
+},
+"lark|n|alàudid": {
+"etim": "1",
+"motiu": "Alàudid: ocell de la família Alaudidae, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1439_1"
+},
+"last|n|conclusió ; fi ; meta ; terme": {
+"etim": null,
+"motiu": "Last com a 'final temporal' pertany a un altre etim (adjectiu/nom 'darrer'), no als etims llistats (forma de sabater, càrrega).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10681_5"
+},
+"lawn|n|espai d'herba ; espai de gespa ; esplanada d'herba ; jardí ; jardí de gespa": {
+"etim": "1",
+"motiu": "Gespa davant una casa: etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1514_1"
+},
+"lawn|n|prada ; praderia ; prat": {
+"etim": "1",
+"motiu": "Prat, prada: espai obert amb herba, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1519_1"
+},
+"loon|n|boig": {
+"etim": "1",
+"motiu": "Boig, persona deficient: etim 1 (loony).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2135_1"
+},
+"goon|n|aturat ; babau ; beneit ; cretí ; encantat ; estult ; gamarús ; idiota ; neci ; pastanaga ; poca-solta ; talòs ; terròs ; toix": {
+"etim": "1",
+"motiu": "Persona estúpida: 'a fool, silly, stupid' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2180_4"
+},
+"goon|n|brètol": {
+"etim": "1",
+"motiu": "Brètol: matón/rufià, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2181_1"
+},
+"goon|n|acòlit ; goril·la ; sicari": {
+"etim": "1",
+"motiu": "Goril·la, sicari, acòlit: esbirro d'un matón, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2182_1"
+},
+"fin|n|bitllet de cinc dòlars": {
+"etim": "2",
+"motiu": "'bitllet de cinc dòlars' correspon a la definició de bitllet de cinc lliures/dòlars (fiver).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_14071_1"
+},
+"lug|n|paio": {
+"etim": null,
+"motiu": "'paio' amb thingamy/thingummy (cosa sense nom) no correspon a cap definició dels etims.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2219_1"
+},
+"mac|n|gavardina": {
+"etim": "1",
+"motiu": "Mac com a abreviació de mackintosh (gavardina).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2296_1"
+},
+"mac|n|gavardina ; impermeable": {
+"etim": "1",
+"motiu": "Gavardina/impermeable: abreviació de mackintosh, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_6779_3"
+},
+"witch|n|sortillera ; sortílega": {
+"etim": "1",
+"motiu": "Persona que practica la màgia: bruixa, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9945_4f1"
+},
+"tag|n|cua promocional": {
+"etim": null,
+"motiu": "'cua promocional' (tag en publicitat) no encaixa clarament amb cap definició; possible relació amb etim 1 però insegur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11389_1"
+},
+"sledge|n|mall": {
+"etim": "1",
+"motiu": "Mall = martell pesant, sledgehammer.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2714_2"
+},
+"sledge|n|tobogan": {
+"etim": "2",
+"motiu": "Tobogan/trineu: sled tirat o similar, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9592_1"
+},
+"meter|n|comptador ; indicador": {
+"etim": "1",
+"motiu": "Dispositiu que mesura: comptador, indicador.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2960_1"
+},
+"missy|n|senyoreta": {
+"etim": "1",
+"motiu": "Senyoreta: jove o miss, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3179_1"
+},
+"missy|n|noia ; senyoreta": {
+"etim": "1",
+"motiu": "Noia, senyoreta informal: young female, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "21_244_5"
+},
+"docker|n|amarrador": {
+"etim": "2",
+"motiu": "Amarrador (moorer) en context nàutic: és un treballador portuari, més proper a l'etim 2 (dockworker) que a l'etim 1 (qui talla cues o practica docking).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3361_2"
+},
+"docker|n|carregador ; estibador ; treballador del port ; treballador portuari": {
+"etim": "2",
+"motiu": "Estibador, treballador portuari: sinònim de dockworker.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10572_1"
+},
+"mummy|n|mòmia": {
+"etim": "1",
+"motiu": "Mòmia arqueològica: cadàver embalsamat; correspon a l'etim 1, no al de 'mother'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3525_1"
+},
+"scruff|n|bescoll ; clatell ; nuca": {
+"etim": "2",
+"motiu": "Bescoll, clatell, nuca: part posterior del coll.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3615_2"
+},
+"scruff|n|barba de pocs dies ; barba incipient": {
+"etim": "1",
+"motiu": "Barba de pocs dies (stubble): l'etim 1 inclou 'stubble, facial hair'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3616_1"
+},
+"squad|n|batalló ; dotació": {
+"etim": "1",
+"motiu": "Squad militar: unitat de personal militar tàctic.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11554_5"
+},
+"paddy|n|enrabiada ; marraneria ; rabiola ; rebequeria": {
+"etim": "3",
+"motiu": "Enrabiada, rebequeria (tantrum): correspon a 'a fit of temper' de l'etim 3.",
+"model": "claude-sonnet-5-5",
+"id_v5": "21_267_6"
+},
+"pan|n|cassetó": {
+"etim": "5",
+"motiu": "Cassetó (construcció) com a part o panell; s'aproxima a 'part; portion' de l'etim 5, però el lligam és incert.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_4629_1"
+},
+"patter|n|remolinador": {
+"etim": null,
+"motiu": "Remolinador no correspon clarament a cap dels etims (soroll suau, parlar ràpid, qui copeja).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_4888_1"
+},
+"penning|n|estabulació": {
+"etim": null,
+"motiu": "Estabulació (ramaderia, penning/shedding) correspon a 'pen' com a tancar; cap dels etims donats no ho cobreix.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5016_1"
+},
+"cuss|n|borinot ; corcó ; molèstia ; pesat ; pesta ; plaga": {
+"etim": "2",
+"motiu": "El sentit de 'persona molesta' (pesat, plaga) s'ajusta a l'etim 2, 'fellow, person'. És però una mica incert, perquè 'nuisance' no apareix explícitament a la definició de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5139_5"
+},
+"cuss|n|blasfèmia ; brofegada ; improperi ; paraula gruixuda ; paraulota ; renec": {
+"etim": "1",
+"motiu": "Renec, paraulota: correspon a 'curse word'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11231_6"
+},
+"platter|n|enregistrament fonogràfic": {
+"etim": "1",
+"motiu": "Enregistrament fonogràfic: disc de vinil, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5194_3"
+},
+"pill|n|cagalló": {
+"etim": null,
+"motiu": "'Feces' no correspon a cap definició dels etims donats.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5286_1"
+},
+"pill|n|pesat": {
+"etim": "1",
+"motiu": "Persona molesta: correspon a 'a contemptible, annoying, or unpleasant person'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5294_1"
+},
+"rime|n|marca": {
+"etim": "1",
+"motiu": "Marca, figurat: el sentit de pel·lícula o coberta, o capa de gel, és incert. No es pot assignar amb seguretat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_7799_1"
+},
+"pony|n|calc": {
+"etim": "1",
+"motiu": "Calc (crib, trot) en lingüística: sentit d'escolar, 'pony' com a xuleta, no apareix a les definicions però ve del cavall, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5757_1"
+},
+"skunk|n|cànnabis ; haixix ; herba ; maria ; marihuana": {
+"etim": "3",
+"motiu": "Marihuana: clipping de skunkweed.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5913_11"
+},
+"shard|n|esquerdill": {
+"etim": "1",
+"motiu": "Esquerdill de vidre: peça de vidre trencat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9032_1"
+},
+"sag|n|fletxa ; sageta": {
+"etim": "1",
+"motiu": "Fletxa en construcció: diferència d'alçada d'un element corbat o suspès, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_7847_2"
+},
+"sag|n|fletxa": {
+"etim": "1",
+"motiu": "Fletxa en electricitat: diferència d'elevació d'un cable suspès, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8235_1"
+},
+"wipe|n|cortineta": {
+"etim": "1",
+"motiu": "«Cortineta» és la transició cinematogràfica en què un pla en substitueix un altre; correspon a la definició de film transition de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13828_1"
+},
+"capo|n|celleta": {
+"etim": "1",
+"motiu": "Celleta és la barra mòbil de la guitarra (capo), definició de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8210_1"
+},
+"capo|n|capo": {
+"etim": "2",
+"motiu": "Capos de la Camorra: caps de la màfia, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8211_1"
+},
+"wrap|n|nus": {
+"etim": null,
+"motiu": "«Nus» en art no coincideix amb cap definició de l'etim 2 ni amb l'etim 3 (rap); probablement ve d'un altre sentit de wrap no llistat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13944_1"
+},
+"scamp|n|Mycteroperca phenax": {
+"etim": null,
+"motiu": "El peix Mycteroperca phenax (scamp) no coincideix amb les definicions donades; probablement és un etim no llistat (etim 2).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8398_1"
+},
+"servo|n|estació de servei ; gasolinera ; àrea de servei": {
+"etim": "2",
+"motiu": "Estació de servei: coincideix amb la definició de service station de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8870_1"
+},
+"sill|n|cartel·la ; mènsula ; repeu": {
+"etim": "1",
+"motiu": "Element arquitectònic (repeu, mènsula, ampit) relacionat amb el sill de finestra o estructura d'edifici, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9390_1"
+},
+"spa|n|centre d'hidroteràpia ; spa": {
+"etim": "1",
+"motiu": "Spa com a centre d'hidroteràpia o balneari, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10019_1"
+},
+"temple|n|sinagoga": {
+"etim": "1",
+"motiu": "Temple com a sinagoga (casa de culte), definició de l'etim 1; el número 3 de l'id no correspon a l'etim del loom.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11319_3"
+},
+"tea|n|infusió": {
+"etim": "1",
+"motiu": "Infusió: beguda similar al té d'altres plantes; correspon al sentit 'qualsevol beguda semblant al té'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11558_1"
+},
+"telly|n|TV ; tele ; televisió": {
+"etim": "1",
+"motiu": "Telly = televisió (emissió), primer sentit de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11589_5"
+},
+"telly|n|aparell de televisió ; receptor de televisió ; tele ; televisió ; televisor": {
+"etim": "1",
+"motiu": "Telly = televisor, aparell de televisió, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11590_11"
+},
+"tier|n|modalitat ; pla ; versió": {
+"etim": "2",
+"motiu": "Tier com a nivell, categoria o pla (modalitat), lligat a rang o grau.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11976_1"
+},
+"tier|n|cinturó ; franja": {
+"etim": "2",
+"motiu": "Franja o cinturó d'estats: fila o rang geogràfic, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_11978_1"
+},
+"waffle|n|palla ; xerrameca": {
+"etim": "2",
+"motiu": "Waffle com a discurs buit, vague; xerrameca.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13383_1"
+},
+"warden|n|laic": {
+"etim": "1",
+"motiu": "Warden d'església (persona encarregada dels afers seculars): càrrec de supervisió en una institució.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13448_1"
+},
+"washer|n|aglomerat continu ; rull": {
+"etim": null,
+"motiu": "Àrea del suro, rull/aglomerat continu; no correspon clarament a cap dels dos etims (màquina rentadora vs. volandera).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_13486_1"
+},
+"yak|n|borbolla ; claca ; rall ; xerradissa ; xerrameca ; xerramenta ; xerrola": {
+"etim": "2",
+"motiu": "Yak com a xerrameca, conversa informal.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_14001_3"
+},
+"zip|n|cremallera": {
+"etim": "1",
+"motiu": "Cremallera: zip fastener, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_14059_3"
+},
+"zip|n|absolutament res ; no res ; res ; zero": {
+"etim": "1",
+"motiu": "Zip = zero, res, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "24_58_9"
+},
+"to quicken|v|afanyar-se ; apressar-se": {
+"etim": null,
+"motiu": "El sentit «afanyar-se, apressar-se» (accelerar) no encaixa clarament amb l'etim 1 (animar, avivar) ni amb el 2 (quicksilver); la relació és dubtosa.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_1598_1"
+},
+"to apprize|v|advertir ; avisar ; informar ; notificar": {
+"etim": "2",
+"motiu": "«Informar, avisar» correspon a apprise (informar); els etims 2 i 3 són idèntics i no es poden distingir, però el 2 és el primer d'apprise.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_100_6"
+},
+"to mute|v|adobar ; alcoholitzar ; encapçalar ; enfortir ; enriquir ; licorar ; reforçar": {
+"etim": null,
+"motiu": "Adobar/alcoholitzar/enfortir (vi) correspon a «fortify», que no encaixa amb cap dels etims de mute; probable error de l'entrada.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_125_4"
+},
+"to rag|v|frustrar": {
+"etim": null,
+"motiu": "«Frustrar» (to frustrate, bedevil) no coincideix clarament amb cap dels etims de rag; el sentit més proper seria molestar (etim 3), però és insegur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_156_4"
+},
+"to reach|v|complir ; fer": {
+"etim": null,
+"motiu": "«Arribar a una edat determinada» és un sentit d'arribar a, que pertany a l'etim 1 de reach (assolir), però cal prudència.",
+"model": "claude-sonnet-5-5",
+"id_v5": "29_2347_2"
+},
+"to blast|v|disparar ; fer foc ; tirar": {
+"etim": null,
+"motiu": "Disparar, fer foc (armament) no apareix entre les definicions de l'etim 2; l'etim 3 (blast, lletra) no és rellevant i l'assignació no és clara.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_405_1"
+},
+"to blast|v|arrencar ; desencastar ; fer saltar ; fer sortir ; volar": {
+"etim": null,
+"motiu": "Fer sortir fent palanca (to prise out) no correspon als sentits llistats de blast; probable confusió amb una altra entrada.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_183_4"
+},
+"to bore|v|barrinar ; perforar ; trepar": {
+"etim": "1",
+"motiu": "Barrinar, perforar, trepar = fer un forat amb un instrument; correspon a l'etim 1 de bore.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_343_1"
+},
+"to bore|v|barrinar": {
+"etim": "1",
+"motiu": "Barrinar (to ream) és eixamplar un forat; correspon a l'etim 1 de bore (formar o eixamplar un forat).",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_344_1"
+},
+"to tire|v|punxar": {
+"etim": null,
+"motiu": "«Punxar» (to get a flat tyre) fa referència a un pneumàtic; cap dels etims de tire verb no hi correspon.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_1842_2"
+},
+"to wave|v|flamejar ; onejar": {
+"etim": "1",
+"motiu": "'Onejar, flamejar' d'una bandera correspon a moure's endavant i endarrere o ondular (etim 1).",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_462_3"
+},
+"to tap|v|prémer": {
+"etim": null,
+"motiu": "'Prémer els frens' és un ús de tap (colpejar/tocar lleugerament els frens), però la traducció 'prémer' no encaixa clarament amb cap definició; dubtós, és millor null.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_173_1"
+},
+"to root|v|encoratjar ; envalentir ; inspirar": {
+"etim": "3",
+"motiu": "Mateix sentit d'encoratjar amb 'to root', 'to cheer', 'to urge on': etim 3.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_721_8"
+},
+"to kick|v|plànyer-se ; queixar-se ; renegar": {
+"etim": null,
+"motiu": "Kick = queixar-se (to complain) és un sentit col·loquial derivat de la coça (etim 1), però cap definició no ho cobreix explícitament; no n'estic segur.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_851_2"
+},
+"to kick|v|lamentar ; lamentar-se ; plànyer-se ; queixar-se": {
+"etim": null,
+"motiu": "Mateix sentit de queixar-se; cap definició d'etim no el cobreix explícitament.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_852_2"
+},
+"to carry on|v|entendre's ; entendre's": {
+"etim": "1",
+"motiu": "'To have an affair' correspon a 'tenir una relació il·lícita o de flirteig' (etim 1).",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_168_1"
+},
+"to pall|v|acoquinar ; acovardir ; atemorir ; desanimar ; descoratjar ; esglaiar ; espantar ; esporuguir ; esverar": {
+"etim": null,
+"motiu": "El sentit d'espantar/atemorir no correspon a les definicions de pall disponibles (cobrir amb mortalla, esvair-se, ploma); possiblement un etim absent (appall); no hi ha etim adequat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_1084_11"
+},
+"to exit|v|fer mutis": {
+"etim": "2",
+"motiu": "'Fer mutis' en teatre és la indicació escènica 'exit' per a un actor (etim 2).",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_294_1"
+},
+"to line|v|fondejar": {
+"etim": "3",
+"motiu": "En cuina, 'fondejar' (folrar el fons d'un motlle o recipient) correspon a cobrir la superfície interior (etim 3).",
+"model": "claude-sonnet-5-5",
+"id_v5": "29_262_1"
+},
+"to release|v|repetir": {
+"etim": "2",
+"motiu": "'Repetir' (arrendar de nou) correspon a 'to lease again', no als sentits d'alliberar o publicar.",
+"model": "claude-sonnet-5-5",
+"id_v5": "29_1226_1"
+},
+"to fawn|v|arrossegar-se ; humiliar-se": {
+"etim": "2",
+"motiu": "Humiliar-se, arrossegar-se (to grovel, cringe) correspon a l'adulació servil de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_997_2"
+},
+"to fray|v|desfilar ; esfilagarsar ; esllenegar": {
+"etim": "1",
+"motiu": "Desfilar, esfilagarsar (tèxtil, to unravel) correspon a l'etim 1 de desgastar teixits.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_1792_1"
+},
+"to fray|v|desfer-se ; desfilar-se ; escaguitxar-se ; esfilagarsar-se ; esfilegar-se ; esfilegassar-se ; esllenegar-se": {
+"etim": "1",
+"motiu": "Desfilar-se, esfilagarsar-se (tèxtil) correspon a 'to become unravelled' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_1793_1"
+},
+"to full|v|carregar": {
+"etim": null,
+"motiu": "'Carregar' en esports no correspon a cap dels etims llistats (abatanar, bategar, il·luminar).",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_1816_1"
+},
+"to mark|v|commemorar ; homenatjar": {
+"etim": "1",
+"motiu": "Commemorar és assenyalar una ocasió; sentit derivat de marcar (etim 1).",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_81_2"
+},
+"to grouse|v|baladrejar ; cridar ; xisclar": {
+"etim": "2",
+"motiu": "Queixar-se amb gemec; sinònims to gripe, to bellyache: sentit de queixar-se.",
+"model": "claude-sonnet-5-5",
+"id_v5": "28_1893_6"
+},
+"to skip|v|passar per alt": {
+"etim": "1",
+"motiu": "Passar per alt equival a ometre o ignorar (to disregard, omit) de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_333_2"
+},
+"to lean|v|confiar ; posar la confiança": {
+"etim": "1",
+"motiu": "Confiar en algú és 'to lean on', extensió de recolzar-se de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_384_1"
+},
+"to light|v|abrandar ; botar foc ; calar foc ; incendiar": {
+"etim": "2",
+"motiu": "Calar foc, incendiar: correspon a 'set fire to' de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_260_3"
+},
+"to rally|v|pilotejar": {
+"etim": null,
+"motiu": "Igual que l'anterior: sentit esportiu de 'pilotejar' no recollit als etims; no és prou clar.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_557_1"
+},
+"to phase|v|esglaonar": {
+"etim": "1",
+"motiu": "Esglaonar en fases, escalonar en el temps: correspon a 'phase in/out' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_448_2"
+},
+"to recount|v|recomptar": {
+"etim": "2",
+"motiu": "Recomptar és comptar de nou.",
+"model": "claude-sonnet-5-5",
+"id_v5": "29_1207_1"
+},
+"to recount|v|ressenyar": {
+"etim": "1",
+"motiu": "Ressenyar és narrar o relatar detalladament.",
+"model": "claude-sonnet-5-5",
+"id_v5": "29_1209_1"
+},
+"to salvage|v|redimir": {
+"etim": "1",
+"motiu": "Redimir com a rescatar, salvar; correspon a 'to rescue'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "29_1474_1"
+},
+"to stage|v|organitzar": {
+"etim": "1",
+"motiu": "Organitzar equival a 'to orchestrate; to carry out'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "29_1897_1"
+},
+"to stage|v|fer": {
+"etim": "1",
+"motiu": "Fer (una revolta) correspon a 'to orchestrate; to carry out'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "29_1898_1"
+},
+"to sick|v|boçar ; perbocar ; vomitar": {
+"etim": "1",
+"motiu": "Vomitar correspon a 'to vomit'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "29_2446_10"
+},
+"to sick|v|atiar ; deixar anar": {
+"etim": "2",
+"motiu": "Atiar els gossos és 'sic' (set upon), ortografia alternativa de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_476_1"
+},
+"to wear|v|desgastar ; esmolar ; gastar ; rosegar": {
+"etim": "1",
+"motiu": "Desgastar per l'ús o fricció correspon a 'to erode, wear away' de l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_285_3"
+},
+"to kindle|v|revifar": {
+"etim": "1",
+"motiu": "Revifar records és 'despertar o inspirar' una passió o sentiment, del primer etim (encendre, inspirar).",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_48_1"
+},
+"to lead|v|pilotar": {
+"etim": "2",
+"motiu": "Pilotar un projecte és dirigir o guiar amb autoritat, sentit del segon etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_122_1"
+},
+"to lead|v|acompanyar": {
+"etim": "2",
+"motiu": "Acompanyar els convidats és guiar o conduir algú cap a un lloc, segon etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_127_1"
+},
+"to lead|v|interlinear": {
+"etim": "1",
+"motiu": "Interlinear és col·locar interlínies entre les línies (de plom), sentit tipogràfic del primer etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_133_1"
+},
+"to file|v|desfilar": {
+"etim": "2",
+"motiu": "Desfilar és moure's en fila, segon etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_140_1"
+},
+"to tear up|v|aixecar ; arrencar ; destrossar ; fer malbé": {
+"etim": "1",
+"motiu": "Destrossar, arrencar o aixecar una superfície correspon als sentits de trencar, danyar i arrencar del terra del primer etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_184_1"
+},
+"to tear up|v|arrasar ; sortir-se'n molt bé": {
+"etim": "1",
+"motiu": "Arrasar o tenir molt d'èxit correspon a 'to succeed dramatically' del primer etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_280_1"
+},
+"to tear up|v|omplir-se els ulls de llàgrimes": {
+"etim": "2",
+"motiu": "Omplir-se els ulls de llàgrimes és començar a vessar llàgrimes, segon etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_287_1"
+},
+"to tend|v|inclinar-se": {
+"etim": "1",
+"motiu": "Inclinar-se cap a una cosa és tenir tendència a fer-la, primer etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_253_1"
+},
+"to tend|v|ocupar-se": {
+"etim": "2",
+"motiu": "Ocupar-se d'alguna cosa és tenir cura o atendre, segon etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_255_1"
+},
+"to tend|v|guardar ; vigilar": {
+"etim": "2",
+"motiu": "Guardar o vigilar el bestiar és cuidar o vigilar, segon etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_256_1"
+},
+"to tend|v|conrear ; cultivar": {
+"etim": "2",
+"motiu": "Conrear un hort és cuidar-lo amb atenció, segon etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_257_1"
+},
+"to alight|v|aturar-se ; posar ; posar-se": {
+"etim": "1",
+"motiu": "Posar-se un ocell sobre una branca és descendre i reposar, primer etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_259_1"
+},
+"to sap|v|minar ; soscavar": {
+"etim": "2",
+"motiu": "Minar o soscavar equival a 'subvert by digging or undermining', segon etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_274_2"
+},
+"to sap|v|soscavar": {
+"etim": "2",
+"motiu": "Soscavar (undermine) correspon al segon etim, soscavar els fonaments.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_627_1"
+},
+"to splay|v|estendre ; obrir": {
+"etim": "1",
+"motiu": "Obrir o estendre (dits, ales) és separar o desplegar, primer etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_290_1"
+},
+"to splay|v|eixarrancar": {
+"etim": "1",
+"motiu": "Eixarrancar les cames és separar-les, primer etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_292_1"
+},
+"to splay|v|eixarrancar-se": {
+"etim": "1",
+"motiu": "Eixarrancar-se és estendre's o obrir-se en posició separada, primer etim.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_293_1"
+},
+"to rail|v|injuriar ; ultratjar ; vilipendiar ; vituperar": {
+"etim": "3",
+"motiu": "Rail against: injuriar, vituperar; correspon a 'queixar-se violentament', etim 3.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_305_7"
+},
+"to rail|v|anar en tren": {
+"etim": "1",
+"motiu": "Anar en tren correspon a 'to travel by railway'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_712_2"
+},
+"to lie|v|sustentar-se": {
+"etim": null,
+"motiu": "'Sustentar-se' no encaixa clarament amb cap definició; massa ambigu.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_317_1"
+},
+"to limp|v|titil·lar": {
+"etim": null,
+"motiu": "'Titil·lar' no correspon a cap etim llistat de limp.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_952_1"
+},
+"to assoil|v|absoldre ; exculpar ; exonerar de culpa": {
+"etim": "1",
+"motiu": "Exculpar, absoldre: absoldre d'una culpa, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "30_1158_6"
+},
+"to assoil|v|exculpar": {
+"etim": "1",
+"motiu": "Exculpar, absoldre: absoldre d'una culpa, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_87_2"
+},
+"to side|v|afavorir ; avalar ; donar suport ; fer costat ; secundar ; subscriure": {
+"etim": "1",
+"motiu": "Aliar-se amb algú, donar suport; 'side with', etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_111_3"
+},
+"to plump|v|afavorir ; avalar ; donar suport ; fer costat ; secundar ; subscriure": {
+"etim": "1",
+"motiu": "'To favor or decide in favor of' (plump for), etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_111_7"
+},
+"to heel|v|ataconar": {
+"etim": "1",
+"motiu": "Ataconar = afegir un taló a una sabata, etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_314_1"
+},
+"to chuff|v|brufolar ; bufegar ; esbufegar": {
+"etim": "2",
+"motiu": "Bufegar/esbufegar: fer sons de buf com una locomotora de vapor, etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_436_3"
+},
+"to quack|v|clacar": {
+"etim": "1",
+"motiu": "«Clacar» tradueix el so que fa l'ànec (o un so semblant); correspon a l'etim onomatopeic de l'ànec.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_499_1"
+},
+"to shuck|v|desgranar ; esgranar": {
+"etim": "1",
+"motiu": "Desgranar/esgranar vol dir treure la clofolla o l'envoltori exterior, com en l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_651_1"
+},
+"to stoke|v|revifar": {
+"etim": "2",
+"motiu": "Revifar el foc és avivar-lo o alimentar-lo, que correspon a l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "31_673_1"
+},
+"can|n|anques ; cul ; darrere ; natgera ; natges ; pandero ; paner ; panera ; pompis ; tafanari": {
+"etim": "2",
+"motiu": "'can' com a natges (eufemisme informal nord-americà) deriva del sentit de recipient/lavabo (toilet) de l'etim 2.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8722_22"
+},
+"butt|n|anques ; cul ; darrere ; natgera ; natges ; pandero ; paner ; panera ; pompis ; tafanari": {
+"etim": "1",
+"motiu": "'butt' com a natges o anus (eufemisme) és un sentit de l'etim 1, relacionat amb l'extrem gruixut o roma d'una cosa.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8722_12"
+},
+"bum|n|anques ; cul ; darrere ; natgera ; natges ; pandero ; paner ; panera ; pompis ; tafanari": {
+"etim": "1",
+"motiu": "'bum' com a natges (i anus) correspon a l'etim 1; l'etim 2 és la persona sense llar o gandula.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8722_14"
+},
+"fanny|n|anques ; cul ; darrere ; natgera ; natges ; pandero ; paner ; panera ; pompis ; tafanari": {
+"etim": "1",
+"motiu": "'fanny' com a natges figura explícitament a l'etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8722_18"
+}
+}
+}

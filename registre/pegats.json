@@ -1,0 +1,6059 @@
+[
+ {
+  "id": "R0003",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 616,
+  "vella": "      <eng class=\"n\">fat-tailed</eng>",
+  "nova": "      <eng class=\"adj\">fat-tailed</eng>",
+  "que": "«fat-tailed» n → adj"
+ },
+ {
+  "id": "R0004",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 622,
+  "vella": "      <eng class=\"n\">fat-tailed</eng>",
+  "nova": "      <eng class=\"adj\">fat-tailed</eng>",
+  "que": "«fat-tailed» n → adj"
+ },
+ {
+  "id": "R0005",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 697,
+  "vella": "      <cat class=\"adj\" feminine=\"altiua\">altiu</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"altiva\">altiu</cat>",
+  "que": "«altiua» → «altiva»"
+ },
+ {
+  "id": "R0006",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 1540,
+  "vella": "      <example sent_eng=\"minor-key mood\" sent_cat=\"estat d'ànim melancònic\" />",
+  "nova": "      <example sent_eng=\"minor-key mood\" sent_cat=\"estat d'ànim melancòlic\" />",
+  "que": "«melancònic» → «melancòlic»"
+ },
+ {
+  "id": "R0007",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 1690,
+  "vella": "      <cat class=\"adj\" feminine=\"espesssa\">espès</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"espessa\">espès</cat>",
+  "que": "«espesssa» → «espessa»"
+ },
+ {
+  "id": "R0008",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 2575,
+  "vella": "      <cat class=\"adj\" feminine=\"refractària\">refrectari</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"refractària\">refractari</cat>",
+  "que": "«refrectari» → «refractari»"
+ },
+ {
+  "id": "R0009",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 2591,
+  "vella": "      <example sent_eng=\"unwilling witness\" sent_cat=\"testimoni forços\" />",
+  "nova": "      <example sent_eng=\"unwilling witness\" sent_cat=\"testimoni forçós\" />",
+  "que": "«forços» → «forçós»"
+ },
+ {
+  "id": "R0010",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 3036,
+  "vella": "      <cat class=\"expr\">amb ells ulls esbatanats</cat>",
+  "nova": "      <cat class=\"expr\">amb els ulls esbatanats</cat>",
+  "que": "«amb ells ulls esbatanats» → «amb els ulls esbatanats»"
+ },
+ {
+  "id": "R0011",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 3316,
+  "vella": "      <cat class=\"adj\" feminine=\"poc higiència\">poc higiènic</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"poc higiènica\">poc higiènic</cat>",
+  "que": "«higiència» → «higiènica»"
+ },
+ {
+  "id": "R0012",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 3731,
+  "vella": "      <eng class=\"n\" tags=\"US attributive\">fiber-optic</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US attributive\">fiber-optic</eng>",
+  "que": "«fiber-optic» n → adj"
+ },
+ {
+  "id": "R0012",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 3732,
+  "vella": "      <eng class=\"n\" tags=\"UK attributive\">fibre-optic</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK attributive\">fibre-optic</eng>",
+  "que": "«fibre-optic» n → adj"
+ },
+ {
+  "id": "R0013",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 4079,
+  "vella": "      <example sent_eng=\"Its authory is contested.\" sent_cat=\"L'autoria és controvertida.\" />",
+  "nova": "      <example sent_eng=\"Its authorship is contested.\" sent_cat=\"L'autoria és controvertida.\" />",
+  "que": "«authory» → «authorship»"
+ },
+ {
+  "id": "R0014",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 5318,
+  "vella": "      <cat class=\"adj\" feminine=\"tancda\">tancat</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"tancada\">tancat</cat>",
+  "que": "«tancda» → «tancada»"
+ },
+ {
+  "id": "R0016",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 5938,
+  "vella": "      <example sent_eng=\"a swashing sword troke\" sent_cat=\"un cop d'espasa vigorós\" />",
+  "nova": "      <example sent_eng=\"a swashing sword stroke\" sent_cat=\"un cop d'espasa vigorós\" />",
+  "que": "«troke» → «stroke»"
+ },
+ {
+  "id": "R0017",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 6321,
+  "vella": "      <eng class=\"n\">night-walking</eng>",
+  "nova": "      <eng class=\"adj\">night-walking</eng>",
+  "que": "«night-walking» n → adj"
+ },
+ {
+  "id": "R0018",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 6500,
+  "vella": "      <example sent_eng=\"faling light\" sent_cat=\"claror morent\" />",
+  "nova": "      <example sent_eng=\"failing light\" sent_cat=\"claror morent\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0019",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 6917,
+  "vella": "      <cat class=\"adj\" feminine=\"magníficia\">magnífic</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"magnífica\">magnífic</cat>",
+  "que": "«magníficia» → «magnífica»"
+ },
+ {
+  "id": "R0020",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 7262,
+  "vella": "      <cat class=\"adj\" feminine=\"desoncertada\">desconcertat</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"desconcertada\">desconcertat</cat>",
+  "que": "«desoncertada» → «desconcertada»"
+ },
+ {
+  "id": "R0021",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 7273,
+  "vella": "      <cat class=\"adj\" feminine=\"feirda\">ferit</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"ferida\">ferit</cat>",
+  "que": "«feirda» → «ferida»"
+ },
+ {
+  "id": "R0022",
+  "tipus": "D17 tags",
+  "fitxer": "adjectives-0.xml",
+  "linia": 7839,
+  "vella": "      <eng class=\"adj\" tags=\"argot\">thick</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"slang\">thick</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0023",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 7983,
+  "vella": "      <example sent_eng=\"malicioius pleasure\" sent_cat=\"plaer malsà\" />",
+  "nova": "      <example sent_eng=\"malicious pleasure\" sent_cat=\"plaer malsà\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0024",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 8602,
+  "vella": "      <cat class=\"adj\" feminine=\"joisa\">joiós</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"joiosa\">joiós</cat>",
+  "que": "«joisa» → «joiosa»"
+ },
+ {
+  "id": "R0025",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 8606,
+  "vella": "      <cat class=\"adj\" feminine=\"libidionsa\">libidinós</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"libidinosa\">libidinós</cat>",
+  "que": "«libidionsa» → «libidinosa»"
+ },
+ {
+  "id": "R0026",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 9024,
+  "vella": "      <example sent_eng=\"a vicious lanscape\" sent_cat=\"un paisatge inhòspit\" />",
+  "nova": "      <example sent_eng=\"a vicious landscape\" sent_cat=\"un paisatge inhòspit\" />",
+  "que": "«lanscape» → «landscape»"
+ },
+ {
+  "id": "R0027",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 9244,
+  "vella": "      <example sent_eng=\"grassroots organitzation\" sent_cat=\"organització de base\" />",
+  "nova": "      <example sent_eng=\"grassroots organization\" sent_cat=\"organització de base\" />",
+  "que": "«organitzation» → «organization»"
+ },
+ {
+  "id": "R0028",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 9255,
+  "vella": "      <cat class=\"adj\" feminine=\"acostuamda\" after=\"a\">acostumat</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"acostumada\" after=\"a\">acostumat</cat>",
+  "que": "«acostuamda» → «acostumada»"
+ },
+ {
+  "id": "R0029",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 9930,
+  "vella": "      <example sent_eng=\"preventable desease\" sent_cat=\"malaltia que es pot prevenir\" />",
+  "nova": "      <example sent_eng=\"preventable disease\" sent_cat=\"malaltia que es pot prevenir\" />",
+  "que": "«desease» → «disease»"
+ },
+ {
+  "id": "R0032",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 14809,
+  "vella": "      <cat before=\"epxressió\" class=\"adj\" feminine=\"continguda, contenguda\">contingut</cat>",
+  "nova": "      <cat before=\"expressió\" class=\"adj\" feminine=\"continguda, contenguda\">contingut</cat>",
+  "que": "«epxressió» → «expressió»"
+ },
+ {
+  "id": "R0033",
+  "tipus": "D07 duplicat",
+  "fitxer": "adjectives-0.xml",
+  "linia": 14827,
+  "vella": "      <cat before=\"veu, música\" class=\"adj\" feminine=\"trencada\">trencat</cat>",
+  "nova": null,
+  "que": "treure el duplicat «trencat»"
+ },
+ {
+  "id": "R0037",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 17010,
+  "vella": "      <example sent_eng=\"secondjand information\" sent_cat=\"informació de segona mà\" />",
+  "nova": "      <example sent_eng=\"secondhand information\" sent_cat=\"informació de segona mà\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0038",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 17043,
+  "vella": "      <example sent_eng=\"outspoken oposition\" sent_cat=\"oposició declarada\" />",
+  "nova": "      <example sent_eng=\"outspoken opposition\" sent_cat=\"oposició declarada\" />",
+  "que": "«oposition» → «opposition»"
+ },
+ {
+  "id": "R0039",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 17210,
+  "vella": "      <example sent_eng=\"an abjectionable person\" sent_cat=\"una persona poc de fiar\" />",
+  "nova": "      <example sent_eng=\"an objectionable person\" sent_cat=\"una persona poc de fiar\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0041",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 18933,
+  "vella": "      <eng class=\"adj\">palaeoclimatic</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">palaeoclimatic</eng>",
+  "que": "«palaeoclimatic» + UK"
+ },
+ {
+  "id": "R0041",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 18934,
+  "vella": "      <eng class=\"adj\">paleoclimatic</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">paleoclimatic</eng>",
+  "que": "«paleoclimatic» + US"
+ },
+ {
+  "id": "R0042",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 18943,
+  "vella": "      <eng class=\"n\">androphobic</eng>",
+  "nova": "      <eng class=\"adj\">androphobic</eng>",
+  "que": "«androphobic» n → adj"
+ },
+ {
+  "id": "R0042",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 18944,
+  "vella": "      <eng class=\"n\">man-hating</eng>",
+  "nova": "      <eng class=\"adj\">man-hating</eng>",
+  "que": "«man-hating» n → adj"
+ },
+ {
+  "id": "R0042",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 18945,
+  "vella": "      <eng class=\"n\">misandrist</eng>",
+  "nova": "      <eng class=\"adj\">misandrist</eng>",
+  "que": "«misandrist» n → adj"
+ },
+ {
+  "id": "R0042",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 18946,
+  "vella": "      <eng class=\"n\">misandrous</eng>",
+  "nova": "      <eng class=\"adj\">misandrous</eng>",
+  "que": "«misandrous» n → adj"
+ },
+ {
+  "id": "R0043",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 19648,
+  "vella": "      <eng class=\"n\">loving</eng>",
+  "nova": "      <eng class=\"adj\">loving</eng>",
+  "que": "«loving» n → adj"
+ },
+ {
+  "id": "R0044",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 20091,
+  "vella": "      <cat class=\"adj\" feminine=\"seberuda\">saberut</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"saberuda\">saberut</cat>",
+  "que": "«seberuda» → «saberuda»"
+ },
+ {
+  "id": "R0045",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 21821,
+  "vella": "      <example sent_eng=\"boisterious weather\" sent_cat=\"oratge rúfol\" />",
+  "nova": "      <example sent_eng=\"boisterous weather\" sent_cat=\"oratge rúfol\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0046",
+  "tipus": "D17 tags",
+  "fitxer": "adjectives-0.xml",
+  "linia": 25189,
+  "vella": "      <eng class=\"adj\" tags=\"US argot\">crunchy</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US slang\">crunchy</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0047",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 25212,
+  "vella": "      <example sent_eng=\"with cyrstal clear meaning\" sent_cat=\"amb significat claríssim\" />",
+  "nova": "      <example sent_eng=\"with crystal clear meaning\" sent_cat=\"amb significat claríssim\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0049",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 29698,
+  "vella": "      <eng class=\"adj\">fibre-like</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">fibre-like</eng>",
+  "que": "«fibre-like» + UK"
+ },
+ {
+  "id": "R0049",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 29699,
+  "vella": "      <eng class=\"adj\">fiber-like</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">fiber-like</eng>",
+  "que": "«fiber-like» + US"
+ },
+ {
+  "id": "R0050",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 33041,
+  "vella": "      <eng class=\"adj\" feminine=\"famolenca\">famolenc</eng>",
+  "nova": "      <cat class=\"adj\" feminine=\"famolenca\">famolenc</cat>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0051",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 34252,
+  "vella": "      <eng class=\"adj\" primary=\"yes\">medieval</eng>",
+  "nova": "      <eng class=\"adj\" primary=\"yes\" tags=\"US\">medieval</eng>",
+  "que": "«medieval» + US"
+ },
+ {
+  "id": "R0051",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 34253,
+  "vella": "      <eng class=\"adj\">mediaeval</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">mediaeval</eng>",
+  "que": "«mediaeval» + UK"
+ },
+ {
+  "id": "R0052",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 34737,
+  "vella": "      <eng class=\"adj\">sulfurous</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">sulfurous</eng>",
+  "que": "«sulfurous» + US"
+ },
+ {
+  "id": "R0053",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 34848,
+  "vella": "      <eng class=\"adj\">aeolian</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">aeolian</eng>",
+  "que": "«aeolian» + UK"
+ },
+ {
+  "id": "R0053",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 34849,
+  "vella": "      <eng class=\"adj\">eolian</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">eolian</eng>",
+  "que": "«eolian» + US"
+ },
+ {
+  "id": "R0054",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 35965,
+  "vella": "      <eng class=\"adj\">prententious</eng>",
+  "nova": "      <eng class=\"adj\">pretentious</eng>",
+  "que": "«prententious» → «pretentious»"
+ },
+ {
+  "id": "R0055",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 36144,
+  "vella": "      <eng class=\"adj\">libelous</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">libelous</eng>",
+  "que": "«libelous» + US"
+ },
+ {
+  "id": "R0056",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 37382,
+  "vella": "      <eng class=\"adj\">marren</eng>",
+  "nova": "      <eng class=\"adj\">barren</eng>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0058",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 37973,
+  "vella": "      <eng class=\"adj\">matte</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">matte</eng>",
+  "que": "«matte» + US"
+ },
+ {
+  "id": "R0059",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 41007,
+  "vella": "      <eng class=\"adj\">meager</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">meager</eng>",
+  "que": "«meager» + US"
+ },
+ {
+  "id": "R0059",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 41008,
+  "vella": "      <eng class=\"adj\">meagre</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">meagre</eng>",
+  "que": "«meagre» + UK"
+ },
+ {
+  "id": "R0060",
+  "tipus": "D17 tags",
+  "fitxer": "adjectives-0.xml",
+  "linia": 41490,
+  "vella": "      <eng class=\"adj\" tags=\"argot\">beat-up</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"slang\">beat-up</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0060",
+  "tipus": "D17 tags",
+  "fitxer": "adjectives-0.xml",
+  "linia": 41491,
+  "vella": "      <eng class=\"adj\" tags=\"argot UK\">knackered</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"slang UK\">knackered</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0062",
+  "tipus": "D17 tags",
+  "fitxer": "adjectives-0.xml",
+  "linia": 41501,
+  "vella": "      <eng class=\"adj\" tags=\"argot UK\">knackered</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"slang UK\">knackered</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0063",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 41589,
+  "vella": "      <example sent_eng=\"a mounful song\" sent_cat=\"un cant planyívol\" />",
+  "nova": "      <example sent_eng=\"a mournful song\" sent_cat=\"un cant planyívol\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0064",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 41594,
+  "vella": "      <example sent_eng=\"a mounful voice\" sent_cat=\"una veu gemegosa\" />",
+  "nova": "      <example sent_eng=\"a mournful voice\" sent_cat=\"una veu gemegosa\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0065",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 41786,
+  "vella": "      <cat class=\"adj\" feminine=\"obssessiva\">obsessiu</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"obsessiva\">obsessiu</cat>",
+  "que": "«obssessiva» → «obsessiva»"
+ },
+ {
+  "id": "R0066",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 42321,
+  "vella": "      <cat class=\"adj\" feminine=\"no dolorsa\">no dolorós</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"no dolorosa\">no dolorós</cat>",
+  "que": "«dolorsa» → «dolorosa»"
+ },
+ {
+  "id": "R0067",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 42880,
+  "vella": "      <eng class=\"adj\">neumatic</eng>",
+  "nova": "      <eng class=\"adj\">pneumatic</eng>",
+  "que": "«neumatic» → «pneumatic»"
+ },
+ {
+  "id": "R0068",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 44214,
+  "vella": "      <example sent_eng=\"a restuful place\" sent_cat=\"un lloc relaxant\" />",
+  "nova": "      <example sent_eng=\"a restful place\" sent_cat=\"un lloc relaxant\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0069",
+  "tipus": "D07 duplicat",
+  "fitxer": "adjectives-0.xml",
+  "linia": 44744,
+  "vella": "      <cat class=\"adj\" feminine=\"magra\">magre</cat>",
+  "nova": null,
+  "que": "treure el duplicat «magre»"
+ },
+ {
+  "id": "R0070",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 46240,
+  "vella": "      <cat class=\"adj\" feminine=\"reduída\">reduït</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"reduïda\">reduït</cat>",
+  "que": "«reduída» → «reduïda»"
+ },
+ {
+  "id": "R0072",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 48949,
+  "vella": "      <example sent_eng=\"air-to-air missile\" sent_cat=\"missil aire-aire\" />",
+  "nova": "      <example sent_eng=\"air-to-air missile\" sent_cat=\"míssil aire-aire\" />",
+  "que": "«missil» → «míssil»"
+ },
+ {
+  "id": "R0073",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 49685,
+  "vella": "      <example sent_eng=\"a powerful worf of art\" sent_cat=\"una obra d'art colpidora\" />",
+  "nova": "      <example sent_eng=\"a powerful work of art\" sent_cat=\"una obra d'art colpidora\" />",
+  "que": "«worf» → «work»"
+ },
+ {
+  "id": "R0074",
+  "tipus": "D17 tags",
+  "fitxer": "adjectives-0.xml",
+  "linia": 50180,
+  "vella": "      <eng class=\"adj\" tags=\"US argot\">badass</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US slang\">badass</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0075",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 52053,
+  "vella": "      <eng class=\"adj\" feminine=\"incerta\">incert</eng>",
+  "nova": "      <cat class=\"adj\" feminine=\"incerta\">incert</cat>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0076",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 52865,
+  "vella": "      <cat class=\"adj\" feminine=\"excruixidora\">escruixidor</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"escruixidora\">escruixidor</cat>",
+  "que": "«excruixidora» → «escruixidora»"
+ },
+ {
+  "id": "R0077",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 53022,
+  "vella": "      <cat class=\"adj\" feminine=\"espotània\">espontani</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"espontània\">espontani</cat>",
+  "que": "«espotània» → «espontània»"
+ },
+ {
+  "id": "R0078",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 53661,
+  "vella": "      <example sent_eng=\"ongoing reseach\" sent_cat=\"recerca en curs\" />",
+  "nova": "      <example sent_eng=\"ongoing research\" sent_cat=\"recerca en curs\" />",
+  "que": "«reseach» → «research»"
+ },
+ {
+  "id": "R0079",
+  "tipus": "D07 duplicat",
+  "fitxer": "adjectives-0.xml",
+  "linia": 54547,
+  "vella": "      <cat class=\"adj\" feminine=\"pròspera\">pròsper</cat>",
+  "nova": null,
+  "que": "treure el duplicat «pròsper»"
+ },
+ {
+  "id": "R0080",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 56624,
+  "vella": "      <eng class=\"adj\" tags=\"UK\">wilfull</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">wilful</eng>",
+  "que": "«wilfull» → «wilful»"
+ },
+ {
+  "id": "R0081",
+  "tipus": "D17 tags",
+  "fitxer": "adjectives-0.xml",
+  "linia": 56957,
+  "vella": "      <eng class=\"adj\" tags=\"US argot\">impossible</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US slang\">impossible</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0082",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 57208,
+  "vella": "      <eng class=\"adj\">unaceptable</eng>",
+  "nova": "      <eng class=\"adj\">unacceptable</eng>",
+  "que": "«unaceptable» → «unacceptable»"
+ },
+ {
+  "id": "R0083",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 58020,
+  "vella": "      <example sent_eng=\"An example of modern archiecture.\" sent_cat=\"Un exemple d'arquitectura moderna.\" />",
+  "nova": "      <example sent_eng=\"An example of modern architecture.\" sent_cat=\"Un exemple d'arquitectura moderna.\" />",
+  "que": "«archiecture» → «architecture»"
+ },
+ {
+  "id": "R0084",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 58122,
+  "vella": "      <eng class=\"adj\">aeonian</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">aeonian</eng>",
+  "que": "«aeonian» + UK"
+ },
+ {
+  "id": "R0084",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 58123,
+  "vella": "      <eng class=\"adj\">eonian</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">eonian</eng>",
+  "que": "«eonian» + US"
+ },
+ {
+  "id": "R0085",
+  "tipus": "D17 tags",
+  "fitxer": "adjectives-0.xml",
+  "linia": 59051,
+  "vella": "      <eng class=\"adj\" tags=\"argot\">AC/DC</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"slang\">AC/DC</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0086",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 59657,
+  "vella": "      <eng class=\"adj\">Greco-Roman</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">Greco-Roman</eng>",
+  "que": "«Greco-Roman» + US"
+ },
+ {
+  "id": "R0086",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 59658,
+  "vella": "      <eng class=\"adj\">Graeco-Roman</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">Graeco-Roman</eng>",
+  "que": "«Graeco-Roman» + UK"
+ },
+ {
+  "id": "R0087",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 59890,
+  "vella": "      <cat class=\"adj\" feminine=\"consecuitva\">consecutiu</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"consecutiva\">consecutiu</cat>",
+  "que": "«consecuitva» → «consecutiva»"
+ },
+ {
+  "id": "R0088",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 60034,
+  "vella": "      <eng class=\"adj\">ecumenical</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">ecumenical</eng>",
+  "que": "«ecumenical» + US"
+ },
+ {
+  "id": "R0088",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 60035,
+  "vella": "      <eng class=\"adj\" tags=\"old\">oecumenical</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"old UK\">oecumenical</eng>",
+  "que": "«oecumenical» + UK"
+ },
+ {
+  "id": "R0089",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 61077,
+  "vella": "      <eng class=\"adj\">standardized</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">standardized</eng>",
+  "que": "«standardized» + US"
+ },
+ {
+  "id": "R0089",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-0.xml",
+  "linia": 61078,
+  "vella": "      <eng class=\"adj\">standardised</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">standardised</eng>",
+  "que": "«standardised» + UK"
+ },
+ {
+  "id": "R0090",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "adjectives-0.xml",
+  "linia": 61256,
+  "vella": "      <eng class=\"adj\">marvelous</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">marvelous</eng>",
+  "que": "«marvelous» + US"
+ },
+ {
+  "id": "R0091",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 62235,
+  "vella": "      <cat class=\"adj\" feminine=\"granda\">granat</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"granada\">granat</cat>",
+  "que": "«granda» → «granada»"
+ },
+ {
+  "id": "R0092",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-0.xml",
+  "linia": 62513,
+  "vella": "      <eng class=\"adj\" feminine=\"síria\">siri</eng>",
+  "nova": "      <cat class=\"adj\" feminine=\"síria\">siri</cat>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0093",
+  "tipus": "D07 duplicat",
+  "fitxer": "adjectives-0.xml",
+  "linia": 62706,
+  "vella": "      <cat class=\"adj\" feminine=\"sensata\">sensat</cat>",
+  "nova": null,
+  "que": "treure el duplicat «sensat»"
+ },
+ {
+  "id": "R0094",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 63107,
+  "vella": "      <cat class=\"adj\" feminine=\"presumtuosa\">presumptuós</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"presumptuosa\">presumptuós</cat>",
+  "que": "«presumtuosa» → «presumptuosa»"
+ },
+ {
+  "id": "R0095",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 64165,
+  "vella": "      <eng class=\"n\" tags=\"US disapproving\">cockamamie</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US disapproving\">cockamamie</eng>",
+  "que": "«cockamamie» n → adj"
+ },
+ {
+  "id": "R0095",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 64166,
+  "vella": "      <eng class=\"n\" tags=\"US disapproving\">cockamamy</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US disapproving\">cockamamy</eng>",
+  "que": "«cockamamy» n → adj"
+ },
+ {
+  "id": "R0096",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-0.xml",
+  "linia": 64872,
+  "vella": "      <eng class=\"n\">explosive</eng>",
+  "nova": "      <eng class=\"adj\">explosive</eng>",
+  "que": "«explosive» n → adj"
+ },
+ {
+  "id": "R0097",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-0.xml",
+  "linia": 66556,
+  "vella": "      <cat class=\"adj\" feminine=\"indigna\">indgine</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"indigna\">indigne</cat>",
+  "que": "«indgine» → «indigne»"
+ },
+ {
+  "id": "R0099",
+  "tipus": "D07 duplicat",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 6345,
+  "vella": "      <cat class=\"adj\" feminine=\"malgirbada\">malgirbat</cat>",
+  "nova": null,
+  "que": "treure el duplicat «malgirbat»"
+ },
+ {
+  "id": "R0101",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 7435,
+  "vella": "      <eng class=\"adj\">excrutiating</eng>",
+  "nova": "      <eng class=\"adj\">excruciating</eng>",
+  "que": "«excrutiating» → «excruciating»"
+ },
+ {
+  "id": "R0102",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 7642,
+  "vella": "      <example sent_eng=\"vague memory\" sent_cat=\"record vague\" />",
+  "nova": "      <example sent_eng=\"faint memory\" sent_cat=\"record vague\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0103",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 8127,
+  "vella": "      <example sent_eng=\"a filtghy language\" sent_cat=\"un llenguatge groller\" />",
+  "nova": "      <example sent_eng=\"a filthy language\" sent_cat=\"un llenguatge groller\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0104",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 9263,
+  "vella": "      <cat class=\"adj\" feminine=\"melancólica\">melancòlic</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"melancòlica\">melancòlic</cat>",
+  "que": "«melancólica» → «melancòlica»"
+ },
+ {
+  "id": "R0105",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 11173,
+  "vella": "      <eng class=\"n\">liquid</eng>",
+  "nova": "      <eng class=\"adj\">liquid</eng>",
+  "que": "«liquid» n → adj"
+ },
+ {
+  "id": "R0106",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 11291,
+  "vella": "      <example sent_eng=\"a loos tooth\" sent_cat=\"una dent que balla\" />",
+  "nova": "      <example sent_eng=\"a loose tooth\" sent_cat=\"una dent que balla\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0107",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 11813,
+  "vella": "      <cat class=\"adj\" feminine=\"aggressiva\">agressiu</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"agressiva\">agressiu</cat>",
+  "que": "«aggressiva» → «agressiva»"
+ },
+ {
+  "id": "R0108",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 11845,
+  "vella": "      <eng class=\"adj\">mischievious</eng>",
+  "nova": "      <eng class=\"adj\">mischievous</eng>",
+  "que": "«mischievious» → «mischievous»"
+ },
+ {
+  "id": "R0109",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 12344,
+  "vella": "      <cat class=\"adj\" feminine=\"restringidda\">restringit</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"restringida\">restringit</cat>",
+  "que": "«restringidda» → «restringida»"
+ },
+ {
+  "id": "R0110",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 12393,
+  "vella": "      <eng class=\"adj\">primeval</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">primeval</eng>",
+  "que": "«primeval» + US"
+ },
+ {
+  "id": "R0110",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 12394,
+  "vella": "      <eng class=\"adj\">primaeval</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">primaeval</eng>",
+  "que": "«primaeval» + UK"
+ },
+ {
+  "id": "R0112",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 13002,
+  "vella": "      <eng class=\"n\">offensive</eng>",
+  "nova": "      <eng class=\"adj\">offensive</eng>",
+  "que": "«offensive» n → adj"
+ },
+ {
+  "id": "R0113",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 13015,
+  "vella": "      <cat class=\"adj\" feminine=\"fastigoa\">fastigós</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"fastigosa\">fastigós</cat>",
+  "que": "«fastigoa» → «fastigosa»"
+ },
+ {
+  "id": "R0114",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 13780,
+  "vella": "      <eng class=\"adj\" feminine=\"eterna\">etern</eng>",
+  "nova": "      <cat class=\"adj\" feminine=\"eterna\">etern</cat>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0115",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 14037,
+  "vella": "      <eng class=\"n\" tags=\"attributive\">plastic</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"attributive\">plastic</eng>",
+  "que": "«plastic» n → adj"
+ },
+ {
+  "id": "R0116",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 15033,
+  "vella": "      <example sent_eng=\"a quite and removed situation\" sent_cat=\"un lloc retirat i remot\" />",
+  "nova": "      <example sent_eng=\"a quiet and removed situation\" sent_cat=\"un lloc retirat i remot\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0117",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 15038,
+  "vella": "      <example sent_eng=\"a quite life\" sent_cat=\"una vida anodina\" />",
+  "nova": "      <example sent_eng=\"a quiet life\" sent_cat=\"una vida anodina\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0118",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 15050,
+  "vella": "      <example sent_eng=\"a neat and quite person\" sent_cat=\"una persona polida i discreta\" />",
+  "nova": "      <example sent_eng=\"a neat and quiet person\" sent_cat=\"una persona polida i discreta\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0119",
+  "tipus": "correcció v4",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 15055,
+  "vella": "      <example sent_eng=\"a quite strength\" sent_cat=\"una fortalesa serena\" />",
+  "nova": "      <example sent_eng=\"a quiet strength\" sent_cat=\"una fortalesa serena\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0122",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 16680,
+  "vella": "      <eng class=\"adj\">shriveled</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"US\">shriveled</eng>",
+  "que": "«shriveled» + US"
+ },
+ {
+  "id": "R0122",
+  "tipus": "D08 regió",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 16681,
+  "vella": "      <eng class=\"adj\">shrivelled</eng>",
+  "nova": "      <eng class=\"adj\" tags=\"UK\">shrivelled</eng>",
+  "que": "«shrivelled» + UK"
+ },
+ {
+  "id": "R0123",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 16943,
+  "vella": "      <eng class=\"n\">sinking</eng>",
+  "nova": "      <eng class=\"adj\">sinking</eng>",
+  "que": "«sinking» n → adj"
+ },
+ {
+  "id": "R0124",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17181,
+  "vella": "      <eng class=\"n\">smiling</eng>",
+  "nova": "      <eng class=\"adj\">smiling</eng>",
+  "que": "«smiling» n → adj"
+ },
+ {
+  "id": "R0125",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17342,
+  "vella": "      <eng class=\"n\">soft</eng>",
+  "nova": "      <eng class=\"adj\">soft</eng>",
+  "que": "«soft» n → adj"
+ },
+ {
+  "id": "R0126",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17405,
+  "vella": "      <eng class=\"n\">solid</eng>",
+  "nova": "      <eng class=\"adj\">solid</eng>",
+  "que": "«solid» n → adj"
+ },
+ {
+  "id": "R0127",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17511,
+  "vella": "      <eng class=\"n\">sound</eng>",
+  "nova": "      <eng class=\"adj\">sound</eng>",
+  "que": "«sound» n → adj"
+ },
+ {
+  "id": "R0128",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17587,
+  "vella": "      <eng class=\"n\">spare</eng>",
+  "nova": "      <eng class=\"adj\">spare</eng>",
+  "que": "«spare» n → adj"
+ },
+ {
+  "id": "R0129",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17620,
+  "vella": "      <eng class=\"n\">special</eng>",
+  "nova": "      <eng class=\"adj\">special</eng>",
+  "que": "«special» n → adj"
+ },
+ {
+  "id": "R0130",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17638,
+  "vella": "      <eng class=\"n\">specific</eng>",
+  "nova": "      <eng class=\"adj\">specific</eng>",
+  "que": "«specific» n → adj"
+ },
+ {
+  "id": "R0131",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17722,
+  "vella": "      <eng class=\"n\">spooky</eng>",
+  "nova": "      <eng class=\"adj\">spooky</eng>",
+  "que": "«spooky» n → adj"
+ },
+ {
+  "id": "R0132",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17732,
+  "vella": "      <eng class=\"n\">spreading</eng>",
+  "nova": "      <eng class=\"adj\">spreading</eng>",
+  "que": "«spreading» n → adj"
+ },
+ {
+  "id": "R0133",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17737,
+  "vella": "      <eng class=\"n\">spreading</eng>",
+  "nova": "      <eng class=\"adj\">spreading</eng>",
+  "que": "«spreading» n → adj"
+ },
+ {
+  "id": "R0134",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17781,
+  "vella": "      <eng class=\"n\">stable</eng>",
+  "nova": "      <eng class=\"adj\">stable</eng>",
+  "que": "«stable» n → adj"
+ },
+ {
+  "id": "R0135",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17820,
+  "vella": "      <eng class=\"n\">static</eng>",
+  "nova": "      <eng class=\"adj\">static</eng>",
+  "que": "«static» n → adj"
+ },
+ {
+  "id": "R0136",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17849,
+  "vella": "      <eng class=\"n\">steady</eng>",
+  "nova": "      <eng class=\"adj\">steady</eng>",
+  "que": "«steady» n → adj"
+ },
+ {
+  "id": "R0137",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17853,
+  "vella": "      <eng class=\"n\">steady</eng>",
+  "nova": "      <eng class=\"adj\">steady</eng>",
+  "que": "«steady» n → adj"
+ },
+ {
+  "id": "R0138",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17858,
+  "vella": "      <eng class=\"n\">steady</eng>",
+  "nova": "      <eng class=\"adj\">steady</eng>",
+  "que": "«steady» n → adj"
+ },
+ {
+  "id": "R0139",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17863,
+  "vella": "      <eng class=\"n\">steady</eng>",
+  "nova": "      <eng class=\"adj\">steady</eng>",
+  "que": "«steady» n → adj"
+ },
+ {
+  "id": "R0140",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17867,
+  "vella": "      <eng class=\"n\">steady</eng>",
+  "nova": "      <eng class=\"adj\">steady</eng>",
+  "que": "«steady» n → adj"
+ },
+ {
+  "id": "R0141",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17871,
+  "vella": "      <eng class=\"n\">steady</eng>",
+  "nova": "      <eng class=\"adj\">steady</eng>",
+  "que": "«steady» n → adj"
+ },
+ {
+  "id": "R0142",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17886,
+  "vella": "      <eng class=\"n\">stern</eng>",
+  "nova": "      <eng class=\"adj\">stern</eng>",
+  "que": "«stern» n → adj"
+ },
+ {
+  "id": "R0143",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17890,
+  "vella": "      <eng class=\"n\">stern</eng>",
+  "nova": "      <eng class=\"adj\">stern</eng>",
+  "que": "«stern» n → adj"
+ },
+ {
+  "id": "R0144",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17895,
+  "vella": "      <eng class=\"n\">stern</eng>",
+  "nova": "      <eng class=\"adj\">stern</eng>",
+  "que": "«stern» n → adj"
+ },
+ {
+  "id": "R0146",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17926,
+  "vella": "      <eng class=\"n\">stiff</eng>",
+  "nova": "      <eng class=\"adj\">stiff</eng>",
+  "que": "«stiff» n → adj"
+ },
+ {
+  "id": "R0147",
+  "tipus": "D05 POS",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 17931,
+  "vella": "      <eng class=\"n\">stiff</eng>",
+  "nova": "      <eng class=\"adj\">stiff</eng>",
+  "que": "«stiff» n → adj"
+ },
+ {
+  "id": "R0148",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 18764,
+  "vella": "      <example sent_eng=\"a tiny amounyt of money\" sent_cat=\"una sima de diners ínfima\" />",
+  "nova": "      <example sent_eng=\"a tiny amount of money\" sent_cat=\"una sima de diners ínfima\" />",
+  "que": "«amounyt» → «amount»"
+ },
+ {
+  "id": "R0149",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 19268,
+  "vella": "      <example sent_eng=\"unblanced design\" sent_cat=\"disseny no equilibrat\" />",
+  "nova": "      <example sent_eng=\"unbalanced design\" sent_cat=\"disseny no equilibrat\" />",
+  "que": "«unblanced» → «unbalanced»"
+ },
+ {
+  "id": "R0150",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 20006,
+  "vella": "      <example sent_eng=\"voluputuous decoration\" sent_cat=\"decoració sumptuosa\" />",
+  "nova": "      <example sent_eng=\"voluptuous decoration\" sent_cat=\"decoració sumptuosa\" />",
+  "que": "«voluputuous» → «voluptuous»"
+ },
+ {
+  "id": "R0151",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 20397,
+  "vella": "      <cat class=\"adj\" feminine=\"debiitada\">debilitat</cat>",
+  "nova": "      <cat class=\"adj\" feminine=\"debilitada\">debilitat</cat>",
+  "que": "«debiitada» → «debilitada»"
+ },
+ {
+  "id": "R0152",
+  "tipus": "D03 typo",
+  "fitxer": "adjectives-to-check-3.xml",
+  "linia": 20557,
+  "vella": "      <example sent_eng=\"faithgul heart\" sent_cat=\"cor abnegat\" />",
+  "nova": "      <example sent_eng=\"faithful heart\" sent_cat=\"cor abnegat\" />",
+  "que": "«faithgul» → «faithful»"
+ },
+ {
+  "id": "R0154",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "adverbs.xml",
+  "linia": 2212,
+  "vella": "      <eng class=\"v\" grammar=\"aux\">do</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"aux\">to do</eng>",
+  "que": "«do» → «to do»"
+ },
+ {
+  "id": "R0157",
+  "tipus": "D03 typo",
+  "fitxer": "adverbs.xml",
+  "linia": 10192,
+  "vella": "      <eng class=\"adv\">excrutiatingly</eng>",
+  "nova": "      <eng class=\"adv\">excruciatingly</eng>",
+  "que": "«excrutiatingly» → «excruciatingly»"
+ },
+ {
+  "id": "R0158",
+  "tipus": "D03 typo",
+  "fitxer": "adverbs.xml",
+  "linia": 12931,
+  "vella": "      <example sent_eng=\"I coudn't convince her, however hard I tried.\" sent_cat=\"No la vaig poder convèncer per molt que m'hi escarrassés.\" />",
+  "nova": "      <example sent_eng=\"I couldn't convince her, however hard I tried.\" sent_cat=\"No la vaig poder convèncer per molt que m'hi escarrassés.\" />",
+  "que": "«coudn't» → «couldn't»"
+ },
+ {
+  "id": "R0163",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "expressions.xml",
+  "linia": 1916,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">feel one's oats</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to feel one's oats</eng>",
+  "que": "«feel one's oats» → «to feel one's oats»"
+ },
+ {
+  "id": "R0164",
+  "tipus": "D11 expr amb 'to'",
+  "fitxer": "expressions.xml",
+  "linia": 2106,
+  "vella": "      <eng class=\"expr\">to blown someone's mind</eng>",
+  "nova": "      <eng class=\"expr\">to blow someone's mind</eng>",
+  "que": "«to blown» → «to blow»"
+ },
+ {
+  "id": "R0165",
+  "tipus": "D17 tags",
+  "fitxer": "expressions.xml",
+  "linia": 2209,
+  "vella": "      <eng class=\"expr\" tags=\"argot\">go ape</eng>",
+  "nova": "      <eng class=\"expr\" tags=\"slang\">go ape</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0165",
+  "tipus": "D17 tags",
+  "fitxer": "expressions.xml",
+  "linia": 2211,
+  "vella": "      <eng class=\"expr\" tags=\"argot\">to go ballistic</eng>",
+  "nova": "      <eng class=\"expr\" tags=\"slang\">to go ballistic</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0167",
+  "tipus": "D17 tags",
+  "fitxer": "expressions.xml",
+  "linia": 2217,
+  "vella": "      <eng class=\"expr\" tags=\"argot\">go ballistic</eng>",
+  "nova": "      <eng class=\"expr\" tags=\"slang\">go ballistic</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0168",
+  "tipus": "correcció v4",
+  "fitxer": "expressions.xml",
+  "linia": 2384,
+  "vella": "      <example sent_eng=\"\" sent_cat=\"\" />",
+  "nova": null,
+  "que": "correcció de la v4: treure l'element"
+ },
+ {
+  "id": "R0169",
+  "tipus": "D03 typo",
+  "fitxer": "expressions.xml",
+  "linia": 2756,
+  "vella": "      <eng class=\"expr\">to have it comming</eng>",
+  "nova": "      <eng class=\"expr\">to have it coming</eng>",
+  "que": "«comming» → «coming»"
+ },
+ {
+  "id": "R0170",
+  "tipus": "D17 tags",
+  "fitxer": "interjections.xml",
+  "linia": 281,
+  "vella": "      <eng class=\"ij\" tags=\"argot\">yeah</eng>",
+  "nova": "      <eng class=\"ij\" tags=\"slang\">yeah</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0170",
+  "tipus": "D17 tags",
+  "fitxer": "interjections.xml",
+  "linia": 282,
+  "vella": "      <eng class=\"ij\" tags=\"argot\">yep</eng>",
+  "nova": "      <eng class=\"ij\" tags=\"slang\">yep</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0170",
+  "tipus": "D17 tags",
+  "fitxer": "interjections.xml",
+  "linia": 283,
+  "vella": "      <eng class=\"ij\" tags=\"argot\">uh-huh</eng>",
+  "nova": "      <eng class=\"ij\" tags=\"slang\">uh-huh</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0173",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 446,
+  "vella": "      <cat class=\"f\">joc</cat>",
+  "nova": "      <cat class=\"m\">joc</cat>",
+  "que": "«joc» f → m"
+ },
+ {
+  "id": "R0174",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 3025,
+  "vella": "      <eng class=\"n\">historicization</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">historicization</eng>",
+  "que": "«historicization» + US"
+ },
+ {
+  "id": "R0174",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 3026,
+  "vella": "      <eng class=\"n\">historicisation</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">historicisation</eng>",
+  "que": "«historicisation» + UK"
+ },
+ {
+  "id": "R0175",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 3502,
+  "vella": "      <eng class=\"n\" primary=\"yes\">encyclopedism</eng>",
+  "nova": "      <eng class=\"n\" primary=\"yes\" tags=\"US\">encyclopedism</eng>",
+  "que": "«encyclopedism» + US"
+ },
+ {
+  "id": "R0175",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 3503,
+  "vella": "      <eng class=\"n\">encyclopaedism</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">encyclopaedism</eng>",
+  "que": "«encyclopaedism» + UK"
+ },
+ {
+  "id": "R0176",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 4231,
+  "vella": "      <cat class=\"m\">complicació</cat>",
+  "nova": "      <cat class=\"f\">complicació</cat>",
+  "que": "«complicació» m → f"
+ },
+ {
+  "id": "R0177",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 4274,
+  "vella": "      <eng class=\"n\" primary=\"yes\">paleobiology</eng>",
+  "nova": "      <eng class=\"n\" primary=\"yes\" tags=\"US\">paleobiology</eng>",
+  "que": "«paleobiology» + US"
+ },
+ {
+  "id": "R0177",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 4275,
+  "vella": "      <eng class=\"n\">palaeobiology</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">palaeobiology</eng>",
+  "que": "«palaeobiology» + UK"
+ },
+ {
+  "id": "R0178",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 4279,
+  "vella": "      <eng class=\"n\" primary=\"yes\">paleogeography</eng>",
+  "nova": "      <eng class=\"n\" primary=\"yes\" tags=\"US\">paleogeography</eng>",
+  "que": "«paleogeography» + US"
+ },
+ {
+  "id": "R0178",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 4280,
+  "vella": "      <eng class=\"n\">palaeogeography</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">palaeogeography</eng>",
+  "que": "«palaeogeography» + UK"
+ },
+ {
+  "id": "R0179",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 4284,
+  "vella": "      <eng class=\"n\" primary=\"yes\">paleozoology</eng>",
+  "nova": "      <eng class=\"n\" primary=\"yes\" tags=\"US\">paleozoology</eng>",
+  "que": "«paleozoology» + US"
+ },
+ {
+  "id": "R0179",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 4285,
+  "vella": "      <eng class=\"n\">palaeozoology</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">palaeozoology</eng>",
+  "que": "«palaeozoology» + UK"
+ },
+ {
+  "id": "R0180",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 4791,
+  "vella": "      <eng class=\"n\" tags=\"UK\">specializer</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">specializer</eng>",
+  "que": "«specializer»: US ↔ UK"
+ },
+ {
+  "id": "R0180",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 4792,
+  "vella": "      <eng class=\"n\" tags=\"US\">specialiser</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">specialiser</eng>",
+  "que": "«specialiser»: US ↔ UK"
+ },
+ {
+  "id": "R0181",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 4917,
+  "vella": "      <cat class=\"f\">espectacle</cat>",
+  "nova": "      <cat class=\"m\">espectacle</cat>",
+  "que": "«espectacle» f → m"
+ },
+ {
+  "id": "R0182",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-0.xml",
+  "linia": 5423,
+  "vella": "      <eng class=\"n\">reflection</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">reflection</eng>",
+  "que": "«reflection» + US"
+ },
+ {
+  "id": "R0183",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 7917,
+  "vella": "      <cat class=\"f\">avorriment</cat>",
+  "nova": "      <cat class=\"m\">avorriment</cat>",
+  "que": "«avorriment» f → m"
+ },
+ {
+  "id": "R0184",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 11791,
+  "vella": "      <eng class=\"n\">haematite</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">haematite</eng>",
+  "que": "«haematite» + UK"
+ },
+ {
+  "id": "R0184",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 11792,
+  "vella": "      <eng class=\"n\">hematite</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">hematite</eng>",
+  "que": "«hematite» + US"
+ },
+ {
+  "id": "R0185",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 11818,
+  "vella": "      <cat class=\"m\">premonició</cat>",
+  "nova": "      <cat class=\"f\">premonició</cat>",
+  "que": "«premonició» m → f"
+ },
+ {
+  "id": "R0186",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 11868,
+  "vella": "      <example sent_eng=\"the gnomon of a sundial\" sent_cat=\"l'estil d'un rellote de sol\" />",
+  "nova": "      <example sent_eng=\"the gnomon of a sundial\" sent_cat=\"l'estil d'un rellotge de sol\" />",
+  "que": "«rellote» → «rellotge»"
+ },
+ {
+  "id": "R0187",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 12053,
+  "vella": "      <cat class=\"m\">criada</cat>",
+  "nova": "      <cat class=\"f\">criada</cat>",
+  "que": "«criada» m → f"
+ },
+ {
+  "id": "R0188",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 12649,
+  "vella": "      <cat class=\"m\">audiència</cat>",
+  "nova": "      <cat class=\"f\">audiència</cat>",
+  "que": "«audiència» m → f"
+ },
+ {
+  "id": "R0189",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 13669,
+  "vella": "      <eng class=\"n\">groomin cream</eng>",
+  "nova": "      <eng class=\"n\">grooming cream</eng>",
+  "que": "«groomin cream» → «grooming cream»"
+ },
+ {
+  "id": "R0190",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 14489,
+  "vella": "      <eng class=\"n\" primary=\"yes\">epilogue</eng>",
+  "nova": "      <eng class=\"n\" primary=\"yes\" tags=\"UK\">epilogue</eng>",
+  "que": "«epilogue» + UK"
+ },
+ {
+  "id": "R0190",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 14490,
+  "vella": "      <eng class=\"n\" tags=\"rare\">epilog</eng>",
+  "nova": "      <eng class=\"n\" tags=\"rare US\">epilog</eng>",
+  "que": "«epilog» + US"
+ },
+ {
+  "id": "R0191",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 14525,
+  "vella": "      <cat class=\"f\">dona de virtud dubtosa</cat>",
+  "nova": "      <cat class=\"f\">dona de virtut dubtosa</cat>",
+  "que": "«virtud» → «virtut»"
+ },
+ {
+  "id": "R0192",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 15000,
+  "vella": "      <eng class=\"n\" primary=\"yes\">chameleon</eng>",
+  "nova": "      <eng class=\"n\" primary=\"yes\" tags=\"US\">chameleon</eng>",
+  "que": "«chameleon» + US"
+ },
+ {
+  "id": "R0192",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 15001,
+  "vella": "      <eng class=\"n\">chamaeleon</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">chamaeleon</eng>",
+  "que": "«chamaeleon» + UK"
+ },
+ {
+  "id": "R0193",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 15352,
+  "vella": "      <example sent_eng=\"the heigth of a triangle\" sent_cat=\"l'altura d'un triangle\" />",
+  "nova": "      <example sent_eng=\"the height of a triangle\" sent_cat=\"l'altura d'un triangle\" />",
+  "que": "«heigth» → «height»"
+ },
+ {
+  "id": "R0194",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 15402,
+  "vella": "      <eng class=\"n\" primary=\"yes\">bister</eng>",
+  "nova": "      <eng class=\"n\" primary=\"yes\" tags=\"US\">bister</eng>",
+  "que": "«bister» + US"
+ },
+ {
+  "id": "R0194",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 15403,
+  "vella": "      <eng class=\"n\">bistre</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">bistre</eng>",
+  "que": "«bistre» + UK"
+ },
+ {
+  "id": "R0195",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 16678,
+  "vella": "      <cat class=\"m\" feminine=\"enginyera tènica\">enginyer tècnic</cat>",
+  "nova": "      <cat class=\"m\" feminine=\"enginyera tècnica\">enginyer tècnic</cat>",
+  "que": "«tènica» → «tècnica»"
+ },
+ {
+  "id": "R0196",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 19819,
+  "vella": "      <eng class=\"n\">prenuntial</eng>",
+  "nova": "      <eng class=\"n\">prenuptial</eng>",
+  "que": "«prenuntial» → «prenuptial»"
+ },
+ {
+  "id": "R0197",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 19856,
+  "vella": "      <cat class=\"mf\" no_lemma=\"yes\">que té un habitage en propietat</cat>",
+  "nova": "      <cat class=\"mf\" no_lemma=\"yes\">que té un habitatge en propietat</cat>",
+  "que": "«habitage» → «habitatge»"
+ },
+ {
+  "id": "R0198",
+  "tipus": "D07 duplicat",
+  "fitxer": "nouns-0.xml",
+  "linia": 19892,
+  "vella": "      <cat class=\"f\">amígdala</cat>",
+  "nova": null,
+  "que": "treure el duplicat «amígdala»"
+ },
+ {
+  "id": "R0199",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 21076,
+  "vella": "      <cat class=\"m\" tags=\"figurat\">creu</cat>",
+  "nova": "      <cat class=\"f\" tags=\"figurat\">creu</cat>",
+  "que": "«creu» m → f"
+ },
+ {
+  "id": "R0200",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 21177,
+  "vella": "      <cat class=\"f\">aixecament</cat>",
+  "nova": "      <cat class=\"m\">aixecament</cat>",
+  "que": "«aixecament» f → m"
+ },
+ {
+  "id": "R0201",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "nouns-0.xml",
+  "linia": 22161,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">teleport</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to teleport</eng>",
+  "que": "«teleport» → «to teleport»"
+ },
+ {
+  "id": "R0202",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 22912,
+  "vella": "      <cat class=\"f\">retard</cat>",
+  "nova": "      <cat class=\"m\">retard</cat>",
+  "que": "«retard» f → m"
+ },
+ {
+  "id": "R0203",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 23930,
+  "vella": "      <eng class=\"n\">retrival practice</eng>",
+  "nova": "      <eng class=\"n\">retrieval practice</eng>",
+  "que": "«retrival» → «retrieval»"
+ },
+ {
+  "id": "R0204",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 24786,
+  "vella": "      <eng class=\"n\" tags=\"UK\">feminization</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK US\">feminization</eng>",
+  "que": "«feminization» + US"
+ },
+ {
+  "id": "R0205",
+  "tipus": "correcció v4",
+  "fitxer": "nouns-0.xml",
+  "linia": 25102,
+  "vella": "      <eng class=\"n\">primary hipoadrenocorticism</eng>",
+  "nova": "      <eng class=\"n\" primary=\"yes\">primary hypoadrenocorticism</eng>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0206",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 26472,
+  "vella": "      <eng class=\"n\">paean</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">paean</eng>",
+  "que": "«paean» + UK"
+ },
+ {
+  "id": "R0206",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 26473,
+  "vella": "      <eng class=\"n\">pean</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">pean</eng>",
+  "que": "«pean» + US"
+ },
+ {
+  "id": "R0207",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 26978,
+  "vella": "      <cat class=\"f\">triplet</cat>",
+  "nova": "      <cat class=\"m\">triplet</cat>",
+  "que": "«triplet» f → m"
+ },
+ {
+  "id": "R0208",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 27660,
+  "vella": "      <cat class=\"f\">contacte</cat>",
+  "nova": "      <cat class=\"m\">contacte</cat>",
+  "que": "«contacte» f → m"
+ },
+ {
+  "id": "R0209",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 28447,
+  "vella": "      <cat class=\"m\" tags=\"vulgar\">ullera</cat>",
+  "nova": "      <cat class=\"f\" tags=\"vulgar\">ullera</cat>",
+  "que": "«ullera» m → f"
+ },
+ {
+  "id": "R0210",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 29214,
+  "vella": "      <cat class=\"m\">suggestió</cat>",
+  "nova": "      <cat class=\"f\">suggestió</cat>",
+  "que": "«suggestió» m → f"
+ },
+ {
+  "id": "R0211",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 29631,
+  "vella": "      <eng class=\"n\">adeath nnouncement</eng>",
+  "nova": "      <eng class=\"n\">adeath announcement</eng>",
+  "que": "«nnouncement» → «announcement»"
+ },
+ {
+  "id": "R0212",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 30545,
+  "vella": "      <eng class=\"n\" tags=\"US\">pixelisation</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">pixelisation</eng>",
+  "que": "«pixelisation»: US ↔ UK"
+ },
+ {
+  "id": "R0212",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 30546,
+  "vella": "      <eng class=\"n\" tags=\"UK\">pixelization</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">pixelization</eng>",
+  "que": "«pixelization»: US ↔ UK"
+ },
+ {
+  "id": "R0213",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 31747,
+  "vella": "      <cat class=\"m\">crueltat</cat>",
+  "nova": "      <cat class=\"f\">crueltat</cat>",
+  "que": "«crueltat» m → f"
+ },
+ {
+  "id": "R0214",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 31785,
+  "vella": "      <cat class=\"m\">revenja</cat>",
+  "nova": "      <cat class=\"f\">revenja</cat>",
+  "que": "«revenja» m → f"
+ },
+ {
+  "id": "R0215",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 38332,
+  "vella": "      <cat class=\"f\">desafiament</cat>",
+  "nova": "      <cat class=\"m\">desafiament</cat>",
+  "que": "«desafiament» f → m"
+ },
+ {
+  "id": "R0216",
+  "tipus": "correcció v4",
+  "fitxer": "nouns-0.xml",
+  "linia": 40968,
+  "vella": "      <example sent_eng=\"the grosser senses are sight and hearing\" sent_cat=\"els sentits superiors són la vista i l'oïda\" />",
+  "nova": "      <example sent_eng=\"the finer senses are sight and hearing\" sent_cat=\"els sentits superiors són la vista i l'oïda\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0217",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 41930,
+  "vella": "      <eng class=\"n\">femtometer</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">femtometer</eng>",
+  "que": "«femtometer» + US"
+ },
+ {
+  "id": "R0217",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 41931,
+  "vella": "      <eng class=\"n\">femtometre</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">femtometre</eng>",
+  "que": "«femtometre» + UK"
+ },
+ {
+  "id": "R0218",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 42922,
+  "vella": "      <cat class=\"m\">llengüeta</cat>",
+  "nova": "      <cat class=\"f\">llengüeta</cat>",
+  "que": "«llengüeta» m → f"
+ },
+ {
+  "id": "R0219",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 43358,
+  "vella": "      <cat class=\"m\">panacea</cat>",
+  "nova": "      <cat class=\"f\">panacea</cat>",
+  "que": "«panacea» m → f"
+ },
+ {
+  "id": "R0220",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 44338,
+  "vella": "      <cat class=\"m\" tags=\"figurat\">font</cat>",
+  "nova": "      <cat class=\"f\" tags=\"figurat\">font</cat>",
+  "que": "«font» m → f"
+ },
+ {
+  "id": "R0221",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 45356,
+  "vella": "      <eng class=\"n\">knikerbockers</eng>",
+  "nova": "      <eng class=\"n\">knickerbockers</eng>",
+  "que": "«knikerbockers» → «knickerbockers»"
+ },
+ {
+  "id": "R0222",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 45357,
+  "vella": "      <eng class=\"n\">knikers</eng>",
+  "nova": "      <eng class=\"n\">knickers</eng>",
+  "que": "«knikers» → «knickers»"
+ },
+ {
+  "id": "R0223",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 45825,
+  "vella": "      <cat class=\"m\">tria</cat>",
+  "nova": "      <cat class=\"f\">tria</cat>",
+  "que": "«tria» m → f"
+ },
+ {
+  "id": "R0224",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 46230,
+  "vella": "      <eng class=\"n\">caroler</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">caroler</eng>",
+  "que": "«caroler» + US"
+ },
+ {
+  "id": "R0224",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 46231,
+  "vella": "      <eng class=\"n\">caroller</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">caroller</eng>",
+  "que": "«caroller» + UK"
+ },
+ {
+  "id": "R0225",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 46337,
+  "vella": "      <cat class=\"m\">advertència</cat>",
+  "nova": "      <cat class=\"f\">advertència</cat>",
+  "que": "«advertència» m → f"
+ },
+ {
+  "id": "R0227",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-0.xml",
+  "linia": 47328,
+  "vella": "      <eng class=\"n\">adulte female</eng>",
+  "nova": "      <eng class=\"n\">adult female</eng>",
+  "que": "«adulte» → «adult»"
+ },
+ {
+  "id": "R0228",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 48090,
+  "vella": "      <cat class=\"f\">rierol</cat>",
+  "nova": "      <cat class=\"m\">rierol</cat>",
+  "que": "«rierol» f → m"
+ },
+ {
+  "id": "R0229",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 48460,
+  "vella": "      <cat class=\"m\">vida</cat>",
+  "nova": "      <cat class=\"f\">vida</cat>",
+  "que": "«vida» m → f"
+ },
+ {
+  "id": "R0230",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 48549,
+  "vella": "      <cat class=\"m\" tags=\"figurat\">tramoia</cat>",
+  "nova": "      <cat class=\"f\" tags=\"figurat\">tramoia</cat>",
+  "que": "«tramoia» m → f"
+ },
+ {
+  "id": "R0231",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 50113,
+  "vella": "      <cat class=\"m\">caseta</cat>",
+  "nova": "      <cat class=\"f\">caseta</cat>",
+  "que": "«caseta» m → f"
+ },
+ {
+  "id": "R0232",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 50591,
+  "vella": "      <cat class=\"f\">bescanvi</cat>",
+  "nova": "      <cat class=\"m\">bescanvi</cat>",
+  "que": "«bescanvi» f → m"
+ },
+ {
+  "id": "R0233",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 50950,
+  "vella": "      <eng class=\"n\" tags=\"US\">theatre of war</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">theatre of war</eng>",
+  "que": "«theatre of war»: US ↔ UK"
+ },
+ {
+  "id": "R0233",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 50951,
+  "vella": "      <eng class=\"n\" tags=\"UK\">theater of war</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">theater of war</eng>",
+  "que": "«theater of war»: US ↔ UK"
+ },
+ {
+  "id": "R0234",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 51854,
+  "vella": "      <cat class=\"m\">pasta</cat>",
+  "nova": "      <cat class=\"f\">pasta</cat>",
+  "que": "«pasta» m → f"
+ },
+ {
+  "id": "R0236",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 53312,
+  "vella": "      <eng class=\"n\">eon</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">eon</eng>",
+  "que": "«eon» + US"
+ },
+ {
+  "id": "R0236",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-0.xml",
+  "linia": 53313,
+  "vella": "      <eng class=\"n\">aeon</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">aeon</eng>",
+  "que": "«aeon» + UK"
+ },
+ {
+  "id": "R0237",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 53864,
+  "vella": "      <cat class=\"m\">punta</cat>",
+  "nova": "      <cat class=\"f\">punta</cat>",
+  "que": "«punta» m → f"
+ },
+ {
+  "id": "R0238",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-0.xml",
+  "linia": 53881,
+  "vella": "      <cat class=\"f\">estremiment</cat>",
+  "nova": "      <cat class=\"m\">estremiment</cat>",
+  "que": "«estremiment» f → m"
+ },
+ {
+  "id": "R0239",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-2.xml",
+  "linia": 38,
+  "vella": "      <eng class=\"n\">eon</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">eon</eng>",
+  "que": "«eon» + US"
+ },
+ {
+  "id": "R0239",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-2.xml",
+  "linia": 39,
+  "vella": "      <eng class=\"n\">aeon</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">aeon</eng>",
+  "que": "«aeon» + UK"
+ },
+ {
+  "id": "R0240",
+  "tipus": "D01 caràcters",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 141,
+  "vella": "      <eng class=\"n\">An aventail.</eng>",
+  "nova": "      <eng class=\"n\">aventail</eng>",
+  "que": "«An aventail.» → «aventail»"
+ },
+ {
+  "id": "R0241",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 1773,
+  "vella": "      <cat class=\"m\">goma</cat>",
+  "nova": "      <cat class=\"f\">goma</cat>",
+  "que": "«goma» m → f"
+ },
+ {
+  "id": "R0242",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 1916,
+  "vella": "      <cat class=\"m\" feminine=\"jueua\" tags=\"valencià\">jueu</cat>",
+  "nova": "      <cat class=\"m\" feminine=\"jueva\" tags=\"valencià\">jueu</cat>",
+  "que": "«jueua» → «jueva»"
+ },
+ {
+  "id": "R0245",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 2443,
+  "vella": "      <eng class=\"n\">Paleolithic</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">Paleolithic</eng>",
+  "que": "«Paleolithic» + US"
+ },
+ {
+  "id": "R0245",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 2444,
+  "vella": "      <eng class=\"n\">Palaeolithic</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">Palaeolithic</eng>",
+  "que": "«Palaeolithic» + UK"
+ },
+ {
+  "id": "R0246",
+  "tipus": "D09 article",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 3239,
+  "vella": "      <eng class=\"n\">a petition</eng>",
+  "nova": "      <eng class=\"n\">petition</eng>",
+  "que": "«a petition» → «petition»"
+ },
+ {
+  "id": "R0247",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 3280,
+  "vella": "      <cat class=\"m\">humiliació</cat>",
+  "nova": "      <cat class=\"f\">humiliació</cat>",
+  "que": "«humiliació» m → f"
+ },
+ {
+  "id": "R0248",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 4188,
+  "vella": "      <eng class=\"pl_n\" tags=\"formal\">accouterments</eng>",
+  "nova": "      <eng class=\"pl_n\" tags=\"formal US\">accouterments</eng>",
+  "que": "«accouterments» + US"
+ },
+ {
+  "id": "R0249",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 4335,
+  "vella": "      <eng class=\"n\">stoodge</eng>",
+  "nova": "      <eng class=\"n\">stooge</eng>",
+  "que": "«stoodge» → «stooge»"
+ },
+ {
+  "id": "R0250",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 4924,
+  "vella": "      <cat class=\"m\">comèdia</cat>",
+  "nova": "      <cat class=\"f\">comèdia</cat>",
+  "que": "«comèdia» m → f"
+ },
+ {
+  "id": "R0251",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 4925,
+  "vella": "      <cat class=\"m\">impostura</cat>",
+  "nova": "      <cat class=\"f\">impostura</cat>",
+  "que": "«impostura» m → f"
+ },
+ {
+  "id": "R0252",
+  "tipus": "D01 caràcters",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 4973,
+  "vella": "      <cat class=\"m\" feminine=\"&gt;actriu secundària\">actor secundari</cat>",
+  "nova": "      <cat class=\"m\" feminine=\"actriu secundària\">actor secundari</cat>",
+  "que": "«>actriu secundària» → «actriu secundària»"
+ },
+ {
+  "id": "R0254",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 6105,
+  "vella": "      <eng class=\"n\">aegis</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">aegis</eng>",
+  "que": "«aegis» + UK"
+ },
+ {
+  "id": "R0254",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 6107,
+  "vella": "      <eng class=\"n\">egis</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">egis</eng>",
+  "que": "«egis» + US"
+ },
+ {
+  "id": "R0255",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 7161,
+  "vella": "      <cat class=\"m\" remark=\"Només a la costa.\">brisa</cat>",
+  "nova": "      <cat class=\"f\" remark=\"Només a la costa.\">brisa</cat>",
+  "que": "«brisa» m → f"
+ },
+ {
+  "id": "R0256",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 7482,
+  "vella": "      <cat class=\"f\">distanciament</cat>",
+  "nova": "      <cat class=\"m\">distanciament</cat>",
+  "que": "«distanciament» f → m"
+ },
+ {
+  "id": "R0257",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 7610,
+  "vella": "      <cat class=\"m\">fidelitat</cat>",
+  "nova": "      <cat class=\"f\">fidelitat</cat>",
+  "que": "«fidelitat» m → f"
+ },
+ {
+  "id": "R0258",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 7708,
+  "vella": "      <eng class=\"n\">parceling</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">parceling</eng>",
+  "que": "«parceling» + US"
+ },
+ {
+  "id": "R0258",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 7709,
+  "vella": "      <eng class=\"n\">parcelling</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">parcelling</eng>",
+  "que": "«parcelling» + UK"
+ },
+ {
+  "id": "R0259",
+  "tipus": "D07 duplicat",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 7944,
+  "vella": "      <cat class=\"m\" feminine=\"amiga\">amic</cat>",
+  "nova": null,
+  "que": "treure el duplicat «amic»"
+ },
+ {
+  "id": "R0260",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 8236,
+  "vella": "      <cat class=\"f\">cercle</cat>",
+  "nova": "      <cat class=\"m\">cercle</cat>",
+  "que": "«cercle» f → m"
+ },
+ {
+  "id": "R0261",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 8392,
+  "vella": "      <cat class=\"m\">suma</cat>",
+  "nova": "      <cat class=\"f\">suma</cat>",
+  "que": "«suma» m → f"
+ },
+ {
+  "id": "R0262",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 8953,
+  "vella": "      <cat class=\"m\">bèstia</cat>",
+  "nova": "      <cat class=\"f\">bèstia</cat>",
+  "que": "«bèstia» m → f"
+ },
+ {
+  "id": "R0263",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 9849,
+  "vella": "      <cat class=\"f\">talent</cat>",
+  "nova": "      <cat class=\"m\">talent</cat>",
+  "que": "«talent» f → m"
+ },
+ {
+  "id": "R0264",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 10533,
+  "vella": "      <eng class=\"n\">archetyp</eng>",
+  "nova": "      <eng class=\"n\">archetype</eng>",
+  "que": "«archetyp» → «archetype»"
+ },
+ {
+  "id": "R0265",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 11930,
+  "vella": "      <cat class=\"f\" after=\"de persones\">aplec</cat>",
+  "nova": "      <cat class=\"m\" after=\"de persones\">aplec</cat>",
+  "que": "«aplec» f → m"
+ },
+ {
+  "id": "R0266",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 12234,
+  "vella": "    <e done=\"yes\" src=\"\" type=\"word\" def_cat=\"acte de supoar\">",
+  "nova": "    <e done=\"yes\" src=\"\" type=\"word\" def_cat=\"acte de suposar\">",
+  "que": "«supoar» → «suposar»"
+ },
+ {
+  "id": "R0267",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 12746,
+  "vella": "      <eng class=\"n\">stewart</eng>",
+  "nova": "      <eng class=\"n\">steward</eng>",
+  "que": "«stewart» → «steward»"
+ },
+ {
+  "id": "R0270",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 14588,
+  "vella": "      <cat class=\"f\">mirador</cat>",
+  "nova": "      <cat class=\"m\">mirador</cat>",
+  "que": "«mirador» f → m"
+ },
+ {
+  "id": "R0271",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 15046,
+  "vella": "      <cat class=\"f\">braçalet</cat>",
+  "nova": "      <cat class=\"m\">braçalet</cat>",
+  "que": "«braçalet» f → m"
+ },
+ {
+  "id": "R0272",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 15079,
+  "vella": "      <cat class=\"m\" tags=\"valencià\">portada</cat>",
+  "nova": "      <cat class=\"f\" tags=\"valencià\">portada</cat>",
+  "que": "«portada» m → f"
+ },
+ {
+  "id": "R0273",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 15620,
+  "vella": "      <eng class=\"n\">continous lenghts of rails</eng>",
+  "nova": "      <eng class=\"n\">continuous lenghts of rails</eng>",
+  "que": "«continous» → «continuous»"
+ },
+ {
+  "id": "R0274",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 15879,
+  "vella": "      <eng class=\"n\">barriere</eng>",
+  "nova": "      <eng class=\"n\">barrier</eng>",
+  "que": "«barriere» → «barrier»"
+ },
+ {
+  "id": "R0275",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 15886,
+  "vella": "      <cat class=\"f\">parapet</cat>",
+  "nova": "      <cat class=\"m\">parapet</cat>",
+  "que": "«parapet» f → m"
+ },
+ {
+  "id": "R0277",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 17209,
+  "vella": "      <cat class=\"f\">tema</cat>",
+  "nova": "      <cat class=\"m\">tema</cat>",
+  "que": "«tema» f → m"
+ },
+ {
+  "id": "R0278",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 17667,
+  "vella": "      <cat class=\"m\">persona</cat>",
+  "nova": "      <cat class=\"f\">persona</cat>",
+  "que": "«persona» m → f"
+ },
+ {
+  "id": "R0279",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18185,
+  "vella": "      <cat class=\"m\">predisposició</cat>",
+  "nova": "      <cat class=\"f\">predisposició</cat>",
+  "que": "«predisposició» m → f"
+ },
+ {
+  "id": "R0280",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18186,
+  "vella": "      <cat class=\"m\">tirada</cat>",
+  "nova": "      <cat class=\"f\">tirada</cat>",
+  "que": "«tirada» m → f"
+ },
+ {
+  "id": "R0281",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18227,
+  "vella": "      <cat class=\"m\">aflicció</cat>",
+  "nova": "      <cat class=\"f\">aflicció</cat>",
+  "que": "«aflicció» m → f"
+ },
+ {
+  "id": "R0282",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18307,
+  "vella": "      <cat class=\"f\" feminine=\"promesa\">promès</cat>",
+  "nova": "      <cat class=\"m\" feminine=\"promesa\">promès</cat>",
+  "que": "«promès» f → m"
+ },
+ {
+  "id": "R0283",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18488,
+  "vella": "      <cat class=\"m\">aposta</cat>",
+  "nova": "      <cat class=\"f\">aposta</cat>",
+  "que": "«aposta» m → f"
+ },
+ {
+  "id": "R0284",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18878,
+  "vella": "      <eng class=\"n\">biocenose</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">biocenose</eng>",
+  "que": "«biocenose» + US"
+ },
+ {
+  "id": "R0284",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18880,
+  "vella": "      <eng class=\"n\">biocoenose</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">biocoenose</eng>",
+  "que": "«biocoenose» + UK"
+ },
+ {
+  "id": "R0285",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18879,
+  "vella": "      <eng class=\"n\">biocenosis</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">biocenosis</eng>",
+  "que": "«biocenosis» + US"
+ },
+ {
+  "id": "R0285",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18881,
+  "vella": "      <eng class=\"n\">biocoenosis</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">biocoenosis</eng>",
+  "que": "«biocoenosis» + UK"
+ },
+ {
+  "id": "R0286",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18994,
+  "vella": "      <eng class=\"n\">biogeocenosis</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">biogeocenosis</eng>",
+  "que": "«biogeocenosis» + US"
+ },
+ {
+  "id": "R0286",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 18995,
+  "vella": "      <eng class=\"n\">biogeocoenosis</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">biogeocoenosis</eng>",
+  "que": "«biogeocoenosis» + UK"
+ },
+ {
+  "id": "R0287",
+  "tipus": "correcció v4",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 19192,
+  "vella": "      <eng class=\"n\">origen</eng>",
+  "nova": "      <eng class=\"n\">origin</eng>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0288",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 19383,
+  "vella": "      <cat class=\"m\" feminine=\"enemig acèrrima\">enemic acèrrim</cat>",
+  "nova": "      <cat class=\"m\" feminine=\"enemiga acèrrima\">enemic acèrrim</cat>",
+  "que": "«enemig» → «enemiga»"
+ },
+ {
+  "id": "R0290",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 21248,
+  "vella": "      <eng class=\"n\">eubstance</eng>",
+  "nova": "      <eng class=\"n\">substance</eng>",
+  "que": "«eubstance» → «substance»"
+ },
+ {
+  "id": "R0291",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 21640,
+  "vella": "      <cat class=\"m\">bestiesa</cat>",
+  "nova": "      <cat class=\"f\">bestiesa</cat>",
+  "que": "«bestiesa» m → f"
+ },
+ {
+  "id": "R0292",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 21911,
+  "vella": "      <cat class=\"m\" tags=\"figurat\">benedicció</cat>",
+  "nova": "      <cat class=\"f\" tags=\"figurat\">benedicció</cat>",
+  "que": "«benedicció» m → f"
+ },
+ {
+  "id": "R0293",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 22153,
+  "vella": "      <cat class=\"f\">forat</cat>",
+  "nova": "      <cat class=\"m\">forat</cat>",
+  "que": "«forat» f → m"
+ },
+ {
+  "id": "R0294",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 22329,
+  "vella": "      <example sent_eng=\"botle of beer\" sent_cat=\"mitjana de cervesa\" />",
+  "nova": "      <example sent_eng=\"bottle of beer\" sent_cat=\"mitjana de cervesa\" />",
+  "que": "«botle» → «bottle»"
+ },
+ {
+  "id": "R0296",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 22549,
+  "vella": "      <cat class=\"f\">do</cat>",
+  "nova": "      <cat class=\"m\">do</cat>",
+  "que": "«do» f → m"
+ },
+ {
+  "id": "R0297",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 23344,
+  "vella": "      <cat class=\"m\">branca</cat>",
+  "nova": "      <cat class=\"f\">branca</cat>",
+  "que": "«branca» m → f"
+ },
+ {
+  "id": "R0298",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 23470,
+  "vella": "      <cat class=\"m\">salsitxa</cat>",
+  "nova": "      <cat class=\"f\">salsitxa</cat>",
+  "que": "«salsitxa» m → f"
+ },
+ {
+  "id": "R0299",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 23583,
+  "vella": "      <cat class=\"m\">envergadura</cat>",
+  "nova": "      <cat class=\"f\">envergadura</cat>",
+  "que": "«envergadura» m → f"
+ },
+ {
+  "id": "R0300",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 24063,
+  "vella": "      <cat class=\"m\">cria</cat>",
+  "nova": "      <cat class=\"f\">cria</cat>",
+  "que": "«cria» m → f"
+ },
+ {
+  "id": "R0301",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 24698,
+  "vella": "      <cat class=\"m\" feminine=\"sublaterna\">subaltern</cat>",
+  "nova": "      <cat class=\"m\" feminine=\"subalterna\">subaltern</cat>",
+  "que": "«sublaterna» → «subalterna»"
+ },
+ {
+  "id": "R0302",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 25425,
+  "vella": "      <cat class=\"m\">bulletí oficial</cat>",
+  "nova": "      <cat class=\"m\">butlletí oficial</cat>",
+  "que": "«bulletí» → «butlletí»"
+ },
+ {
+  "id": "R0303",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 25661,
+  "vella": "      <cat class=\"f\">nyap</cat>",
+  "nova": "      <cat class=\"m\">nyap</cat>",
+  "que": "«nyap» f → m"
+ },
+ {
+  "id": "R0305",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 26118,
+  "vella": "      <cat class=\"m\">qüestió</cat>",
+  "nova": "      <cat class=\"f\">qüestió</cat>",
+  "que": "«qüestió» m → f"
+ },
+ {
+  "id": "R0306",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 26233,
+  "vella": "      <eng class=\"n\">buthcery</eng>",
+  "nova": "      <eng class=\"n\">butchery</eng>",
+  "que": "«buthcery» → «butchery»"
+ },
+ {
+  "id": "R0307",
+  "tipus": "D17 tags",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 26665,
+  "vella": "      <eng class=\"n\" tags=\"argot UK\">chippy</eng>",
+  "nova": "      <eng class=\"n\" tags=\"slang UK\">chippy</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0308",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 26885,
+  "vella": "      <cat class=\"m\">cadència</cat>",
+  "nova": "      <cat class=\"f\">cadència</cat>",
+  "que": "«cadència» m → f"
+ },
+ {
+  "id": "R0309",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 27194,
+  "vella": "      <eng class=\"n\">standardization</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">standardization</eng>",
+  "que": "«standardization» + US"
+ },
+ {
+  "id": "R0309",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 27195,
+  "vella": "      <eng class=\"n\">standardisation</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">standardisation</eng>",
+  "que": "«standardisation» + UK"
+ },
+ {
+  "id": "R0310",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 27324,
+  "vella": "      <eng class=\"n\">dialing</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">dialing</eng>",
+  "que": "«dialing» + US"
+ },
+ {
+  "id": "R0310",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 27325,
+  "vella": "      <eng class=\"n\">dialling</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">dialling</eng>",
+  "que": "«dialling» + UK"
+ },
+ {
+  "id": "R0311",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 27398,
+  "vella": "      <cat class=\"m\">intervenció</cat>",
+  "nova": "      <cat class=\"f\">intervenció</cat>",
+  "que": "«intervenció» m → f"
+ },
+ {
+  "id": "R0312",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 28862,
+  "vella": "      <cat class=\"m\">atenció</cat>",
+  "nova": "      <cat class=\"f\">atenció</cat>",
+  "que": "«atenció» m → f"
+ },
+ {
+  "id": "R0313",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 29015,
+  "vella": "      <cat class=\"f\">corc</cat>",
+  "nova": "      <cat class=\"m\">corc</cat>",
+  "que": "«corc» f → m"
+ },
+ {
+  "id": "R0314",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 29659,
+  "vella": "      <cat class=\"f\">cas</cat>",
+  "nova": "      <cat class=\"m\">cas</cat>",
+  "que": "«cas» f → m"
+ },
+ {
+  "id": "R0315",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 29759,
+  "vella": "      <cat class=\"m\">bota</cat>",
+  "nova": "      <cat class=\"f\">bota</cat>",
+  "que": "«bota» m → f"
+ },
+ {
+  "id": "R0316",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 29919,
+  "vella": "      <cat class=\"m\">escaiola</cat>",
+  "nova": "      <cat class=\"f\">escaiola</cat>",
+  "que": "«escaiola» m → f"
+ },
+ {
+  "id": "R0317",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 30367,
+  "vella": "      <cat class=\"m\">pausa</cat>",
+  "nova": "      <cat class=\"f\">pausa</cat>",
+  "que": "«pausa» m → f"
+ },
+ {
+  "id": "R0319",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 31555,
+  "vella": "      <cat class=\"f\">llit</cat>",
+  "nova": "      <cat class=\"m\">llit</cat>",
+  "que": "«llit» f → m"
+ },
+ {
+  "id": "R0320",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 31871,
+  "vella": "      <cat class=\"m\">càrrega</cat>",
+  "nova": "      <cat class=\"f\">càrrega</cat>",
+  "que": "«càrrega» m → f"
+ },
+ {
+  "id": "R0321",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 31912,
+  "vella": "      <cat class=\"f\">càrrec</cat>",
+  "nova": "      <cat class=\"m\">càrrec</cat>",
+  "que": "«càrrec» f → m"
+ },
+ {
+  "id": "R0322",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 32395,
+  "vella": "      <cat class=\"f\">préstec</cat>",
+  "nova": "      <cat class=\"m\">préstec</cat>",
+  "que": "«préstec» f → m"
+ },
+ {
+  "id": "R0323",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 32933,
+  "vella": "      <eng class=\"n\">chimera</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">chimera</eng>",
+  "que": "«chimera» + US"
+ },
+ {
+  "id": "R0324",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 32938,
+  "vella": "      <eng class=\"n\" tags=\"figurative\">chimera</eng>",
+  "nova": "      <eng class=\"n\" tags=\"figurative US\">chimera</eng>",
+  "que": "«chimera» + US"
+ },
+ {
+  "id": "R0325",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 32943,
+  "vella": "      <eng class=\"n\">chimera</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">chimera</eng>",
+  "que": "«chimera» + US"
+ },
+ {
+  "id": "R0326",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 33866,
+  "vella": "      <cat class=\"m\">circumstància</cat>",
+  "nova": "      <cat class=\"f\">circumstància</cat>",
+  "que": "«circumstància» m → f"
+ },
+ {
+  "id": "R0327",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 34134,
+  "vella": "      <eng class=\"n\">clamor</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">clamor</eng>",
+  "que": "«clamor» + US"
+ },
+ {
+  "id": "R0327",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 34136,
+  "vella": "      <eng class=\"n\">clamour</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">clamour</eng>",
+  "que": "«clamour» + UK"
+ },
+ {
+  "id": "R0328",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 34135,
+  "vella": "      <eng class=\"n\">clamoring</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">clamoring</eng>",
+  "que": "«clamoring» + US"
+ },
+ {
+  "id": "R0329",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 34146,
+  "vella": "      <eng class=\"n\">clamor</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">clamor</eng>",
+  "que": "«clamor» + US"
+ },
+ {
+  "id": "R0329",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 34147,
+  "vella": "      <eng class=\"n\">clamour</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">clamour</eng>",
+  "que": "«clamour» + UK"
+ },
+ {
+  "id": "R0330",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 34556,
+  "vella": "      <eng class=\"n\">clearange gauge</eng>",
+  "nova": "      <eng class=\"n\">clearance gauge</eng>",
+  "que": "«clearange» → «clearance»"
+ },
+ {
+  "id": "R0331",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 34816,
+  "vella": "      <cat class=\"f\">clímax</cat>",
+  "nova": "      <cat class=\"m\">clímax</cat>",
+  "que": "«clímax» f → m"
+ },
+ {
+  "id": "R0332",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 36460,
+  "vella": "      <cat class=\"f\">col·lapse</cat>",
+  "nova": "      <cat class=\"m\">col·lapse</cat>",
+  "que": "«col·lapse» f → m"
+ },
+ {
+  "id": "R0333",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 36654,
+  "vella": "      <cat class=\"f\">institut</cat>",
+  "nova": "      <cat class=\"m\">institut</cat>",
+  "que": "«institut» f → m"
+ },
+ {
+  "id": "R0334",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 37292,
+  "vella": "      <cat class=\"m\">tranquil·litat</cat>",
+  "nova": "      <cat class=\"f\">tranquil·litat</cat>",
+  "que": "«tranquil·litat» m → f"
+ },
+ {
+  "id": "R0335",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 37378,
+  "vella": "      <cat class=\"f\">domini</cat>",
+  "nova": "      <cat class=\"m\">domini</cat>",
+  "que": "«domini» f → m"
+ },
+ {
+  "id": "R0336",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 37720,
+  "vella": "      <cat class=\"f\">enteniment</cat>",
+  "nova": "      <cat class=\"m\">enteniment</cat>",
+  "que": "«enteniment» f → m"
+ },
+ {
+  "id": "R0337",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 38316,
+  "vella": "      <cat class=\"m\">totalitat</cat>",
+  "nova": "      <cat class=\"f\">totalitat</cat>",
+  "que": "«totalitat» m → f"
+ },
+ {
+  "id": "R0338",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 39231,
+  "vella": "      <cat class=\"m\">alteració</cat>",
+  "nova": "      <cat class=\"f\">alteració</cat>",
+  "que": "«alteració» m → f"
+ },
+ {
+  "id": "R0339",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 39330,
+  "vella": "      <cat class=\"f\">desenvolupament</cat>",
+  "nova": "      <cat class=\"m\">desenvolupament</cat>",
+  "que": "«desenvolupament» f → m"
+ },
+ {
+  "id": "R0340",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 39646,
+  "vella": "      <cat class=\"m\">confluència</cat>",
+  "nova": "      <cat class=\"f\">confluència</cat>",
+  "que": "«confluència» m → f"
+ },
+ {
+  "id": "R0342",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 40062,
+  "vella": "      <cat class=\"m\">meticulositat</cat>",
+  "nova": "      <cat class=\"f\">meticulositat</cat>",
+  "que": "«meticulositat» m → f"
+ },
+ {
+  "id": "R0343",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 41066,
+  "vella": "      <cat class=\"m\">contracció</cat>",
+  "nova": "      <cat class=\"f\">contracció</cat>",
+  "que": "«contracció» m → f"
+ },
+ {
+  "id": "R0344",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 41547,
+  "vella": "      <cat class=\"f\">plec</cat>",
+  "nova": "      <cat class=\"m\">plec</cat>",
+  "que": "«plec» f → m"
+ },
+ {
+  "id": "R0345",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 42305,
+  "vella": "      <cat class=\"m\">col·lecció</cat>",
+  "nova": "      <cat class=\"f\">col·lecció</cat>",
+  "que": "«col·lecció» m → f"
+ },
+ {
+  "id": "R0346",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 42561,
+  "vella": "      <cat class=\"m\">colla</cat>",
+  "nova": "      <cat class=\"f\">colla</cat>",
+  "que": "«colla» m → f"
+ },
+ {
+  "id": "R0347",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 42692,
+  "vella": "      <cat class=\"f\">tarannà</cat>",
+  "nova": "      <cat class=\"m\">tarannà</cat>",
+  "que": "«tarannà» f → m"
+ },
+ {
+  "id": "R0348",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 43289,
+  "vella": "      <cat class=\"f\">costum</cat>",
+  "nova": "      <cat class=\"m\">costum</cat>",
+  "que": "«costum» f → m"
+ },
+ {
+  "id": "R0349",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 43487,
+  "vella": "      <cat class=\"m\">aliança</cat>",
+  "nova": "      <cat class=\"f\">aliança</cat>",
+  "que": "«aliança» m → f"
+ },
+ {
+  "id": "R0350",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 43805,
+  "vella": "      <eng class=\"n\" after=\"of a mistery\">cracking</eng>",
+  "nova": "      <eng class=\"n\" after=\"of a mystery\">cracking</eng>",
+  "que": "«mistery» → «mystery»"
+ },
+ {
+  "id": "R0351",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 43965,
+  "vella": "      <cat class=\"m\">cresta</cat>",
+  "nova": "      <cat class=\"f\">cresta</cat>",
+  "que": "«cresta» m → f"
+ },
+ {
+  "id": "R0352",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 44033,
+  "vella": "      <cat class=\"f\">rotllo</cat>",
+  "nova": "      <cat class=\"m\">rotllo</cat>",
+  "que": "«rotllo» f → m"
+ },
+ {
+  "id": "R0353",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 44334,
+  "vella": "      <cat class=\"m\">criatura</cat>",
+  "nova": "      <cat class=\"f\">criatura</cat>",
+  "que": "«criatura» m → f"
+ },
+ {
+  "id": "R0354",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 44498,
+  "vella": "      <cat class=\"m\">gola</cat>",
+  "nova": "      <cat class=\"f\">gola</cat>",
+  "que": "«gola» m → f"
+ },
+ {
+  "id": "R0355",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 45357,
+  "vella": "      <cat class=\"f\">extrem</cat>",
+  "nova": "      <cat class=\"m\">extrem</cat>",
+  "que": "«extrem» f → m"
+ },
+ {
+  "id": "R0356",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 45546,
+  "vella": "      <cat class=\"f\" tags=\"figurat\">vernís</cat>",
+  "nova": "      <cat class=\"m\" tags=\"figurat\">vernís</cat>",
+  "que": "«vernís» f → m"
+ },
+ {
+  "id": "R0357",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 45894,
+  "vella": "      <cat class=\"f\">patró</cat>",
+  "nova": "      <cat class=\"m\">patró</cat>",
+  "que": "«patró» f → m"
+ },
+ {
+  "id": "R0358",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 46447,
+  "vella": "      <cat class=\"m\">tortura</cat>",
+  "nova": "      <cat class=\"f\">tortura</cat>",
+  "que": "«tortura» m → f"
+ },
+ {
+  "id": "R0359",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 46514,
+  "vella": "      <cat class=\"m\">corba</cat>",
+  "nova": "      <cat class=\"f\">corba</cat>",
+  "que": "«corba» m → f"
+ },
+ {
+  "id": "R0360",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 46837,
+  "vella": "      <cat class=\"f\">fet</cat>",
+  "nova": "      <cat class=\"m\">fet</cat>",
+  "que": "«fet» f → m"
+ },
+ {
+  "id": "R0361",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 47227,
+  "vella": "      <cat class=\"f\">acudit</cat>",
+  "nova": "      <cat class=\"m\">acudit</cat>",
+  "que": "«acudit» f → m"
+ },
+ {
+  "id": "R0362",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 47754,
+  "vella": "      <cat class=\"m\">espurna</cat>",
+  "nova": "      <cat class=\"f\">espurna</cat>",
+  "que": "«espurna» m → f"
+ },
+ {
+  "id": "R0364",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 48197,
+  "vella": "      <cat class=\"m\">depravació</cat>",
+  "nova": "      <cat class=\"f\">depravació</cat>",
+  "que": "«depravació» m → f"
+ },
+ {
+  "id": "R0365",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 48789,
+  "vella": "      <cat class=\"m\">unció</cat>",
+  "nova": "      <cat class=\"f\">unció</cat>",
+  "que": "«unció» m → f"
+ },
+ {
+  "id": "R0366",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 48876,
+  "vella": "      <cat class=\"m\">proesa</cat>",
+  "nova": "      <cat class=\"f\">proesa</cat>",
+  "que": "«proesa» m → f"
+ },
+ {
+  "id": "R0367",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 50403,
+  "vella": "      <cat class=\"m\">insuficiència</cat>",
+  "nova": "      <cat class=\"f\">insuficiència</cat>",
+  "que": "«insuficiència» m → f"
+ },
+ {
+  "id": "R0368",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 50660,
+  "vella": "      <cat class=\"f\">clot</cat>",
+  "nova": "      <cat class=\"m\">clot</cat>",
+  "que": "«clot» f → m"
+ },
+ {
+  "id": "R0369",
+  "tipus": "D07 duplicat",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 50966,
+  "vella": "      <cat class=\"m\" tags=\"col·loquial\">paner</cat>",
+  "nova": null,
+  "que": "treure el duplicat «paner»"
+ },
+ {
+  "id": "R0371",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 52809,
+  "vella": "      <cat class=\"f\">enfonsament</cat>",
+  "nova": "      <cat class=\"m\">enfonsament</cat>",
+  "que": "«enfonsament» f → m"
+ },
+ {
+  "id": "R0372",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 54157,
+  "vella": "      <cat class=\"f\">daltabaix</cat>",
+  "nova": "      <cat class=\"m\">daltabaix</cat>",
+  "que": "«daltabaix» f → m"
+ },
+ {
+  "id": "R0373",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 54587,
+  "vella": "      <cat class=\"m\">distracció</cat>",
+  "nova": "      <cat class=\"f\">distracció</cat>",
+  "que": "«distracció» m → f"
+ },
+ {
+  "id": "R0375",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 55683,
+  "vella": "      <eng class=\"n\" tags=\"US\">dolour</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US UK\">dolour</eng>",
+  "que": "«dolour» + UK"
+ },
+ {
+  "id": "R0376",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 56350,
+  "vella": "      <cat class=\"f\">doble</cat>",
+  "nova": "      <cat class=\"m\">doble</cat>",
+  "que": "«doble» f → m"
+ },
+ {
+  "id": "R0377",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 56591,
+  "vella": "      <cat class=\"f\">baixant</cat>",
+  "nova": "      <cat class=\"m\">baixant</cat>",
+  "que": "«baixant» f → m"
+ },
+ {
+  "id": "R0378",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 56676,
+  "vella": "      <cat class=\"f\">dibuix</cat>",
+  "nova": "      <cat class=\"m\">dibuix</cat>",
+  "que": "«dibuix» f → m"
+ },
+ {
+  "id": "R0379",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 56699,
+  "vella": "      <cat class=\"m\">fricció</cat>",
+  "nova": "      <cat class=\"f\">fricció</cat>",
+  "que": "«fricció» m → f"
+ },
+ {
+  "id": "R0380",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 57288,
+  "vella": "      <cat class=\"f\">correció de vent</cat>",
+  "nova": "      <cat class=\"f\">correcció de vent</cat>",
+  "que": "«correció» → «correcció»"
+ },
+ {
+  "id": "R0381",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 57559,
+  "vella": "      <cat class=\"m\">conducció</cat>",
+  "nova": "      <cat class=\"f\">conducció</cat>",
+  "que": "«conducció» m → f"
+ },
+ {
+  "id": "R0382",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 58926,
+  "vella": "      <cat class=\"f\" after=\"en garantia\">dipòsit</cat>",
+  "nova": "      <cat class=\"m\" after=\"en garantia\">dipòsit</cat>",
+  "que": "«dipòsit» f → m"
+ },
+ {
+  "id": "R0383",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 59676,
+  "vella": "      <eng class=\"n\">estrum</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">estrum</eng>",
+  "que": "«estrum» + US"
+ },
+ {
+  "id": "R0383",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 59679,
+  "vella": "      <eng class=\"n\">oestrum</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">oestrum</eng>",
+  "que": "«oestrum» + UK"
+ },
+ {
+  "id": "R0384",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 59677,
+  "vella": "      <eng class=\"n\">estrus</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">estrus</eng>",
+  "que": "«estrus» + US"
+ },
+ {
+  "id": "R0384",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 59680,
+  "vella": "      <eng class=\"n\">oestrus</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">oestrus</eng>",
+  "que": "«oestrus» + UK"
+ },
+ {
+  "id": "R0385",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 59966,
+  "vella": "      <eng class=\"n\">cigarrette end</eng>",
+  "nova": "      <eng class=\"n\">cigarette end</eng>",
+  "que": "«cigarrette» → «cigarette»"
+ },
+ {
+  "id": "R0386",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 60165,
+  "vella": "      <cat class=\"f\">àpat</cat>",
+  "nova": "      <cat class=\"m\">àpat</cat>",
+  "que": "«àpat» f → m"
+ },
+ {
+  "id": "R0387",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 60222,
+  "vella": "      <cat class=\"f\" tags=\"per_extensió\">deliri</cat>",
+  "nova": "      <cat class=\"m\" tags=\"per_extensió\">deliri</cat>",
+  "que": "«deliri» f → m"
+ },
+ {
+  "id": "R0389",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 60373,
+  "vella": "    <e done=\"yes\" src=\"\" type=\"word\" def_eng=\"Very short period of time, almost unnoticeable.\" def_cat=\"Període de temps molt breu, gairebé impercertible.\">",
+  "nova": "    <e done=\"yes\" src=\"\" type=\"word\" def_eng=\"Very short period of time, almost unnoticeable.\" def_cat=\"Període de temps molt breu, gairebé imperceptible.\">",
+  "que": "«impercertible» → «imperceptible»"
+ },
+ {
+  "id": "R0391",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 60733,
+  "vella": "      <cat class=\"f\">cos</cat>",
+  "nova": "      <cat class=\"m\">cos</cat>",
+  "que": "«cos» f → m"
+ },
+ {
+  "id": "R0392",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 60967,
+  "vella": "      <eng class=\"n\">marijouana</eng>",
+  "nova": "      <eng class=\"n\">marijuana</eng>",
+  "que": "«marijouana» → «marijuana»"
+ },
+ {
+  "id": "R0393",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 61213,
+  "vella": "      <eng class=\"n\">globalisation</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">globalisation</eng>",
+  "que": "«globalisation» + UK"
+ },
+ {
+  "id": "R0393",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 61214,
+  "vella": "      <eng class=\"n\">globalization</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">globalization</eng>",
+  "que": "«globalization» + US"
+ },
+ {
+  "id": "R0394",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 61263,
+  "vella": "      <cat class=\"m\">gota</cat>",
+  "nova": "      <cat class=\"f\">gota</cat>",
+  "que": "«gota» m → f"
+ },
+ {
+  "id": "R0395",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 61354,
+  "vella": "      <cat class=\"f\">subsidi</cat>",
+  "nova": "      <cat class=\"m\">subsidi</cat>",
+  "que": "«subsidi» f → m"
+ },
+ {
+  "id": "R0396",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 61412,
+  "vella": "      <cat class=\"m\">parcel·la</cat>",
+  "nova": "      <cat class=\"f\">parcel·la</cat>",
+  "que": "«parcel·la» m → f"
+ },
+ {
+  "id": "R0397",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 61638,
+  "vella": "      <cat class=\"f\">capçal</cat>",
+  "nova": "      <cat class=\"m\">capçal</cat>",
+  "que": "«capçal» f → m"
+ },
+ {
+  "id": "R0398",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 61727,
+  "vella": "      <cat class=\"m\">cura</cat>",
+  "nova": "      <cat class=\"f\">cura</cat>",
+  "que": "«cura» m → f"
+ },
+ {
+  "id": "R0400",
+  "tipus": "D07 duplicat",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 63291,
+  "vella": "      <eng class=\"pl_n\" tags=\"US\">persons of color</eng>",
+  "nova": null,
+  "que": "treure el duplicat «persons of color»"
+ },
+ {
+  "id": "R0401",
+  "tipus": "D07 duplicat",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 63293,
+  "vella": "      <eng class=\"pl_n\" tags=\"UK\">people of colour</eng>",
+  "nova": null,
+  "que": "treure el duplicat «people of colour»"
+ },
+ {
+  "id": "R0402",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-1.xml",
+  "linia": 64075,
+  "vella": "      <cat class=\"f\" after=\"amb herba\">terròs</cat>",
+  "nova": "      <cat class=\"m\" after=\"amb herba\">terròs</cat>",
+  "que": "«terròs» f → m"
+ },
+ {
+  "id": "R0404",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 1338,
+  "vella": "      <eng class=\"n\">inflection</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">inflection</eng>",
+  "que": "«inflection» + US"
+ },
+ {
+  "id": "R0405",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 1754,
+  "vella": "      <eng class=\"n\">iniciative</eng>",
+  "nova": "      <eng class=\"n\">initiative</eng>",
+  "que": "«iniciative» → «initiative»"
+ },
+ {
+  "id": "R0406",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 1965,
+  "vella": "      <cat class=\"m\">afectació</cat>",
+  "nova": "      <cat class=\"f\">afectació</cat>",
+  "que": "«afectació» m → f"
+ },
+ {
+  "id": "R0407",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 2796,
+  "vella": "      <cat class=\"f\">sanatori</cat>",
+  "nova": "      <cat class=\"m\">sanatori</cat>",
+  "que": "«sanatori» f → m"
+ },
+ {
+  "id": "R0408",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 4692,
+  "vella": "      <cat class=\"f\">dossier</cat>",
+  "nova": "      <cat class=\"m\">dossier</cat>",
+  "que": "«dossier» f → m"
+ },
+ {
+  "id": "R0409",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 8328,
+  "vella": "      <cat class=\"m\">xarxa</cat>",
+  "nova": "      <cat class=\"f\">xarxa</cat>",
+  "que": "«xarxa» m → f"
+ },
+ {
+  "id": "R0410",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 8755,
+  "vella": "      <cat class=\"m\">distribució</cat>",
+  "nova": "      <cat class=\"f\">distribució</cat>",
+  "que": "«distribució» m → f"
+ },
+ {
+  "id": "R0412",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 9422,
+  "vella": "      <eng class=\"n\" after=\"of a pice of furniture\">leg</eng>",
+  "nova": "      <eng class=\"n\" after=\"of a piece of furniture\">leg</eng>",
+  "que": "«pice» → «piece»"
+ },
+ {
+  "id": "R0413",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 9841,
+  "vella": "      <cat class=\"m\">insígnia</cat>",
+  "nova": "      <cat class=\"f\">insígnia</cat>",
+  "que": "«insígnia» m → f"
+ },
+ {
+  "id": "R0414",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 10360,
+  "vella": "      <eng class=\"n\">updraft</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">updraft</eng>",
+  "que": "«updraft» + US"
+ },
+ {
+  "id": "R0415",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 11033,
+  "vella": "      <cat class=\"m\">relació</cat>",
+  "nova": "      <cat class=\"f\">relació</cat>",
+  "que": "«relació» m → f"
+ },
+ {
+  "id": "R0416",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 11285,
+  "vella": "      <eng class=\"n\">liter</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">liter</eng>",
+  "que": "«liter» + US"
+ },
+ {
+  "id": "R0416",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 11286,
+  "vella": "      <eng class=\"n\">litre</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">litre</eng>",
+  "que": "«litre» + UK"
+ },
+ {
+  "id": "R0417",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 11287,
+  "vella": "      <eng class=\"n\">cubic decimeter</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">cubic decimeter</eng>",
+  "que": "«cubic decimeter» + US"
+ },
+ {
+  "id": "R0417",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 11288,
+  "vella": "      <eng class=\"n\">cubic decimetre</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">cubic decimetre</eng>",
+  "que": "«cubic decimetre» + UK"
+ },
+ {
+  "id": "R0418",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 11835,
+  "vella": "      <cat class=\"m\">elevació</cat>",
+  "nova": "      <cat class=\"f\">elevació</cat>",
+  "que": "«elevació» m → f"
+ },
+ {
+  "id": "R0419",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 12447,
+  "vella": "      <cat class=\"m\" feminine=\"terrossa\">terròs</cat>",
+  "nova": "      <cat class=\"m\" feminine=\"terrosa\">terròs</cat>",
+  "que": "«terrossa» → «terrosa»"
+ },
+ {
+  "id": "R0420",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 12732,
+  "vella": "      <cat class=\"m\">apatia</cat>",
+  "nova": "      <cat class=\"f\">apatia</cat>",
+  "que": "«apatia» m → f"
+ },
+ {
+  "id": "R0421",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 13202,
+  "vella": "      <eng class=\"n\">maduration</eng>",
+  "nova": "      <eng class=\"n\">maturation</eng>",
+  "que": "«maduration» → «maturation»"
+ },
+ {
+  "id": "R0422",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 13356,
+  "vella": "      <cat class=\"m\">atracció</cat>",
+  "nova": "      <cat class=\"f\">atracció</cat>",
+  "que": "«atracció» m → f"
+ },
+ {
+  "id": "R0423",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 13868,
+  "vella": "      <eng class=\"n\">fetor</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">fetor</eng>",
+  "que": "«fetor» + US"
+ },
+ {
+  "id": "R0423",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 13869,
+  "vella": "      <eng class=\"n\">foetor</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">foetor</eng>",
+  "que": "«foetor» + UK"
+ },
+ {
+  "id": "R0424",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 15156,
+  "vella": "      <cat class=\"m\">tofa</cat>",
+  "nova": "      <cat class=\"f\">tofa</cat>",
+  "que": "«tofa» m → f"
+ },
+ {
+  "id": "R0425",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 15405,
+  "vella": "      <cat class=\"f\">teixit</cat>",
+  "nova": "      <cat class=\"m\">teixit</cat>",
+  "que": "«teixit» f → m"
+ },
+ {
+  "id": "R0426",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 15848,
+  "vella": "      <example sent_eng=\"The pith in the center of the sunflower stem.\" sent_cat=\"La mèdul·la al centre de la tija del gira-sol.\" />",
+  "nova": "      <example sent_eng=\"The pith in the center of the sunflower stem.\" sent_cat=\"La medul·la al centre de la tija del gira-sol.\" />",
+  "que": "«mèdul·la» → «medul·la»"
+ },
+ {
+  "id": "R0427",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 17505,
+  "vella": "      <eng class=\"n\" tags=\"old\">millenium</eng>",
+  "nova": "      <eng class=\"n\" tags=\"old\">millennium</eng>",
+  "que": "«millenium» → «millennium»"
+ },
+ {
+  "id": "R0428",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 17791,
+  "vella": "      <cat class=\"f\">departament</cat>",
+  "nova": "      <cat class=\"m\">departament</cat>",
+  "que": "«departament» f → m"
+ },
+ {
+  "id": "R0429",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 17905,
+  "vella": "      <cat class=\"f\">esborrany</cat>",
+  "nova": "      <cat class=\"m\">esborrany</cat>",
+  "que": "«esborrany» f → m"
+ },
+ {
+  "id": "R0430",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 19278,
+  "vella": "      <cat class=\"m\">atmosfera</cat>",
+  "nova": "      <cat class=\"f\">atmosfera</cat>",
+  "que": "«atmosfera» m → f"
+ },
+ {
+  "id": "R0431",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 19307,
+  "vella": "      <cat class=\"m\">modalitat</cat>",
+  "nova": "      <cat class=\"f\">modalitat</cat>",
+  "que": "«modalitat» m → f"
+ },
+ {
+  "id": "R0433",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 22279,
+  "vella": "      <cat class=\"m\">designació</cat>",
+  "nova": "      <cat class=\"f\">designació</cat>",
+  "que": "«designació» m → f"
+ },
+ {
+  "id": "R0434",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 23312,
+  "vella": "      <eng class=\"n\">reflection</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">reflection</eng>",
+  "que": "«reflection» + US"
+ },
+ {
+  "id": "R0435",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 24806,
+  "vella": "      <cat class=\"f\">mètode</cat>",
+  "nova": "      <cat class=\"m\">mètode</cat>",
+  "que": "«mètode» f → m"
+ },
+ {
+  "id": "R0436",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 25266,
+  "vella": "      <cat class=\"m\">destitució</cat>",
+  "nova": "      <cat class=\"f\">destitució</cat>",
+  "que": "«destitució» m → f"
+ },
+ {
+  "id": "R0437",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 25267,
+  "vella": "      <cat class=\"m\">expulsió</cat>",
+  "nova": "      <cat class=\"f\">expulsió</cat>",
+  "que": "«expulsió» m → f"
+ },
+ {
+  "id": "R0439",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 27340,
+  "vella": "      <cat class=\"f\">escarni</cat>",
+  "nova": "      <cat class=\"m\">escarni</cat>",
+  "que": "«escarni» f → m"
+ },
+ {
+  "id": "R0440",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 28014,
+  "vella": "      <eng class=\"n\">idyl</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">idyl</eng>",
+  "que": "«idyl» + US"
+ },
+ {
+  "id": "R0441",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 28211,
+  "vella": "      <cat class=\"f\" tags=\"figurat\">mecanisme</cat>",
+  "nova": "      <cat class=\"m\" tags=\"figurat\">mecanisme</cat>",
+  "que": "«mecanisme» f → m"
+ },
+ {
+  "id": "R0442",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 29666,
+  "vella": "      <eng class=\"n\">persistance</eng>",
+  "nova": "      <eng class=\"n\">persistence</eng>",
+  "que": "«persistance» → «persistence»"
+ },
+ {
+  "id": "R0443",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 29869,
+  "vella": "      <cat class=\"m\" before=\"acte de\">rebel·lia</cat>",
+  "nova": "      <cat class=\"f\" before=\"acte de\">rebel·lia</cat>",
+  "que": "«rebel·lia» m → f"
+ },
+ {
+  "id": "R0444",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 30481,
+  "vella": "      <eng class=\"n\">pickax</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">pickax</eng>",
+  "que": "«pickax» + US"
+ },
+ {
+  "id": "R0445",
+  "tipus": "correcció v4",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 31044,
+  "vella": "      <eng class=\"n\">tingling or itching sensation</eng>",
+  "nova": "      <eng class=\"n\">tingling sensation</eng>\n      <eng class=\"n\">itching sensation</eng>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0446",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 32000,
+  "vella": "      <eng class=\"n\" before=\"mortuory\">plaque</eng>",
+  "nova": "      <eng class=\"n\" before=\"mortuary\">plaque</eng>",
+  "que": "«mortuory» → «mortuary»"
+ },
+ {
+  "id": "R0447",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 33676,
+  "vella": "      <cat class=\"m\">població</cat>",
+  "nova": "      <cat class=\"f\">població</cat>",
+  "que": "«població» m → f"
+ },
+ {
+  "id": "R0448",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 33675,
+  "vella": "      <cat class=\"m\">societat</cat>",
+  "nova": "      <cat class=\"f\">societat</cat>",
+  "que": "«societat» m → f"
+ },
+ {
+  "id": "R0449",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 33956,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"Graphic or vidid verbal description.\" def_cat=\"Descripció verbal gràfica o vívida.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"Graphic or vivid verbal description.\" def_cat=\"Descripció verbal gràfica o vívida.\" type=\"word\">",
+  "que": "«vidid» → «vivid»"
+ },
+ {
+  "id": "R0450",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 34146,
+  "vella": "      <cat class=\"m\" after=\"per a amarrar-hi una góndola\">estaca</cat>",
+  "nova": "      <cat class=\"f\" after=\"per a amarrar-hi una góndola\">estaca</cat>",
+  "que": "«estaca» m → f"
+ },
+ {
+  "id": "R0452",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 35493,
+  "vella": "      <eng class=\"n\">pretence</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">pretence</eng>",
+  "que": "«pretence» + UK"
+ },
+ {
+  "id": "R0452",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 35495,
+  "vella": "      <eng class=\"n\">pretense</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">pretense</eng>",
+  "que": "«pretense» + US"
+ },
+ {
+  "id": "R0453",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 38538,
+  "vella": "      <eng class=\"n\">caliber</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">caliber</eng>",
+  "que": "«caliber» + US"
+ },
+ {
+  "id": "R0453",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 38539,
+  "vella": "      <eng class=\"n\">calibre</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">calibre</eng>",
+  "que": "«calibre» + UK"
+ },
+ {
+  "id": "R0454",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 39403,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"Intense and uncontrolable feeling.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"Intense and uncontrollable feeling.\" type=\"word\">",
+  "que": "«uncontrolable» → «uncontrollable»"
+ },
+ {
+  "id": "R0455",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 39926,
+  "vella": "      <cat class=\"m\">porció</cat>",
+  "nova": "      <cat class=\"f\">porció</cat>",
+  "que": "«porció» m → f"
+ },
+ {
+  "id": "R0456",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 39984,
+  "vella": "    <e done=\"yes\" src=\"\" area=\"dret sexualitat\" def_eng=\"Crime of forcing someone to submit to sexual intercouse without their consent.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" area=\"dret sexualitat\" def_eng=\"Crime of forcing someone to submit to sexual intercourse without their consent.\" type=\"word\">",
+  "que": "«intercouse» → «intercourse»"
+ },
+ {
+  "id": "R0457",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 41145,
+  "vella": "      <eng class=\"n\">reconnaisance</eng>",
+  "nova": "      <eng class=\"n\">reconnaissance</eng>",
+  "que": "«reconnaisance» → «reconnaissance»"
+ },
+ {
+  "id": "R0458",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 41812,
+  "vella": "      <eng class=\"n\">reflection</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">reflection</eng>",
+  "que": "«reflection» + US"
+ },
+ {
+  "id": "R0459",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 42276,
+  "vella": "      <cat class=\"m\">prova</cat>",
+  "nova": "      <cat class=\"f\">prova</cat>",
+  "que": "«prova» m → f"
+ },
+ {
+  "id": "R0460",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 42448,
+  "vella": "      <example sent_eng=\"information release\" sent_cat=\"digusió d'informació\" />",
+  "nova": "      <example sent_eng=\"information release\" sent_cat=\"difusió d'informació\" />",
+  "que": "«digusió» → «difusió»"
+ },
+ {
+  "id": "R0461",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 42453,
+  "vella": "      <example sent_eng=\"release of a natural instict\" sent_cat=\"satisfacció d'un impuls natural\" />",
+  "nova": "      <example sent_eng=\"release of a natural instinct\" sent_cat=\"satisfacció d'un impuls natural\" />",
+  "que": "«instict» → «instinct»"
+ },
+ {
+  "id": "R0462",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 42757,
+  "vella": "      <cat class=\"f\">residu</cat>",
+  "nova": "      <cat class=\"m\">residu</cat>",
+  "que": "«residu» f → m"
+ },
+ {
+  "id": "R0463",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 43073,
+  "vella": "      <eng class=\"n\">reorganisation</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">reorganisation</eng>",
+  "que": "«reorganisation» + UK"
+ },
+ {
+  "id": "R0463",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 43074,
+  "vella": "      <eng class=\"n\">reorganization</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">reorganization</eng>",
+  "que": "«reorganization» + US"
+ },
+ {
+  "id": "R0464",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 43335,
+  "vella": "      <eng class=\"n\">tranquility</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">tranquility</eng>",
+  "que": "«tranquility» + US"
+ },
+ {
+  "id": "R0465",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 43485,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"Exposure of falseness or pretentions.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"Exposure of falseness or pretensions.\" type=\"word\">",
+  "que": "«pretentions» → «pretensions»"
+ },
+ {
+  "id": "R0466",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 43569,
+  "vella": "      <eng class=\"n\">resquest</eng>",
+  "nova": "      <eng class=\"n\">request</eng>",
+  "que": "«resquest» → «request»"
+ },
+ {
+  "id": "R0467",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 43570,
+  "vella": "      <cat class=\"m\">petició</cat>",
+  "nova": "      <cat class=\"f\">petició</cat>",
+  "que": "«petició» m → f"
+ },
+ {
+  "id": "R0468",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 43645,
+  "vella": "      <eng class=\"n\">rancor</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">rancor</eng>",
+  "que": "«rancor» + US"
+ },
+ {
+  "id": "R0468",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 43646,
+  "vella": "      <eng class=\"n\">rancour</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">rancour</eng>",
+  "que": "«rancour» + UK"
+ },
+ {
+  "id": "R0469",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 43913,
+  "vella": "      <eng class=\"n\" tags=\"rare\">resistence</eng>",
+  "nova": "      <eng class=\"n\" tags=\"rare\">resistance</eng>",
+  "que": "«resistence» → «resistance»"
+ },
+ {
+  "id": "R0470",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 44232,
+  "vella": "      <cat class=\"m\">limitació</cat>",
+  "nova": "      <cat class=\"f\">limitació</cat>",
+  "que": "«limitació» m → f"
+ },
+ {
+  "id": "R0471",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 44857,
+  "vella": "    <e done=\"yes\" src=\"\" area=\"astronomia\" def_cat=\"Moviment orbital d'un cos celest al voltant d'un altre.\">",
+  "nova": "    <e done=\"yes\" src=\"\" area=\"astronomia\" def_cat=\"Moviment orbital d'un cos celeste al voltant d'un altre.\">",
+  "que": "«celest» → «celeste»"
+ },
+ {
+  "id": "R0473",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 45439,
+  "vella": "      <cat class=\"f\">toc</cat>",
+  "nova": "      <cat class=\"m\">toc</cat>",
+  "que": "«toc» f → m"
+ },
+ {
+  "id": "R0474",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 46262,
+  "vella": "      <cat class=\"f\">celler</cat>",
+  "nova": "      <cat class=\"m\">celler</cat>",
+  "que": "«celler» f → m"
+ },
+ {
+  "id": "R0475",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 47484,
+  "vella": "      <eng class=\"n\">rythm</eng>",
+  "nova": "      <eng class=\"n\">rhythm</eng>",
+  "que": "«rythm» → «rhythm»"
+ },
+ {
+  "id": "R0476",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 48855,
+  "vella": "      <example sent_eng=\"a fictious scenario\" sent_cat=\"una fantasia\" />",
+  "nova": "      <example sent_eng=\"a fictitious scenario\" sent_cat=\"una fantasia\" />",
+  "que": "«fictious» → «fictitious»"
+ },
+ {
+  "id": "R0477",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 49006,
+  "vella": "      <cat class=\"f\">ajut</cat>",
+  "nova": "      <cat class=\"m\">ajut</cat>",
+  "que": "«ajut» f → m"
+ },
+ {
+  "id": "R0478",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 49473,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"Poor handrwiting.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"Poor handwriting.\" type=\"word\">",
+  "que": "«handrwiting» → «handwriting»"
+ },
+ {
+  "id": "R0479",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 50914,
+  "vella": "      <eng class=\"n\">aesthesis</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">aesthesis</eng>",
+  "que": "«aesthesis» + UK"
+ },
+ {
+  "id": "R0479",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 50915,
+  "vella": "      <eng class=\"n\">esthesis</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">esthesis</eng>",
+  "que": "«esthesis» + US"
+ },
+ {
+  "id": "R0480",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 51002,
+  "vella": "      <eng class=\"n\">aesthesia</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">aesthesia</eng>",
+  "que": "«aesthesia» + UK"
+ },
+ {
+  "id": "R0480",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 51003,
+  "vella": "      <eng class=\"n\">esthesia</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">esthesia</eng>",
+  "que": "«esthesia» + US"
+ },
+ {
+  "id": "R0481",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 51022,
+  "vella": "      <cat class=\"f\">sintència</cat>",
+  "nova": "      <cat class=\"f\">sentència</cat>",
+  "que": "«sintència» → «sentència»"
+ },
+ {
+  "id": "R0482",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 52065,
+  "vella": "      <cat class=\"m\">xemeneia</cat>",
+  "nova": "      <cat class=\"f\">xemeneia</cat>",
+  "que": "«xemeneia» m → f"
+ },
+ {
+  "id": "R0483",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 52643,
+  "vella": "      <eng class=\"n\" before=\"meterial\">sheet</eng>",
+  "nova": "      <eng class=\"n\" before=\"material\">sheet</eng>",
+  "que": "«meterial» → «material»"
+ },
+ {
+  "id": "R0484",
+  "tipus": "D07 duplicat",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 54608,
+  "vella": "      <cat class=\"f\">dolina</cat>",
+  "nova": null,
+  "que": "treure el duplicat «dolina»"
+ },
+ {
+  "id": "R0485",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 55809,
+  "vella": "      <cat class=\"f\">despreniment</cat>",
+  "nova": "      <cat class=\"m\">despreniment</cat>",
+  "que": "«despreniment» f → m"
+ },
+ {
+  "id": "R0486",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 57273,
+  "vella": "      <eng class=\"n\">somesthesia</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">somesthesia</eng>",
+  "que": "«somesthesia» + US"
+ },
+ {
+  "id": "R0486",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 57274,
+  "vella": "      <eng class=\"n\">somaesthesia</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">somaesthesia</eng>",
+  "que": "«somaesthesia» + UK"
+ },
+ {
+  "id": "R0487",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 57670,
+  "vella": "    <e done=\"yes\" src=\"\" area=\"política\" def_eng=\"Political doctrine in favour of controllign resources without coercion.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" area=\"política\" def_eng=\"Political doctrine in favour of controlling resources without coercion.\" type=\"word\">",
+  "que": "«controllign» → «controlling»"
+ },
+ {
+  "id": "R0488",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 57676,
+  "vella": "      <eng class=\"n\">sovreignty</eng>",
+  "nova": "      <eng class=\"n\">sovereignty</eng>",
+  "que": "«sovreignty» → «sovereignty»"
+ },
+ {
+  "id": "R0489",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 59810,
+  "vella": "      <cat class=\"m\" after=\"per a sostenir arbres tendres\">canya</cat>",
+  "nova": "      <cat class=\"f\" after=\"per a sostenir arbres tendres\">canya</cat>",
+  "que": "«canya» m → f"
+ },
+ {
+  "id": "R0490",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 60204,
+  "vella": "    <e done=\"yes\" src=\"\" area=\"cuina\" def_eng=\"Yeast-based levening agent.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" area=\"cuina\" def_eng=\"Yeast-based leavening agent.\" type=\"word\">",
+  "que": "«levening» → «leavening»"
+ },
+ {
+  "id": "R0491",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 60593,
+  "vella": "      <cat class=\"f\">teconologia de sigil</cat>",
+  "nova": "      <cat class=\"f\">tecnologia de sigil</cat>",
+  "que": "«teconologia» → «tecnologia»"
+ },
+ {
+  "id": "R0492",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 66100,
+  "vella": "      <eng class=\"n\">savoring</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">savoring</eng>",
+  "que": "«savoring» + US"
+ },
+ {
+  "id": "R0493",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 66263,
+  "vella": "      <eng class=\"n\" primary=\"yes\">pedagogue</eng>",
+  "nova": "      <eng class=\"n\" primary=\"yes\" tags=\"UK\">pedagogue</eng>",
+  "que": "«pedagogue» + UK"
+ },
+ {
+  "id": "R0493",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 66264,
+  "vella": "      <eng class=\"n\">pedagog</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">pedagog</eng>",
+  "que": "«pedagog» + US"
+ },
+ {
+  "id": "R0494",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 66351,
+  "vella": "      <cat class=\"m\">companyonia</cat>",
+  "nova": "      <cat class=\"f\">companyonia</cat>",
+  "que": "«companyonia» m → f"
+ },
+ {
+  "id": "R0495",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 66412,
+  "vella": "      <cat class=\"m\">infusió</cat>",
+  "nova": "      <cat class=\"f\">infusió</cat>",
+  "que": "«infusió» m → f"
+ },
+ {
+  "id": "R0496",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 67658,
+  "vella": "      <eng class=\"n\">tea shrubt</eng>",
+  "nova": "      <eng class=\"n\">tea shrub</eng>",
+  "que": "«shrubt» → «shrub»"
+ },
+ {
+  "id": "R0497",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 68298,
+  "vella": "      <example sent_eng=\"the thorat of a racket\" sent_cat=\"el cor d'una raqueta\" />",
+  "nova": "      <example sent_eng=\"the throat of a racket\" sent_cat=\"el cor d'una raqueta\" />",
+  "que": "«thorat» → «throat»"
+ },
+ {
+  "id": "R0498",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 69175,
+  "vella": "      <eng class=\"n\">titer</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">titer</eng>",
+  "que": "«titer» + US"
+ },
+ {
+  "id": "R0498",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 69176,
+  "vella": "      <eng class=\"n\">titre</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">titre</eng>",
+  "que": "«titre» + UK"
+ },
+ {
+  "id": "R0499",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 70670,
+  "vella": "      <eng class=\"n\">tranquility</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">tranquility</eng>",
+  "que": "«tranquility» + US"
+ },
+ {
+  "id": "R0500",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 71758,
+  "vella": "      <cat class=\"m\">guarnició</cat>",
+  "nova": "      <cat class=\"f\">guarnició</cat>",
+  "que": "«guarnició» m → f"
+ },
+ {
+  "id": "R0501",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 72033,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"Violent ocurrence or event.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"Violent occurrence or event.\" type=\"word\">",
+  "que": "«ocurrence» → «occurrence»"
+ },
+ {
+  "id": "R0502",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 72052,
+  "vella": "      <cat class=\"f\">neguit</cat>",
+  "nova": "      <cat class=\"m\">neguit</cat>",
+  "que": "«neguit» f → m"
+ },
+ {
+  "id": "R0503",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 72682,
+  "vella": "    <e done=\"yes\" src=\"\" type=\"word\" def_eng=\"Time period alloted to someone in a sequence shared with others.\" def_cat=\"Període de temps assignat o dedicat a una persona en una seqüència compartida amb altres.\">",
+  "nova": "    <e done=\"yes\" src=\"\" type=\"word\" def_eng=\"Time period allotted to someone in a sequence shared with others.\" def_cat=\"Període de temps assignat o dedicat a una persona en una seqüència compartida amb altres.\">",
+  "que": "«alloted» → «allotted»"
+ },
+ {
+  "id": "R0504",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 76214,
+  "vella": "      <eng class=\"n\">vocalisation</eng>",
+  "nova": "      <eng class=\"n\" tags=\"UK\">vocalisation</eng>",
+  "que": "«vocalisation» + UK"
+ },
+ {
+  "id": "R0504",
+  "tipus": "D08 regió",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 76216,
+  "vella": "      <eng class=\"n\">vocalization</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">vocalization</eng>",
+  "que": "«vocalization» + US"
+ },
+ {
+  "id": "R0505",
+  "tipus": "correcció v4",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 77485,
+  "vella": "      <example sent_eng=\"soond of a turkey\" sent_cat=\"moc d'un gall dindi\" />",
+  "nova": "      <example sent_eng=\"snood of a turkey\" sent_cat=\"moc d'un gall dindi\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0506",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 77599,
+  "vella": "      <cat class=\"m\">parada</cat>",
+  "nova": "      <cat class=\"f\">parada</cat>",
+  "que": "«parada» m → f"
+ },
+ {
+  "id": "R0507",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 77712,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"Act of having on your person as a covering or adornment.\" def_cat=\"Acció de dur una peça de roba o un accesori.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"Act of having on your person as a covering or adornment.\" def_cat=\"Acció de dur una peça de roba o un accessori.\" type=\"word\">",
+  "que": "«accesori» → «accessori»"
+ },
+ {
+  "id": "R0508",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 77980,
+  "vella": "      <eng class=\"n\">wellfare</eng>",
+  "nova": "      <eng class=\"n\">welfare</eng>",
+  "que": "«wellfare» → «welfare»"
+ },
+ {
+  "id": "R0509",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 79174,
+  "vella": "      <cat class=\"f\">retraïment</cat>",
+  "nova": "      <cat class=\"m\">retraïment</cat>",
+  "que": "«retraïment» f → m"
+ },
+ {
+  "id": "R0510",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 79413,
+  "vella": "      <eng class=\"n\">woolen</eng>",
+  "nova": "      <eng class=\"n\" tags=\"US\">woolen</eng>",
+  "que": "«woolen» + US"
+ },
+ {
+  "id": "R0511",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 79813,
+  "vella": "      <cat class=\"m\">angúnia</cat>",
+  "nova": "      <cat class=\"f\">angúnia</cat>",
+  "que": "«angúnia» m → f"
+ },
+ {
+  "id": "R0512",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 79952,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"A slight depression or fold in the smoothness of a surface.\" def_cat=\"Petita despressió o plec en la regularitat d'una superfície.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"A slight depression or fold in the smoothness of a surface.\" def_cat=\"Petita depressió o plec en la regularitat d'una superfície.\" type=\"word\">",
+  "que": "«despressió» → «depressió»"
+ },
+ {
+  "id": "R0514",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 80544,
+  "vella": "      <cat class=\"m\">gràcia</cat>",
+  "nova": "      <cat class=\"f\">gràcia</cat>",
+  "que": "«gràcia» m → f"
+ },
+ {
+  "id": "R0515",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-groups.xml",
+  "linia": 492,
+  "vella": "      <cat class=\"m\">plata</cat>",
+  "nova": "      <cat class=\"f\">plata</cat>",
+  "que": "«plata» m → f"
+ },
+ {
+  "id": "R0518",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 278,
+  "vella": "      <cat class=\"m\">emergència</cat>",
+  "nova": "      <cat class=\"f\">emergència</cat>",
+  "que": "«emergència» m → f"
+ },
+ {
+  "id": "R0519",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 293,
+  "vella": "      <cat class=\"f\">destret</cat>",
+  "nova": "      <cat class=\"m\">destret</cat>",
+  "que": "«destret» f → m"
+ },
+ {
+  "id": "R0520",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 449,
+  "vella": "      <cat class=\"f\">ingrés</cat>",
+  "nova": "      <cat class=\"m\">ingrés</cat>",
+  "que": "«ingrés» f → m"
+ },
+ {
+  "id": "R0521",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 530,
+  "vella": "      <cat class=\"f\">estatge</cat>",
+  "nova": "      <cat class=\"m\">estatge</cat>",
+  "que": "«estatge» f → m"
+ },
+ {
+  "id": "R0522",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 703,
+  "vella": "      <cat class=\"f\">indici</cat>",
+  "nova": "      <cat class=\"m\">indici</cat>",
+  "que": "«indici» f → m"
+ },
+ {
+  "id": "R0524",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 945,
+  "vella": "      <cat class=\"m\">extremitat</cat>",
+  "nova": "      <cat class=\"f\">extremitat</cat>",
+  "que": "«extremitat» m → f"
+ },
+ {
+  "id": "R0525",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 961,
+  "vella": "      <cat class=\"m\" after=\"d'un mur\">cara</cat>",
+  "nova": "      <cat class=\"f\" after=\"d'un mur\">cara</cat>",
+  "que": "«cara» m → f"
+ },
+ {
+  "id": "R0526",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 1103,
+  "vella": "      <cat class=\"m\">falta</cat>",
+  "nova": "      <cat class=\"f\">falta</cat>",
+  "que": "«falta» m → f"
+ },
+ {
+  "id": "R0527",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 1136,
+  "vella": "      <cat class=\"m\">ensopegada</cat>",
+  "nova": "      <cat class=\"f\">ensopegada</cat>",
+  "que": "«ensopegada» m → f"
+ },
+ {
+  "id": "R0528",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 1349,
+  "vella": "      <cat class=\"f\">poruguesa</cat>",
+  "nova": "      <cat class=\"f\">portuguesa</cat>",
+  "que": "«poruguesa» → «portuguesa»"
+ },
+ {
+  "id": "R0529",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 1501,
+  "vella": "      <cat class=\"f\">esdeveniment</cat>",
+  "nova": "      <cat class=\"m\">esdeveniment</cat>",
+  "que": "«esdeveniment» f → m"
+ },
+ {
+  "id": "R0530",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 1556,
+  "vella": "      <cat class=\"m\">batalla</cat>",
+  "nova": "      <cat class=\"f\">batalla</cat>",
+  "que": "«batalla» m → f"
+ },
+ {
+  "id": "R0531",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 1779,
+  "vella": "      <cat class=\"f\">camp</cat>",
+  "nova": "      <cat class=\"m\">camp</cat>",
+  "que": "«camp» f → m"
+ },
+ {
+  "id": "R0532",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 2774,
+  "vella": "      <cat class=\"m\">bretxa</cat>",
+  "nova": "      <cat class=\"f\">bretxa</cat>",
+  "que": "«bretxa» m → f"
+ },
+ {
+  "id": "R0533",
+  "tipus": "D06 gènere",
+  "fitxer": "nouns-to-check.xml",
+  "linia": 4137,
+  "vella": "      <cat class=\"m\">anada</cat>",
+  "nova": "      <cat class=\"f\">anada</cat>",
+  "que": "«anada» m → f"
+ },
+ {
+  "id": "R0544",
+  "tipus": "D03 typo",
+  "fitxer": "proper-nouns.xml",
+  "linia": 49,
+  "vella": "      <eng class=\"n\">Mailand United States of America</eng>",
+  "nova": "      <eng class=\"n\">Mainland United States of America</eng>",
+  "que": "«Mailand» → «Mainland»"
+ },
+ {
+  "id": "R0545",
+  "tipus": "D17 tags",
+  "fitxer": "proper-nouns.xml",
+  "linia": 381,
+  "vella": "      <eng class=\"prop_n\" tags=\"argot\">Oz</eng>",
+  "nova": "      <eng class=\"prop_n\" tags=\"slang\">Oz</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0546",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 103,
+  "vella": "      <cat class=\"v\" grammar=\"tr\" after=\"algu d'alguna cosa\">alliberar</cat>",
+  "nova": "      <cat class=\"v\" grammar=\"tr\" after=\"algú d'alguna cosa\">alliberar</cat>",
+  "que": "«algu» → «algú»"
+ },
+ {
+  "id": "R0547",
+  "tipus": "correcció v4",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 304,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to fulfill</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to fulfill</eng>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0548",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 428,
+  "vella": "      <example sent_eng=\"catch up on the news\" sent_cat=\"posar-se al dia de les notíces\" />",
+  "nova": "      <example sent_eng=\"catch up on the news\" sent_cat=\"posar-se al dia de les notícies\" />",
+  "que": "«notíces» → «notícies»"
+ },
+ {
+  "id": "R0549",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 732,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to publicize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK US\">to publicize</eng>",
+  "que": "«to publicize» + US"
+ },
+ {
+  "id": "R0550",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 1172,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to animise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to animise</eng>",
+  "que": "«to animise» + UK"
+ },
+ {
+  "id": "R0550",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 1173,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to animize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to animize</eng>",
+  "que": "«to animize» + US"
+ },
+ {
+  "id": "R0551",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 2425,
+  "vella": "      <eng class=\"v\" grammar=\"aux\">be able to</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"aux\">to be able to</eng>",
+  "que": "«be able to» → «to be able to»"
+ },
+ {
+  "id": "R0552",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 2434,
+  "vella": "      <eng class=\"v\" grammar=\"aux\">be able</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"aux\">to be able</eng>",
+  "que": "«be able» → «to be able»"
+ },
+ {
+  "id": "R0554",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 3049,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to phlebotomise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to phlebotomise</eng>",
+  "que": "«to phlebotomise» + UK"
+ },
+ {
+  "id": "R0554",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 3050,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to phlebotomize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to phlebotomize</eng>",
+  "que": "«to phlebotomize» + US"
+ },
+ {
+  "id": "R0555",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 3064,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">commingle</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to commingle</eng>",
+  "que": "«commingle» → «to commingle»"
+ },
+ {
+  "id": "R0556",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 3069,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">commingle</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to commingle</eng>",
+  "que": "«commingle» → «to commingle»"
+ },
+ {
+  "id": "R0557",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 3139,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"To hinder or prevent progress or acomplishment.\" def_cat=\"Dificultar o impedir el progrés.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"To hinder or prevent progress or accomplishment.\" def_cat=\"Dificultar o impedir el progrés.\" type=\"word\">",
+  "que": "«acomplishment» → «accomplishment»"
+ },
+ {
+  "id": "R0558",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 3832,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">discontinue</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to discontinue</eng>",
+  "que": "«discontinue» → «to discontinue»"
+ },
+ {
+  "id": "R0559",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 4172,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"To strenghten.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"To strengthen.\" type=\"word\">",
+  "que": "«strenghten» → «strengthen»"
+ },
+ {
+  "id": "R0560",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 4560,
+  "vella": "      <eng class=\"v\" grammar=\"intr\" tags=\"US\">to tranquillise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\" tags=\"UK\">to tranquillise</eng>",
+  "que": "«to tranquillise»: US ↔ UK"
+ },
+ {
+  "id": "R0560",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 4561,
+  "vella": "      <eng class=\"v\" grammar=\"intr\" tags=\"UK\">to tranquillize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\" tags=\"US\">to tranquillize</eng>",
+  "que": "«to tranquillize»: US ↔ UK"
+ },
+ {
+  "id": "R0561",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 4578,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to tranquillise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to tranquillise</eng>",
+  "que": "«to tranquillise»: US ↔ UK"
+ },
+ {
+  "id": "R0561",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 4579,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to tranquillize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to tranquillize</eng>",
+  "que": "«to tranquillize»: US ↔ UK"
+ },
+ {
+  "id": "R0562",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 4653,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to enamor</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to enamor</eng>",
+  "que": "«to enamor» + US"
+ },
+ {
+  "id": "R0562",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 4654,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to enamour</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to enamour</eng>",
+  "que": "«to enamour» + UK"
+ },
+ {
+  "id": "R0563",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 4958,
+  "vella": "      <cat class=\"v\" grammar=\"tr\">desafiar</cat>",
+  "nova": null,
+  "que": "treure el duplicat «desafiar»"
+ },
+ {
+  "id": "R0564",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 5592,
+  "vella": "      <eng class=\"v\" after=\"face, epxression\" grammar=\"tr\">to clear</eng>",
+  "nova": "      <eng class=\"v\" after=\"face, expression\" grammar=\"tr\">to clear</eng>",
+  "que": "«epxression» → «expression»"
+ },
+ {
+  "id": "R0565",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 5927,
+  "vella": "      <example sent_eng=\"The govenrment collects taxes from enterprises.\" sent_cat=\"El govern recapta impostos de les empreses.\" />",
+  "nova": "      <example sent_eng=\"The government collects taxes from enterprises.\" sent_cat=\"El govern recapta impostos de les empreses.\" />",
+  "que": "«govenrment» → «government»"
+ },
+ {
+  "id": "R0566",
+  "tipus": "correcció v4",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 5956,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to colourize</eng>",
+  "nova": null,
+  "que": "correcció de la v4: treure l'element"
+ },
+ {
+  "id": "R0568",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 6101,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">terto comment</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to comment</eng>",
+  "que": "«terto comment» → «to comment»"
+ },
+ {
+  "id": "R0569",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 6426,
+  "vella": "      <eng class=\"v\" grammar=\"ref\">to compromise onseself</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"ref\">to compromise oneself</eng>",
+  "que": "«onseself» → «oneself»"
+ },
+ {
+  "id": "R0571",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 7388,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"To udergo destruction violently or noisily.\" def_cat=\"Destruir-se amb violència i sorollosament.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"To undergo destruction violently or noisily.\" def_cat=\"Destruir-se amb violència i sorollosament.\" type=\"word\">",
+  "que": "«udergo» → «undergo»"
+ },
+ {
+  "id": "R0572",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 8230,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to enthrall</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to enthrall</eng>",
+  "que": "«to enthrall» + US"
+ },
+ {
+  "id": "R0573",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 8621,
+  "vella": "      <cat class=\"v\" grammar=\"tr\">determinar</cat>",
+  "nova": null,
+  "que": "treure el duplicat «determinar»"
+ },
+ {
+  "id": "R0574",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 9737,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"To be an expert in something.\" def_cat=\"Tenir expertesa en alguna cosas.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"To be an expert in something.\" def_cat=\"Tenir expertesa en alguna cosa.\" type=\"word\">",
+  "que": "«cosas» → «cosa»"
+ },
+ {
+  "id": "R0575",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 10437,
+  "vella": "    <e done=\"yes\" src=\"\" type=\"word\" def_cat=\"Fer de mestre de cerimònies d'unb acte.\">",
+  "nova": "    <e done=\"yes\" src=\"\" type=\"word\" def_cat=\"Fer de mestre de cerimònies d'un acte.\">",
+  "que": "«d'unb» → «d'un»"
+ },
+ {
+  "id": "R0576",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 10542,
+  "vella": "    <e done=\"yes\" src=\"\" def_eng=\"To surround completely.\" def_cat=\"Envoltar compoletament.\" type=\"word\">",
+  "nova": "    <e done=\"yes\" src=\"\" def_eng=\"To surround completely.\" def_cat=\"Envoltar completament.\" type=\"word\">",
+  "que": "«compoletament» → «completament»"
+ },
+ {
+  "id": "R0577",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 10795,
+  "vella": "      <eng class=\"v\" grammar=\"intr\" after=\"into something\">to enroll</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\" after=\"into something\" tags=\"US\">to enroll</eng>",
+  "que": "«to enroll» + US"
+ },
+ {
+  "id": "R0578",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 10849,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">to get</eng>",
+  "nova": null,
+  "que": "treure el duplicat «to get»"
+ },
+ {
+  "id": "R0579",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 10850,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">to go</eng>",
+  "nova": null,
+  "que": "treure el duplicat «to go»"
+ },
+ {
+  "id": "R0580",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 10972,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">strike</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to strike</eng>",
+  "que": "«strike» → «to strike»"
+ },
+ {
+  "id": "R0583",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 13859,
+  "vella": "      <eng class=\"v\" grammar=\"aux\">have</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"aux\">to have</eng>",
+  "que": "«have» → «to have»"
+ },
+ {
+  "id": "R0584",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-1.xml",
+  "linia": 14781,
+  "vella": "    <e done=\"yes\" src=\"\" type=\"word\" def_eng=\"To exert influence on someone.\" def_cat=\"Tenir influènciu en algú.\">",
+  "nova": "    <e done=\"yes\" src=\"\" type=\"word\" def_eng=\"To exert influence on someone.\" def_cat=\"Tenir influència en algú.\">",
+  "que": "«influènciu» → «influència»"
+ },
+ {
+  "id": "R0586",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 43,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">instigate</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to instigate</eng>",
+  "que": "«instigate» → «to instigate»"
+ },
+ {
+  "id": "R0587",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 47,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">instigate</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to instigate</eng>",
+  "que": "«instigate» → «to instigate»"
+ },
+ {
+  "id": "R0588",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 52,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">instigate</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to instigate</eng>",
+  "que": "«instigate» → «to instigate»"
+ },
+ {
+  "id": "R0589",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 1262,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">to lean</eng>",
+  "nova": null,
+  "que": "treure el duplicat «to lean»"
+ },
+ {
+  "id": "R0591",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 1656,
+  "vella": "      <eng class=\"v\" grammar=\"intr\" after=\"at a specific adress\">to live</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\" after=\"at a specific address\">to live</eng>",
+  "que": "«adress» → «address»"
+ },
+ {
+  "id": "R0592",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 2071,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">reverberate</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to reverberate</eng>",
+  "que": "«reverberate» → «to reverberate»"
+ },
+ {
+  "id": "R0593",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 2076,
+  "vella": "      <eng class=\"v\" grammar=\"intr\" tags=\"figurative\">reverberate</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\" tags=\"figurative\">to reverberate</eng>",
+  "que": "«reverberate» → «to reverberate»"
+ },
+ {
+  "id": "R0594",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 2081,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">reverberate</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to reverberate</eng>",
+  "que": "«reverberate» → «to reverberate»"
+ },
+ {
+  "id": "R0595",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 2705,
+  "vella": "      <eng class=\"v\" grammar=\"aux\">to might</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"aux\">might</eng>",
+  "que": "«to might» → «might»"
+ },
+ {
+  "id": "R0606",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 3297,
+  "vella": "      <eng class=\"v\" grammar=\"aux\">have to</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"aux\">to have to</eng>",
+  "que": "«have to» → «to have to»"
+ },
+ {
+  "id": "R0607",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 3298,
+  "vella": "      <eng class=\"v\" grammar=\"aux\">need to</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"aux\">to need to</eng>",
+  "que": "«need to» → «to need to»"
+ },
+ {
+  "id": "R0608",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 3316,
+  "vella": "      <eng class=\"v\" grammar=\"aux\">have to</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"aux\">to have to</eng>",
+  "que": "«have to» → «to have to»"
+ },
+ {
+  "id": "R0611",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 3457,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"obsolete\">to negociate</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"obsolete\">to negotiate</eng>",
+  "que": "«negociate» → «negotiate»"
+ },
+ {
+  "id": "R0612",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 4191,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">overheat</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to overheat</eng>",
+  "que": "«overheat» → «to overheat»"
+ },
+ {
+  "id": "R0614",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 5236,
+  "vella": "      <example sent_eng=\"to despoil someone of a posession\" sent_cat=\"desposseir algú d'alguna cosa\" />",
+  "nova": "      <example sent_eng=\"to despoil someone of a possession\" sent_cat=\"desposseir algú d'alguna cosa\" />",
+  "que": "«posession» → «possession»"
+ },
+ {
+  "id": "R0615",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 5552,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" after=\"humbly\">ask humbly</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" after=\"humbly\">to ask humbly</eng>",
+  "que": "«ask humbly» → «to ask humbly»"
+ },
+ {
+  "id": "R0616",
+  "tipus": "correcció v4",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 6585,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to stigmatize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to stigmatize</eng>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0617",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 6745,
+  "vella": "    <e area=\"fusteria\" src=\"\" type=\"word\" oldarea=\"indústria; energia\" done=\"yes\" def_cat=\"Fer un encaix o un rebast en una peça de fusta.\">",
+  "nova": "    <e area=\"fusteria\" src=\"\" type=\"word\" oldarea=\"indústria; energia\" done=\"yes\" def_cat=\"Fer un encaix o un rebaix en una peça de fusta.\">",
+  "que": "«rebast» → «rebaix»"
+ },
+ {
+  "id": "R0618",
+  "tipus": "D17 tags",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 6881,
+  "vella": "      <eng class=\"v\" grammar=\"intr\" tags=\"argot\">to rabbit on</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\" tags=\"slang\">to rabbit on</eng>",
+  "que": "tags «argot» → «slang»"
+ },
+ {
+  "id": "R0619",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 7516,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"separable\">to pay back</eng>",
+  "nova": null,
+  "que": "treure el duplicat «to pay back»"
+ },
+ {
+  "id": "R0620",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 8526,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">go to bed</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to go to bed</eng>",
+  "que": "«go to bed» → «to go to bed»"
+ },
+ {
+  "id": "R0621",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 9394,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">to taste</eng>",
+  "nova": null,
+  "que": "treure el duplicat «to taste»"
+ },
+ {
+  "id": "R0622",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 10109,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to spark</eng>",
+  "nova": null,
+  "que": "treure el duplicat «to spark»"
+ },
+ {
+  "id": "R0623",
+  "tipus": "regió (TAULA_74 v4)",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 10309,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to mold</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to mold</eng>",
+  "que": "«to mold» + US"
+ },
+ {
+  "id": "R0624",
+  "tipus": "correcció v4",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 10356,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to small to pieces</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to smash to pieces</eng>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0625",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 10658,
+  "vella": "      <cat class=\"v\" grammar=\"intr\" after=\"de\">fer ostentació</cat>",
+  "nova": null,
+  "que": "treure el duplicat «fer ostentació»"
+ },
+ {
+  "id": "R0626",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 11845,
+  "vella": "      <eng class=\"v\" grammar=\"intr\" tags=\"rare\">to ptyalize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\" tags=\"rare US\">to ptyalize</eng>",
+  "que": "«to ptyalize» + US"
+ },
+ {
+  "id": "R0626",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 11846,
+  "vella": "      <eng class=\"v\" grammar=\"intr\" tags=\"rare\">to ptyalise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\" tags=\"rare UK\">to ptyalise</eng>",
+  "que": "«to ptyalise» + UK"
+ },
+ {
+  "id": "R0627",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 12182,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">to stamp out</eng>",
+  "nova": null,
+  "que": "treure el duplicat «to stamp out»"
+ },
+ {
+  "id": "R0628",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 12413,
+  "vella": "    <e src=\"\" type=\"word\" done=\"yes\" def_cat=\"Pegar a algú amb un bsató.\">",
+  "nova": "    <e src=\"\" type=\"word\" done=\"yes\" def_cat=\"Pegar a algú amb un bastó.\">",
+  "que": "«bsató» → «bastó»"
+ },
+ {
+  "id": "R0629",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 13307,
+  "vella": "      <example sent_eng=\"to servey a region\" sent_cat=\"reconèixer un territori\" />",
+  "nova": "      <example sent_eng=\"to survey a region\" sent_cat=\"reconèixer un territori\" />",
+  "que": "«servey» → «survey»"
+ },
+ {
+  "id": "R0631",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 14024,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">to give an oppinion</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to give an opinion</eng>",
+  "que": "«oppinion» → «opinion»"
+ },
+ {
+  "id": "R0632",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 14826,
+  "vella": "    <e src=\"\" type=\"word\" done=\"yes\" def_cat=\"Aconseguir una quantitat determianda de diners.\">",
+  "nova": "    <e src=\"\" type=\"word\" done=\"yes\" def_cat=\"Aconseguir una quantitat determinada de diners.\">",
+  "que": "«determianda» → «determinada»"
+ },
+ {
+  "id": "R0634",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 15289,
+  "vella": "      <cat class=\"v\" grammar=\"tr\">reunir</cat>",
+  "nova": null,
+  "que": "treure el duplicat «reunir»"
+ },
+ {
+  "id": "R0635",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-common-2.xml",
+  "linia": 16410,
+  "vella": "      <cat class=\"v\" grammar=\"tr\">empitjorar</cat>",
+  "nova": null,
+  "que": "treure el duplicat «empitjorar»"
+ },
+ {
+  "id": "R0637",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 1525,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">force-feed</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to force-feed</eng>",
+  "que": "«force-feed» → «to force-feed»"
+ },
+ {
+  "id": "R0638",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 2200,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">vilify</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to vilify</eng>",
+  "que": "«vilify» → «to vilify»"
+ },
+ {
+  "id": "R0639",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 2220,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">unpublish</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to unpublish</eng>",
+  "que": "«unpublish» → «to unpublish»"
+ },
+ {
+  "id": "R0641",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 2704,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">disembowel</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to disembowel</eng>",
+  "que": "«disembowel» → «to disembowel»"
+ },
+ {
+  "id": "R0642",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 2708,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">disempower</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to disempower</eng>",
+  "que": "«disempower» → «to disempower»"
+ },
+ {
+  "id": "R0643",
+  "tipus": "D05 POS",
+  "fitxer": "verbs-done.xml",
+  "linia": 2721,
+  "vella": "      <eng class=\"expr\">to be to do</eng>",
+  "nova": "      <eng class=\"expr\">to be to do with</eng>",
+  "que": "«to be to do» → «to be to do with»"
+ },
+ {
+  "id": "R0644",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 2755,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">stipulate</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to stipulate</eng>",
+  "que": "«stipulate» → «to stipulate»"
+ },
+ {
+  "id": "R0645",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 2769,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">hardwire</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to hardwire</eng>",
+  "que": "«hardwire» → «to hardwire»"
+ },
+ {
+  "id": "R0646",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 2773,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">hardwire</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to hardwire</eng>",
+  "que": "«hardwire» → «to hardwire»"
+ },
+ {
+  "id": "R0647",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 3004,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">dull</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to dull</eng>",
+  "que": "«dull» → «to dull»"
+ },
+ {
+  "id": "R0648",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 3005,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">numb</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to numb</eng>",
+  "que": "«numb» → «to numb»"
+ },
+ {
+  "id": "R0649",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 3006,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">stupefy</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to stupefy</eng>",
+  "que": "«stupefy» → «to stupefy»"
+ },
+ {
+  "id": "R0650",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 3107,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">optimize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to optimize</eng>",
+  "que": "«optimize» → «to optimize»"
+ },
+ {
+  "id": "R0651",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 3108,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">optimise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to optimise</eng>",
+  "que": "«optimise» → «to optimise»"
+ },
+ {
+  "id": "R0652",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 3114,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">optimize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to optimize</eng>",
+  "que": "«optimize» → «to optimize»"
+ },
+ {
+  "id": "R0653",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 3115,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">optimise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to optimise</eng>",
+  "que": "«optimise» → «to optimise»"
+ },
+ {
+  "id": "R0654",
+  "tipus": "correcció v4",
+  "fitxer": "verbs-done.xml",
+  "linia": 3228,
+  "vella": "      <example sent_eng=\"to raoll out a new product\" sent_cat=\"llançar un producte nou\" />",
+  "nova": "      <example sent_eng=\"to roll out a new product\" sent_cat=\"llançar un producte nou\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0655",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 3424,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">infrautilize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to infrautilize</eng>",
+  "que": "«infrautilize» → «to infrautilize»"
+ },
+ {
+  "id": "R0656",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 3787,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">override</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to override</eng>",
+  "que": "«override» → «to override»"
+ },
+ {
+  "id": "R0657",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-done.xml",
+  "linia": 3949,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">to go bersek</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to go berserk</eng>",
+  "que": "«bersek» → «berserk»"
+ },
+ {
+  "id": "R0658",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 3969,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">swivel</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to swivel</eng>",
+  "que": "«swivel» → «to swivel»"
+ },
+ {
+  "id": "R0659",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4137,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">implode</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to implode</eng>",
+  "que": "«implode» → «to implode»"
+ },
+ {
+  "id": "R0660",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4141,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">implode</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to implode</eng>",
+  "que": "«implode» → «to implode»"
+ },
+ {
+  "id": "R0661",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4189,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">overreach</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to overreach</eng>",
+  "que": "«overreach» → «to overreach»"
+ },
+ {
+  "id": "R0662",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4334,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">denuclearize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to denuclearize</eng>",
+  "que": "«denuclearize» → «to denuclearize»"
+ },
+ {
+  "id": "R0663",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4335,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">denuclearise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to denuclearise</eng>",
+  "que": "«denuclearise» → «to denuclearise»"
+ },
+ {
+  "id": "R0664",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4410,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">diagonalize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to diagonalize</eng>",
+  "que": "«diagonalize» → «to diagonalize»"
+ },
+ {
+  "id": "R0665",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4411,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">diagonalise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to diagonalise</eng>",
+  "que": "«diagonalise» → «to diagonalise»"
+ },
+ {
+  "id": "R0666",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4580,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">heckle</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to heckle</eng>",
+  "que": "«heckle» → «to heckle»"
+ },
+ {
+  "id": "R0667",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4587,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">heckle</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to heckle</eng>",
+  "que": "«heckle» → «to heckle»"
+ },
+ {
+  "id": "R0668",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4601,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">badger</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to badger</eng>",
+  "que": "«badger» → «to badger»"
+ },
+ {
+  "id": "R0669",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 4642,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">misattribute</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to misattribute</eng>",
+  "que": "«misattribute» → «to misattribute»"
+ },
+ {
+  "id": "R0670",
+  "tipus": "correcció v4",
+  "fitxer": "verbs-done.xml",
+  "linia": 5063,
+  "vella": "      <example sent_eng=\"crunk up the prices\" sent_cat=\"apujar els preus\" />",
+  "nova": "      <example sent_eng=\"crank up the prices\" sent_cat=\"apujar els preus\" />",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0672",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 5157,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">phagocytose</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to phagocytose</eng>",
+  "que": "«phagocytose» → «to phagocytose»"
+ },
+ {
+  "id": "R0673",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 5158,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">phagocytize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to phagocytize</eng>",
+  "que": "«phagocytize» → «to phagocytize»"
+ },
+ {
+  "id": "R0678",
+  "tipus": "correcció v4",
+  "fitxer": "verbs-done.xml",
+  "linia": 5339,
+  "vella": "      <cat class=\"m\" grammar=\"intr\">tornar</cat>",
+  "nova": "      <cat class=\"v\" grammar=\"intr\">tornar</cat>",
+  "que": "correcció de la v4"
+ },
+ {
+  "id": "R0679",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 5593,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">enshrine</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to enshrine</eng>",
+  "que": "«enshrine» → «to enshrine»"
+ },
+ {
+  "id": "R0680",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 5865,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">deseasonalize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to deseasonalize</eng>",
+  "que": "«deseasonalize» → «to deseasonalize»"
+ },
+ {
+  "id": "R0681",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 5974,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">utter</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to utter</eng>",
+  "que": "«utter» → «to utter»"
+ },
+ {
+  "id": "R0682",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 5991,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">underfund</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to underfund</eng>",
+  "que": "«underfund» → «to underfund»"
+ },
+ {
+  "id": "R0683",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 6105,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">gainsay</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to gainsay</eng>",
+  "que": "«gainsay» → «to gainsay»"
+ },
+ {
+  "id": "R0684",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 6111,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">gainsay</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to gainsay</eng>",
+  "que": "«gainsay» → «to gainsay»"
+ },
+ {
+  "id": "R0685",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 6149,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">preset</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to preset</eng>",
+  "que": "«preset» → «to preset»"
+ },
+ {
+  "id": "R0686",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 6157,
+  "vella": "      <eng class=\"v\" grammar=\"tr\">propound</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\">to propound</eng>",
+  "que": "«propound» → «to propound»"
+ },
+ {
+  "id": "R0687",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-done.xml",
+  "linia": 6391,
+  "vella": "      <example sent_eng=\"to be in leaghe with someone\" sent_cat=\"confabular-se amb algú\" />",
+  "nova": "      <example sent_eng=\"to be in league with someone\" sent_cat=\"confabular-se amb algú\" />",
+  "que": "«leaghe» → «league»"
+ },
+ {
+  "id": "R0688",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-done.xml",
+  "linia": 6438,
+  "vella": "      <example sent_eng=\"We would play for hours withot even speaking to each other.\" sent_cat=\"Solíem passar hores jugant sense ni tan sols parlar entre nosaltres.\" />",
+  "nova": "      <example sent_eng=\"We would play for hours without even speaking to each other.\" sent_cat=\"Solíem passar hores jugant sense ni tan sols parlar entre nosaltres.\" />",
+  "que": "«withot» → «without»"
+ },
+ {
+  "id": "R0689",
+  "tipus": "D03 typo",
+  "fitxer": "verbs-done.xml",
+  "linia": 6444,
+  "vella": "      <example sent_eng=\"I tried to calm her down, but she would speak to the princiapl.\" sent_cat=\"La vaig intentar calmar, però volia parlar amb el director tant sí com no.\" />",
+  "nova": "      <example sent_eng=\"I tried to calm her down, but she would speak to the principal.\" sent_cat=\"La vaig intentar calmar, però volia parlar amb el director tant sí com no.\" />",
+  "que": "«princiapl» → «principal»"
+ },
+ {
+  "id": "R0690",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 6472,
+  "vella": "      <eng class=\"v\" grammar=\"aux\">do</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"aux\">to do</eng>",
+  "que": "«do» → «to do»"
+ },
+ {
+  "id": "R0691",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 6492,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">honk</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to honk</eng>",
+  "que": "«honk» → «to honk»"
+ },
+ {
+  "id": "R0692",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 7505,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">come</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to come</eng>",
+  "que": "«come» → «to come»"
+ },
+ {
+  "id": "R0693",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 7506,
+  "vella": "      <eng class=\"v\" tags=\"formal\" grammar=\"intr\">hail</eng>",
+  "nova": "      <eng class=\"v\" tags=\"formal\" grammar=\"intr\">to hail</eng>",
+  "que": "«hail» → «to hail»"
+ },
+ {
+  "id": "R0694",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-done.xml",
+  "linia": 7665,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">digress</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to digress</eng>",
+  "que": "«digress» → «to digress»"
+ },
+ {
+  "id": "R0696",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-done.xml",
+  "linia": 8240,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">to long</eng>",
+  "nova": null,
+  "que": "treure el duplicat «to long»"
+ },
+ {
+  "id": "R0697",
+  "tipus": "D07 duplicat",
+  "fitxer": "verbs-done.xml",
+  "linia": 8243,
+  "vella": "      <eng class=\"v\" tags=\"literary\" grammar=\"intr\">to yearn</eng>",
+  "nova": null,
+  "que": "treure el duplicat «to yearn»"
+ },
+ {
+  "id": "R0698",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-done.xml",
+  "linia": 8633,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to privatize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to privatize</eng>",
+  "que": "«to privatize»: US ↔ UK"
+ },
+ {
+  "id": "R0698",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-done.xml",
+  "linia": 8634,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to privatise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to privatise</eng>",
+  "que": "«to privatise»: US ↔ UK"
+ },
+ {
+  "id": "R0700",
+  "tipus": "D10 verb sense 'to'",
+  "fitxer": "verbs-notcommon.xml",
+  "linia": 1165,
+  "vella": "      <eng class=\"v\" grammar=\"intr\">digress</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"intr\">to digress</eng>",
+  "que": "«digress» → «to digress»"
+ },
+ {
+  "id": "R0702",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-notcommon.xml",
+  "linia": 2104,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to privatize</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to privatize</eng>",
+  "que": "«to privatize»: US ↔ UK"
+ },
+ {
+  "id": "R0702",
+  "tipus": "D08 regió",
+  "fitxer": "verbs-notcommon.xml",
+  "linia": 2105,
+  "vella": "      <eng class=\"v\" grammar=\"tr\" tags=\"US\">to privatise</eng>",
+  "nova": "      <eng class=\"v\" grammar=\"tr\" tags=\"UK\">to privatise</eng>",
+  "que": "«to privatise»: US ↔ UK"
+ }
+]

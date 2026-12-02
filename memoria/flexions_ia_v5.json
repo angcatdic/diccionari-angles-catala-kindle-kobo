@@ -1,0 +1,479 @@
+{
+"respostes": {
+"real|n|efectiu": {
+"etim": "1",
+"motiu": "«Real» com a adjectiu ('efectiu') no encaixa amb cap etim de nom; l'etim 1 és el de 'real number' i 'realist', però el sentit és adjectival, per tant és massa incert.",
+"model": "claude-sonnet-5-5"
+},
+"fish|n|personatge": {
+"etim": "1",
+"motiu": "«Queer fish» (personatge, tipus estrany) es refereix al peix en sentit figurat, derivat de l'etim 1 (l'animal).",
+"model": "claude-sonnet-5-5"
+},
+"covey|n|covada ; llocada": {
+"etim": "1",
+"motiu": "Covada/llocada: família o grup d'ocells (guatlles, perdius), sentit de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"thermos|n|termo ; termos": {
+"etim": "1",
+"motiu": "Termos com a recipient de buit per mantenir la temperatura, coincideix amb l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"bass|n|baix": {
+"etim": "1",
+"motiu": "Baix com a veu o instrument musical, àrea música: etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"ho|n|puta": {
+"etim": "2",
+"motiu": "'Puta' ofensiu correspon a 'whore', definició de l'etim 2.",
+"model": "claude-sonnet-5-5"
+},
+"erg|n|erg": {
+"etim": "1",
+"motiu": "Erg com a unitat d'energia o treball, física i metrologia: etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"rhubarb|n|ruibarbre": {
+"etim": "1",
+"motiu": "Ruibarbre és la planta del gènere Rheum, botànica: etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"manga|n|manga": {
+"etim": "1",
+"motiu": "'manga' en el sentit de còmic, àrea còmic; correspon a l'etim 1 (còmic japonès).",
+"model": "claude-sonnet-5-5"
+},
+"crocus|n|safraner ; safrà": {
+"etim": "1",
+"motiu": "safrà/safraner i sinònim 'saffron' i àrea botànica; correspon a la planta Crocus (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"talisman|n|amulet ; filacteri ; talismà": {
+"etim": "1",
+"motiu": "amulet, talismà, filacteri: objecte màgic protector (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"grill|n|graella ; graelles": {
+"etim": "1",
+"motiu": "graella, sinònims gridiron/grate/grid: reixa o estri de cuina (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"doge|n|dux": {
+"etim": "1",
+"motiu": "dux: magistrat de les repúbliques de Venècia i Gènova (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"tuba|n|bombardó ; tuba": {
+"etim": "1",
+"motiu": "tuba, bombardó: instrument musical de metall (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"frosh|n|estudiant de primer curs": {
+"etim": "2",
+"motiu": "estudiant de primer curs: frosh com a estudiant novell (etim 2).",
+"model": "claude-sonnet-5-5"
+},
+"Sun|n|Sol": {
+"etim": "1",
+"motiu": "Sol, astronomia: l'estrella (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"tuna|n|tonyina": {
+"etim": "1",
+"motiu": "Tonyina: el peix del gènere Thunnus; sinònim 'tunny' i àrea de peixos.",
+"model": "claude-sonnet-5-5"
+},
+"Mark|n|marc": {
+"etim": "3",
+"motiu": "El marc com a moneda alemanya (numismàtica) correspon a l'etim 3. Però també podria ser l'etim 2 (moneda medieval), per això hi ha dubte.",
+"model": "claude-sonnet-5-5"
+},
+"apse|n|absis ; àbsida": {
+"etim": "1",
+"motiu": "Absis en arquitectura: projecció semicircular d'una església; sinònim 'apsis'.",
+"model": "claude-sonnet-5-5"
+},
+"pic|n|perforador": {
+"etim": null,
+"motiu": "'Perforador' amb sinònim 'bec' en arqueologia correspon a 'pic' (eina), que no és cap dels dos etims (imatge / mesura turca).",
+"model": "claude-sonnet-5-5"
+},
+"acacia|n|acàcia": {
+"etim": "1",
+"motiu": "Acàcia: arbre o arbust del gènere Acacia; àrea de botànica.",
+"model": "claude-sonnet-5-5"
+},
+"chela|n|pinça": {
+"etim": "1",
+"motiu": "Pinça de crustaci o aràcnid (claw, pincer), zoologia.",
+"model": "claude-sonnet-5-5"
+},
+"fen|n|aigual ; aiguamoix ; aiguamoll ; mollera ; pantà": {
+"etim": "1",
+"motiu": "Aiguamoll, pantà (marsh, swamp, fenland): etim 1 de fen, zona humida.",
+"model": "claude-sonnet-5-5"
+},
+"ding|n|mossa ; osca ; tall": {
+"etim": "1",
+"motiu": "Mossa, osca: petita incisió o abonyegadura (dent, nick); coincideix amb el dany menor de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"tun|n|tona": {
+"etim": "1",
+"motiu": "Tona és una bota o unitat de mesura (fusteria); correspon al barril gran de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"wino|n|alcohòlic ; bevedor ; borratxo": {
+"etim": "1",
+"motiu": "Alcohòlic o bevedor de vi; és el sentit de l'etim 1, no la partícula hipotètica.",
+"model": "claude-sonnet-5-5"
+},
+"duck|n|esquivada": {
+"etim": null,
+"motiu": "L'esquivada en esgrima sembla el verb 'duck' (ajupir-se) o un altre sentit, que no encaixa amb cap dels etims nominals indicats.",
+"model": "claude-sonnet-5-5"
+},
+"I|n|ego ; jo": {
+"etim": "1",
+"motiu": "Ego/jo en filosofia correspon a 'I' com a ego (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"os|n|os": {
+"etim": "1",
+"motiu": "Os (anatomia) com a sinònim de bone, etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"pouting|n|capellà ; mòllera": {
+"etim": "2",
+"motiu": "Capellà i mòllera són peixos de la família dels gàdids (Trisopterus luscus).",
+"model": "claude-sonnet-5-5"
+},
+"dory|n|barca de rems ; bot ; pastera": {
+"etim": "1",
+"motiu": "Barca de rems o bot de fons pla; correspon a l'embarcació de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"hooligan|n|abusananos ; assetjador ; batusser ; bergant ; breguista ; busca-raons ; cercabregues ; gall ; goril·la ; maltractador ; perdonavides ; pinxo ; vàndal": {
+"etim": "1",
+"motiu": "Persona problemàtica o violenta (bully, rowdy, yob); correspon a l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"ken|n|coneixement": {
+"etim": null,
+"motiu": "'Coneixement' correspon a ken (abast del saber), un etim que no apareix a la llista (només hi ha els etims 4-7).",
+"model": "claude-sonnet-5-5"
+},
+"lede|n|entrada ; entradeta": {
+"etim": "2",
+"motiu": "Entrada d'un article periodístic (lead): coincideix amb la definició de l'etim 2.",
+"model": "claude-sonnet-5-5"
+},
+"lek|n|arena ; zona de parada nupcial col·lectiva": {
+"etim": "1",
+"motiu": "Zona de parada nupcial d'animals mascles: etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"locum|n|suplent": {
+"etim": "1",
+"motiu": "Suplent (locum tenens), col·loquial: etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"talus|n|astràgal ; taba": {
+"etim": "1",
+"motiu": "Astràgal o taba, os del turmell: etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"meta|n|meta": {
+"etim": "2",
+"motiu": "Àrea d'arqueologia: meta com a columna del circ romà, fita: etim 2.",
+"model": "claude-sonnet-5-5"
+},
+"metra|n|matriu ; úter": {
+"etim": "1",
+"motiu": "Úter, matriu: etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"typo|n|errata ; error d'impremta ; error de picatge ; error de tecleig ; error tipogràfic": {
+"etim": "1",
+"motiu": "Errata o error tipogràfic: etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"pee|n|orina ; orins ; pipí ; pixarada ; pixats": {
+"etim": "1",
+"motiu": "Orina i pixarada: correspon a la definició d'orina i acte d'orinar.",
+"model": "claude-sonnet-5-5"
+},
+"penning|n|estabulació": {
+"etim": null,
+"motiu": "«Estabulació» (shedding) en ramaderia correspon a 'penning' com a acció de tancar el bestiar en un corral, sentit que no apareix en cap dels dos etims.",
+"model": "claude-sonnet-5-5"
+},
+"fossa|n|cavitat ; clot ; fossa ; fossat ; mina ; sot": {
+"etim": "1",
+"motiu": "Cavitat, fossa, clot: sentit de pit/cavity/depressió, no l'animal de Madagascar.",
+"model": "claude-sonnet-5-5"
+},
+"rationale|n|base ; directriu ; fonament ; funcionament ; lògica ; mecànica ; principi ; raonament": {
+"etim": "1",
+"motiu": "Base, fonament, raonament, principi: sentit d'explicació dels motius fonamentals.",
+"model": "claude-sonnet-5-5"
+},
+"why|n|causa ; explicació ; motiu ; mòbil ; perquè ; raó": {
+"etim": "1",
+"motiu": "Raó, motiu, causa: correspon a 'Reason', no a la vedella.",
+"model": "claude-sonnet-5-5"
+},
+"spearing|n|punxada": {
+"etim": "1",
+"motiu": "Punxada en esports (esgrima/pesca amb arpó) correspon a l'acte d'apunyalar amb una llança.",
+"model": "claude-sonnet-5-5"
+},
+"last|n|conclusió ; fi ; meta ; terme": {
+"etim": null,
+"motiu": "Sentit de 'last' com a final (temporal end) no coincideix amb cap dels etims presentats (forma, càrrega).",
+"model": "claude-sonnet-5-5"
+},
+"tag|n|cua promocional": {
+"etim": null,
+"motiu": "«Cua promocional» és el sentit de publicitat (tag, tagline) que no consta als etims donats; l'etim 1 és dubtós.",
+"model": "claude-sonnet-5-5"
+},
+"char|n|te": {
+"etim": "3",
+"motiu": "«char» informal per 'te' (brew); és l'ús col·loquial britànic de tea, que no encaixa amb els altres etims. L'etim 3 no ho recull explícitament, però no hi ha cap altre candidat clar, i per això prefereixo no assignar-ho.",
+"model": "claude-sonnet-5-5"
+},
+"veg|n|hortalissa ; vegetal ; verdura": {
+"etim": "1",
+"motiu": "Verdura/hortalissa correspon a 'vegetable(s)'.",
+"model": "claude-sonnet-5-5"
+},
+"Li|n|Li ; liti": {
+"etim": null,
+"motiu": "Símbol químic del liti; cap etim no recull aquest sentit.",
+"model": "claude-sonnet-5-5"
+},
+"O|n|O ; oxigen": {
+"etim": null,
+"motiu": "Símbol químic de l'oxigen; cap etim no recull aquest sentit.",
+"model": "claude-sonnet-5-5"
+},
+"palladium|n|Pd ; pal·ladi": {
+"etim": "2",
+"motiu": "Pal·ladi, element químic de símbol Pd.",
+"model": "claude-sonnet-5-5"
+},
+"Os|n|Os ; osmi": {
+"etim": null,
+"motiu": "Símbol químic de l'osmi; cap etim no recull aquest sentit.",
+"model": "claude-sonnet-5-5"
+},
+"Bi|n|Bi ; bismut": {
+"etim": null,
+"motiu": "Símbol del bismut; els etims mostrats no el recullen.",
+"model": "claude-sonnet-5-5"
+},
+"euro|n|euro": {
+"etim": "1",
+"motiu": "Euro com a moneda.",
+"model": "claude-sonnet-5-5"
+},
+"henry|n|H ; henry": {
+"etim": "1",
+"motiu": "Unitat d'inductància del SI (henry, símbol H), àrea de metrologia.",
+"model": "claude-sonnet-5-5"
+},
+"to shed some light|v|aclarir ; elucidar ; escatir ; esclarir ; matisar": {
+"etim": null,
+"motiu": "El sentit 'aclarir, elucidar' no coincideix clarament amb les definicions d'aquests etims (separar, abocar / dur una locomotora al dipòsit).",
+"model": "claude-sonnet-5-5"
+},
+"to gird|v|cenyir ; circumdar ; encerclar ; envoltar": {
+"etim": "1",
+"motiu": "Cenyir, envoltar amb un cinturó: coincideix amb 'to encircle with, or as if with a belt' de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to will|v|abandonar ; deixar ; entregar ; llegar ; lliurar": {
+"etim": "3",
+"motiu": "Llegar en testament: coincideix amb 'to bequeath (something) to someone in one's will' de l'etim 3.",
+"model": "claude-sonnet-5-5"
+},
+"to wrack|v|desbaratar ; destrossar ; espatllar": {
+"etim": "2",
+"motiu": "Destrossar, espatllar: coincideix amb 'to wreck' de l'etim 2.",
+"model": "claude-sonnet-5-5"
+},
+"to revel|v|delectar-se ; divertir-se ; fruir ; gaudir": {
+"etim": "1",
+"motiu": "Gaudir, fruir, divertir-se: coincideix amb 'to take delight in' i 'to make merry' de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to fit snugly|v|cenyir-se": {
+"etim": "1",
+"motiu": "Cenyir-se (venir ajustat) correspon a 'to be of the right size and shape / conform in size and shape' de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to fit tightly|v|cenyir-se": {
+"etim": "1",
+"motiu": "Cenyir-se (venir ajustat) correspon a 'to be of the right size and shape / conform in size and shape' de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to set in place|v|fixar": {
+"etim": "1",
+"motiu": "'Fixar, col·locar de manera que no es mogui' correspon al sentit de 'to attach or affix' de l'etim 1; l'etim 5 és només sobre dividir classes per nivell.",
+"model": "claude-sonnet-5-5"
+},
+"to pay in|v|ingressar": {
+"etim": "1",
+"motiu": "Ingressar diners (to deposit) és un sentit de pagar amb diners, propi de l'etim 1; l'etim 2 és sobre quallar amb quitrà.",
+"model": "claude-sonnet-5-5"
+},
+"to reave|v|depredar ; desvalisar ; pillar ; saquejar": {
+"etim": "1",
+"motiu": "Saquejar, pillar i robar corresponen a 'to plunder, pillage, rob' de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to say hello|v|saludar": {
+"etim": null,
+"motiu": "'Saludar' (to greet) no correspon a cap dels etims de 'say'; probablement és una entrada errònia o un altre sentit, i no hi ha cap etim clar.",
+"model": "claude-sonnet-5-5"
+},
+"to set fire|v|abrandar ; botar foc ; calar foc ; encendre ; incendiar ; pegar foc": {
+"etim": "1",
+"motiu": "Calar foc és el sentit 'to start (a fire)' de l'etim 1; l'etim 5 no hi té relació.",
+"model": "claude-sonnet-5-5"
+},
+"to set ablaze|v|abrandar ; botar foc ; calar foc ; encendre ; incendiar ; pegar foc": {
+"etim": "1",
+"motiu": "Calar foc és el sentit 'to start (a fire)' de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to set a fire|v|calar foc": {
+"etim": "1",
+"motiu": "'To light a fire' i calar foc corresponen a 'to start (a fire)' de l'etim 1 de 'set'.",
+"model": "claude-sonnet-5-5"
+},
+"to light a fire|v|calar foc": {
+"etim": "2",
+"motiu": "'To set a fire' / calar foc coincideix amb 'to start (a fire)' i 'to set fire to' de l'etim 2 de 'light'.",
+"model": "claude-sonnet-5-5"
+},
+"to break into small pieces|v|destrossar ; esmicolar ; estavellar": {
+"etim": "1",
+"motiu": "Destrossar, esmicolar: trencar en trossos, que correspon al sentit principal de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to set upright|v|adreçar ; allisar ; alçar ; dreçar ; posar dret ; redreçar": {
+"etim": "1",
+"motiu": "Posar dret, adreçar: encaixa amb els sentits de 'set' com a posar (en un estat o posició) de l'etim 1; l'etim 5 és només dividir alumnes per nivell.",
+"model": "claude-sonnet-5-5"
+},
+"to pen|v|compondre ; escriure ; redactar": {
+"etim": "3",
+"motiu": "Compondre, escriure, redactar: correspon a 'to write (an article, a book)' de l'etim 3.",
+"model": "claude-sonnet-5-5"
+},
+"to lead out|v|interlinear": {
+"etim": "2",
+"motiu": "Interlinear en arts gràfiques: omplir amb lingots de plom entre línies, que correspon a l'etim 2 (to pad out text with lead slugs).",
+"model": "claude-sonnet-5-5"
+},
+"to lie|v|sustentar-se": {
+"etim": null,
+"motiu": "'Sustentar-se' per a 'lie' no encaixa clarament amb cap dels sentits; no hi ha prou context.",
+"model": "claude-sonnet-5-5"
+},
+"to fly over|v|sobrevolar": {
+"etim": "2",
+"motiu": "Sobrevolar és volar per l'aire sobre alguna cosa; correspon al sentit general de volar de l'etim 2.",
+"model": "claude-sonnet-5-5"
+},
+"to fly through|v|solcar": {
+"etim": "2",
+"motiu": "Solcar l'aire: viatjar per l'aire, sentit de l'etim 2.",
+"model": "claude-sonnet-5-5"
+},
+"to break into pieces|v|tallar a trossos ; trossejar": {
+"etim": "1",
+"motiu": "Trossejar, tallar a trossos: separar en trossos, sentit de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to limp|v|titil·lar": {
+"etim": null,
+"motiu": "«Titil·lar» no correspon clarament a cap dels sentits de limp; hi ha dubte i no hi ha context suficient.",
+"model": "claude-sonnet-5-5"
+},
+"will|v|∅": {
+"etim": "1",
+"motiu": "Auxiliar de futur, coincideix amb la definició de l'etim 1 (futur); l'etim 3 és el verb de voluntat i testament.",
+"model": "claude-sonnet-5-5"
+},
+"to let a blow pass|v|encaixar": {
+"etim": "1",
+"motiu": "«Encaixar un cop» en esports: let (verb) en aquest sentit és dubtós; però el sentit 'to take a hit' no encaixa amb l'etim 2 (impedir). Massa incert.",
+"model": "claude-sonnet-5-5"
+},
+"to fit with|v|lligar": {
+"etim": "1",
+"motiu": "«Lligar» en el sentit de 'to go with' (combinar, quedar bé) correspon a 'ser adequat' de l'etim 1; l'etim 3 és patir un atac.",
+"model": "claude-sonnet-5-5"
+},
+"to lean out|v|abocar-se": {
+"etim": "1",
+"motiu": "Abocar-se a la finestra és inclinar-se, sentit de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to set up pins|v|plantar les bitlles": {
+"etim": null,
+"motiu": "«Plantar les bitlles» en esports (bitlles) no correspon clarament a cap definició mostrada; no n'estic segur.",
+"model": "claude-sonnet-5-5"
+},
+"to shine with tears|v|espurnejar els ulls": {
+"etim": "1",
+"motiu": "«Espurnejar els ulls» és els ulls que brillen, emeten llum: sentit de brillar (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"to leave in the lurch|v|deixar a l'estacada": {
+"etim": "1",
+"motiu": "«Deixar a l'estacada» és abandonar algú, sentit de marxar o separar-se de (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"to let|v|a lloguer ; de lloguer ; per a llogar": {
+"etim": "1",
+"motiu": "«To let» en el sentit de llogar una propietat a canvi de lloguer pertany a l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to lie through one's teeth|v|mentir descaradament ; mentir per la barba ; mentir per la gola": {
+"etim": "2",
+"motiu": "Mentir descaradament és donar informació falsa amb intenció d'enganyar (etim 2).",
+"model": "claude-sonnet-5-5"
+},
+"to lie in wait|v|anar alerta ; estar a l'aguait ; estar alerta": {
+"etim": "1",
+"motiu": "«To lie in wait / on the lookout»: estar situat o en un estat determinat (etim 1); no és mentir.",
+"model": "claude-sonnet-5-5"
+},
+"to pay lip service|v|defensar només de boca": {
+"etim": "1",
+"motiu": "«To pay lip service»: pagar en sentit figurat, no el sentit de cobrir amb quitrà (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"to hide in plain sight|v|passar desapercebut": {
+"etim": "1",
+"motiu": "«To hide» passar desapercebut: amagar-se o no ser vist (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"to leave in quicksand|v|deixar en fals": {
+"etim": "1",
+"motiu": "«Deixar en fals» és abandonar algú, sentit de deixar o separar-se de (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"to set the iron|v|donar ferro ; donar fulla": {
+"etim": "1",
+"motiu": "«Donar ferro / donar fulla» (ajustar la fulla d'una eina) correspon al sentit general de 'set' com a posar, col·locar o ajustar en una posició determinada. L'etim 5 només fa referència a dividir alumnes per nivell i no hi encaixa.",
+"model": "claude-sonnet-5-5"
+}
+}
+}

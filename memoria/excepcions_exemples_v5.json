@@ -1,0 +1,423 @@
+{
+ "descripcio": "Excepcions manuals dels exemples (v4, 09/07/2026), traspassades a la v5 pel contingut. Clau: id_e v5|sent_eng|sent_cat. Valor: text de la traducció (o llista), o {'eng': ..., 'cat': ...} per forçar l'<eng>.",
+ "excepcions": {
+  "1_3018|This is unspeakable.|Això no té nom.": {
+   "valor": [
+    "indefinible",
+    "indescriptible",
+    "indicible",
+    "inefable",
+    "inenarrable",
+    "inexpressable",
+    "inexprimible"
+   ],
+   "v4": "adjectives-0.xml#2034",
+   "id_registre": "X.01"
+  },
+  "1_3018|This is unspeakable.|Això és molt gros.": {
+   "valor": [
+    "indefinible",
+    "indescriptible",
+    "indicible",
+    "inefable",
+    "inenarrable",
+    "inexpressable",
+    "inexprimible"
+   ],
+   "v4": "adjectives-0.xml#2034",
+   "id_registre": "X.02"
+  },
+  "1_3199|scant reason|escassos motius": {
+   "valor": "escàs",
+   "v4": "adjectives-0.xml#2216",
+   "id_registre": "X.03"
+  },
+  "1_3199|scant resources|recursos escassos": {
+   "valor": "escàs",
+   "v4": "adjectives-0.xml#2216",
+   "id_registre": "X.04"
+  },
+  "1_3199|scant resources|mitjans escassos": {
+   "valor": "escàs",
+   "v4": "adjectives-0.xml#2216",
+   "id_registre": "X.05"
+  },
+  "1_3199|scant rainfall|manca de pluges": {
+   "valor": "escàs",
+   "v4": "adjectives-0.xml#2216",
+   "id_registre": "X.06"
+  },
+  "1_3565|He was momentarily deranged.|Va tenir una alienació mental transitòria.": {
+   "valor": "alienat",
+   "v4": "adjectives-0.xml#2570",
+   "id_registre": "X.07"
+  },
+  "1_3565|He was momentarily deranged.|Va tenir un moment d'alienació mental.": {
+   "valor": "alienat",
+   "v4": "adjectives-0.xml#2570",
+   "id_registre": "X.08"
+  },
+  "1_3849|aimless violence|violència cega": {
+   "valor": "cec",
+   "v4": "adjectives-0.xml#2851",
+   "id_registre": "X.09"
+  },
+  "1_5359|He gave a dismissive wave and walked away.|Va fer un gest de refús i se'n va anar.": {
+   "valor": "desdenyós",
+   "v4": "adjectives-0.xml#4365",
+   "id_registre": "X.10"
+  },
+  "1_5479|a dreary work|una feina feixuga": {
+   "valor": "feixuc",
+   "v4": "adjectives-0.xml#4484",
+   "id_registre": "X.11"
+  },
+  "1_6597|I'm hungry.|Tinc gana.": {
+   "valor": "que té gana",
+   "v4": "adjectives-0.xml#5604",
+   "id_registre": "X.12"
+  },
+  "1_6597|Joan is hungry.|Joan té gana.": {
+   "valor": "que té gana",
+   "v4": "adjectives-0.xml#5604",
+   "id_registre": "X.13"
+  },
+  "1_8843|shaggy eyebrows|celles espesses": {
+   "valor": "espès",
+   "v4": "adjectives-0.xml#7860",
+   "id_registre": "X.14"
+  },
+  "1_8883|lean profits|beneficis escassos": {
+   "valor": "escàs",
+   "v4": "adjectives-0.xml#7900",
+   "id_registre": "X.15"
+  },
+  "1_8998|a willfull look|una mirada insistent": {
+   "valor": {
+    "eng": "willful"
+   },
+   "v4": "adjectives-0.xml#8017",
+   "id_registre": "X.16"
+  },
+  "1_9611|The law extended social welfare to a widening circle of citizens.|La llei va estendre les proteccions socials a un cercle cada vegada més ampli de ciutadans.": {
+   "valor": "que s'amplia",
+   "v4": "adjectives-0.xml#8624",
+   "id_registre": "X.17"
+  },
+  "1_9655|homegrown vegetables|verdures cultivades a casa": {
+   "valor": "casolà",
+   "v4": "adjectives-0.xml#8665",
+   "id_registre": "X.18"
+  },
+  "1_9657|warfighting skills|habilitats de combat": {
+   "valor": "militar",
+   "v4": "adjectives-0.xml#8667",
+   "id_registre": "X.19"
+  },
+  "1_9662|He is unqualified for the job.|No té les condicions per a fer aquesta feina.": {
+   "valor": "no qualificat",
+   "v4": "adjectives-0.xml#8672",
+   "id_registre": "X.20"
+  },
+  "1_12377|She is impervious to insults.|Els insults li rellisquen.": {
+   "valor": "insensible",
+   "v4": "adjectives-0.xml#11374",
+   "id_registre": "X.21"
+  },
+  "1_12488|My old house had structural problems.|La meva antiga casa tenia problemes estructurals.": {
+   "valor": "antic",
+   "v4": "adjectives-0.xml#11482",
+   "id_registre": "X.22"
+  },
+  "1_12655|a high-stakes poker game|una partida en què hi ha molta cosa en joc": {
+   "valor": "amb molt en joc",
+   "v4": "adjectives-0.xml#11641",
+   "id_registre": "X.23"
+  },
+  "3_866|a confused story|una història confusa": {
+   "valor": "confús",
+   "v4": "adjectives-to-check-3.xml#895",
+   "id_registre": "X.24"
+  },
+  "3_1298|The system is down today.|El sistema no funciona avui.": {
+   "valor": "que no funciona",
+   "v4": "adjectives-to-check-3.xml#1340",
+   "id_registre": "X.25"
+  },
+  "3_3956|This building has been up for many years.|Fa molts anys que van construir aquest edifici.": {
+   "valor": "construït",
+   "v4": "adjectives-to-check-3.xml#3786",
+   "id_registre": "X.26"
+  },
+  "4_966|As it turned out, too high.|Va resultar ser massa alt.": {
+   "valor": "tal com va anar",
+   "v4": "adverbs.xml#941",
+   "id_registre": "X.27"
+  },
+  "7_28|Few people have walked on the Moon.|Poques persones han trepitjat la Lluna.": {
+   "valor": "pocs",
+   "v4": "determiners.xml#28",
+   "id_registre": "X.28"
+  },
+  "10_9734|There has been a blackout.|Se n'ha anat la llum.": {
+   "valor": "tall de llum",
+   "v4": "nouns-0.xml#5143",
+   "id_registre": "X.29"
+  },
+  "10_10178|This is a game changer|Això canvia el joc.": {
+   "valor": "punt d'inflexió",
+   "v4": "nouns-0.xml#5562",
+   "id_registre": "X.30"
+  },
+  "16_6358|prop gun|pistola d'attrezzo": {
+   "valor": "element d'attrezzo",
+   "v4": "nouns-common-2.xml#6477",
+   "id_registre": "X.31"
+  },
+  "16_8345|This is their saving grace.|Això els salva.": {
+   "valor": "el que salva",
+   "v4": "nouns-common-2.xml#8477",
+   "id_registre": "X.32"
+  },
+  "16_8345|This is their saving grace.|Això els redimeix.": {
+   "valor": "el que redimeix",
+   "v4": "nouns-common-2.xml#8477",
+   "id_registre": "X.33"
+  },
+  "21_481|The clock's hands are not moving.|Les busques del rellotge no es mouen.": {
+   "valor": "busca",
+   "v4": "nouns-to-check.xml#498",
+   "id_registre": "X.34"
+  },
+  "23_76|There is something about this topic that worries me.|Hi ha una cosa d'aquest tema que em preocupa.": {
+   "valor": "de",
+   "v4": "prepositions.xml#65",
+   "id_registre": "X.35"
+  },
+  "23_76|We will talk about another book.|Parlarem d'un altre llibre.": {
+   "valor": "de",
+   "v4": "prepositions.xml#65",
+   "id_registre": "X.36"
+  },
+  "24_23|This is his.|Això és d'ell.": {
+   "valor": "seu",
+   "v4": "pronouns.xml#23",
+   "id_registre": "X.37"
+  },
+  "24_23|This is hers.|Això és d'ella.": {
+   "valor": "seu",
+   "v4": "pronouns.xml#23",
+   "id_registre": "X.38"
+  },
+  "24_23|This is theirs.|Això és d'ell.": {
+   "valor": "seu",
+   "v4": "pronouns.xml#23",
+   "id_registre": "X.39"
+  },
+  "24_26|This is theirs.|Això és d'ells.": {
+   "valor": "seu",
+   "v4": "pronouns.xml#26",
+   "id_registre": "X.40"
+  },
+  "24_26|These are theirs.|Aquestes són d'ells.": {
+   "valor": "seu",
+   "v4": "pronouns.xml#26",
+   "id_registre": "X.41"
+  },
+  "24_26|This is theirs.|Això és d'elles.": {
+   "valor": "seu",
+   "v4": "pronouns.xml#26",
+   "id_registre": "X.42"
+  },
+  "24_26|These are theirs.|Aquestes són d'elles.": {
+   "valor": "seu",
+   "v4": "pronouns.xml#26",
+   "id_registre": "X.43"
+  },
+  "24_59|As a teenager, one often finds it difficult to fit in the world.|Com a adolescent, sovint trobes difícil encaixar en el món.": {
+   "valor": "tu",
+   "v4": "pronouns.xml#60",
+   "id_registre": "X.44"
+  },
+  "4_2749|however little|per poc que sigui": {
+   "valor": "per més que",
+   "v4": "adverbs.xml#2731",
+   "id_registre": "X.45"
+  },
+  "8_302|He can't even boil an egg, let alone cook a full meal.|Ni tan sols sap bullir un ou, i molt menys cuinar un àpat sencer.": {
+   "valor": "i encara menys",
+   "v4": "expressions.xml#94",
+   "id_registre": "X.46"
+  },
+  "8_425|The government must be held to account for its decisions.|El govern ha de retre comptes per les seves decisions.": {
+   "valor": "fer retre compte",
+   "v4": "expressions.xml#218",
+   "id_registre": "X.47"
+  },
+  "8_456|The kids sneaked a peek at their Christmas presents.|Els nens van espiar un moment els seus regals de Nadal.": {
+   "valor": "espiar breument",
+   "v4": "expressions.xml#247",
+   "id_registre": "X.48"
+  },
+  "8_464|He left me in the lurch at the last moment.|Em va deixar penjat a l'últim moment.": {
+   "valor": "tirat",
+   "v4": "expressions.xml#254",
+   "id_registre": "X.49"
+  },
+  "28_324|Can you hear me?|Em sents?": {
+   "valor": "∅",
+   "v4": "verbs-common-1.xml#328",
+   "id_registre": "X.50"
+  },
+  "28_385|It's raining cats and dogs.|Plou a bots i barrals.": {
+   "valor": "∅",
+   "v4": "verbs-common-1.xml#392",
+   "id_registre": "X.51"
+  },
+  "28_385|The athletes are running around the city.|Els atletes corren per la ciutat.": {
+   "valor": "∅",
+   "v4": "verbs-common-1.xml#392",
+   "id_registre": "X.52"
+  },
+  "29_1942|We needed to stem the bleeding.|Havíem de parar l'hemorràgia.": {
+   "valor": "aturar",
+   "v4": "verbs-common-2.xml#1960",
+   "id_registre": "X.53"
+  },
+  "30_801|This rule doesn't apply to students.|Aquesta norma no val per als estudiants.": {
+   "valor": "valdre",
+   "v4": "verbs-done.xml#334",
+   "id_registre": "X.54"
+  },
+  "30_832|He moonlights as a bartender on weekends.|Fa de cambrer els caps de setmana com a feina extra.": {
+   "valor": [
+    "tenir una feina extra",
+    "fer feines extra"
+   ],
+   "v4": "verbs-done.xml#365",
+   "id_registre": "X.55"
+  },
+  "30_839|The old machine was cannibalized for spare parts.|La màquina vella va ser desmuntada per a aprofitar-ne les peces.": {
+   "valor": "desballestar",
+   "v4": "verbs-done.xml#372",
+   "id_registre": "X.56"
+  },
+  "30_890|The ideas they promote chime with what Americans voted.|Les idees que promouen sintonitzen amb el que els americans van votar.": {
+   "valor": "estar en sintonia amb",
+   "v4": "verbs-done.xml#423",
+   "id_registre": "X.57"
+  },
+  "1_1367|mayoral candidate|candidat a l'alcaldia": {
+   "valor": "de l'alcalde",
+   "v4": "adjectives-0.xml#387",
+   "id_registre": "X.58"
+  },
+  "1_2947|I don't know if Putin is deterrable.|No sé si a Putin se'l pot dissuadir.": {
+   "valor": "que pot ser dissuadit",
+   "v4": "adjectives-0.xml#1965",
+   "id_registre": "X.59"
+  },
+  "1_6075|frantic yells|crits d'esverament": {
+   "valor": "esverat",
+   "v4": "adjectives-0.xml#5077",
+   "id_registre": "X.60"
+  },
+  "4_1506|They dated casually.|Sortien junts de manera esporàdica.": {
+   "valor": "esporàdicament",
+   "v4": "adverbs.xml#1490",
+   "id_registre": "X.61"
+  },
+  "4_5870|He agreed to speak only on condition of anonymity|Va estar d'acord a parlar sempre que conservés l'anonimat.": {
+   "valor": "sempre que conservi l'anonimat",
+   "v4": "adverbs.xml#5847",
+   "id_registre": "X.62"
+  },
+  "1_11965|rampant hostility|hostilitat declarada": {
+   "valor": {
+    "eng": "rampant"
+   },
+   "v4": "adjectives-0.xml#10969",
+   "id_registre": "X.63"
+  },
+  "8_211|Then the scales fell from his eyes.|Llavors li va caure la bena dels ulls": {
+   "valor": {
+    "eng": "the scales fall from someone's eyes"
+   },
+   "v4": "expressions.xml#4",
+   "id_registre": "X.64"
+  },
+  "8_455|The dictator kept the country under his thumb for decades.|El dictador va mantenir el país sota el jou durant dècades.": {
+   "valor": {
+    "eng": "to have under someone's thumb",
+    "cat": "estar sota el jou"
+   },
+   "v4": "expressions.xml#246",
+   "id_registre": "X.65"
+  },
+  "8_512|He really had it coming after all those lies.|Realment s'ho havia ben guanyat després de totes aquelles mentides.": {
+   "valor": {
+    "eng": "to have it coming"
+   },
+   "v4": "expressions.xml#302",
+   "id_registre": "X.66"
+  },
+  "16_6881|He was blowing raspberries with his mouth.|Feia pets amb la boca.": {
+   "valor": {
+    "eng": "raspberry"
+   },
+   "v4": "nouns-common-2.xml#7014",
+   "id_registre": "X.67"
+  },
+  "28_882|He compromised himself by lying to the press.|Va quedar en evidència mentint a la premsa.": {
+   "valor": {
+    "eng": "to compromise oneself"
+   },
+   "v4": "verbs-common-1.xml#888",
+   "id_registre": "X.68"
+  },
+  "29_532|It has to be somewhere.|Ha de ser en alguna banda.": {
+   "valor": {
+    "eng": "to have to"
+   },
+   "v4": "verbs-common-2.xml#545",
+   "id_registre": "X.69"
+  },
+  "29_1130|I wish to recall my accusation.|Vull retirar la meva acusació.": {
+   "valor": {
+    "eng": "to recant"
+   },
+   "v4": "verbs-common-2.xml#1149",
+   "id_registre": "X.70"
+  },
+  "29_2130|The countess wanted to take revenge for the murder.|La comtessa volia venjar l'assassinat.": {
+   "valor": {
+    "eng": "to take revenge"
+   },
+   "v4": "verbs-common-2.xml#2150",
+   "id_registre": "X.71"
+  },
+  "31_119|What you have said is far from the truth.|El que has dit dista molt de la veritat.": {
+   "valor": {
+    "eng": "to be a certain distance"
+   },
+   "v4": "verbs-notcommon.xml#119",
+   "id_registre": "X.72"
+  },
+  "31_139|This whole January we had an unseasonably warm weather.|Ha abrilejat durant tot el gener.": {
+   "valor": {
+    "eng": "to be unseasonably warm",
+    "cat": "abrilejar"
+   },
+   "v4": "verbs-notcommon.xml#139",
+   "id_registre": "X.73"
+  },
+  "31_169|Snakes shed their skin.|Les serps muden la pell.": {
+   "valor": {
+    "eng": "to cast",
+    "cat": "mudar"
+   },
+   "v4": "verbs-notcommon.xml#169",
+   "id_registre": "X.74"
+  }
+ }
+}
