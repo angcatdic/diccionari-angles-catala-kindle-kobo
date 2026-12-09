@@ -4,6 +4,8 @@ Un diccionari **anglès → català** per a la lupa del **Kindle** i del **Kobo*
 
 Les entrades i les traduccions són del [**Diccionari anglès-català de Softcatalà**](https://www.softcatala.org/diccionari-angles-catala/). Aquesta edició només les reorganitza per al lector electrònic i no hi afegeix traduccions pròpies.
 
+> **Aquesta edició no és un producte de Softcatalà ni la distribueix Softcatalà.** Les entrades i les traduccions són obra de Softcatalà; aquí només s'adapten per al Kindle i el Kobo. Si hi trobes errors, escriu a l'adreça de l'apartat «Errors i suggeriments»: els que vinguin de l'adaptació són nostres.
+
 - Unes 60.000 entrades, amb accepcions, definicions, exemples, locucions i variants britàniques i americanes.
 - Les accepcions, de la més usual a la menys usual.
 - Les entrades separades per origen quan cal: *bank* «riba, marge» i *bank* «banc» són dues entrades.
@@ -25,11 +27,15 @@ A l'apartat **[Releases](../../releases)** hi ha els dos fitxers:
 2. Copia `DicK_v5.mobi` a la carpeta **`documents/dictionaries`** del Kindle (si no hi és, a `documents`).
 3. Desconnecta'l. Obre un llibre en anglès, mantén el dit sobre una paraula i, a la finestra del diccionari, tria **Diccionari Anglès Català v5**.
 
+Per a les locucions i els verbs amb partícula (*put up with*, *to rain cats and dogs*), selecciona totes les paraules de la locució. També són dins l'entrada de la paraula principal.
+
 ### Kobo
 
 1. Connecta el Kobo a l'ordinador amb el cable USB.
 2. Copia `dicthtml-en-ca.zip` a la carpeta **`.kobo/custom-dict`** del Kobo (la carpeta `.kobo` és oculta: cal veure els fitxers ocults; si `custom-dict` no hi és, crea-la).
 3. Desconnecta'l. Obre un llibre en anglès, mantén el dit sobre una paraula i tria el diccionari anglès-català.
+
+Per a les locucions i els verbs amb partícula (*put up with*, *to rain cats and dogs*): selecciona totes les paraules de la locució; el Kobo les marca en groc; torna-hi a tocar i surt la locució. També són dins l'entrada de la paraula principal.
 
 Al Kobo, les remissions (*vegeu*) surten en negreta però no fan d'enllaç.
 
@@ -69,4 +75,4 @@ Les respostes de la IA ja són a `memoria/`; la clau de l'API d'Anthropic (varia
 
 ---
 
-**English:** An English → Catalan dictionary for the Kindle and Kobo lookup feature, built from the [Softcatalà English-Catalan Dictionary](https://github.com/Softcatala/diccionari-angles-catala) data (CC-BY 4.0), with inflected forms from Wiktionary. Download it from [Releases](../../releases). Dictionary: CC-BY-SA 4.0.
+**English:** An English → Catalan dictionary for the Kindle and Kobo lookup feature, adapted (not made or distributed by Softcatalà) from the [Softcatalà English-Catalan Dictionary](https://github.com/Softcatala/diccionari-angles-catala) data (CC-BY 4.0), with inflected forms from Wiktionary. Download it from [Releases](../../releases). Dictionary: CC-BY-SA 4.0.

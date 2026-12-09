@@ -11,7 +11,7 @@ crèdits i la llicència (backmatter.xhtml), l'OPF i l'NCX. Fa com la v4
     (avís de Kevin Atkinson), wordfreq (CC-BY-SA); el conjunt, CC-BY-SA 4.0;
   - sense el nom de l'autor de l'adaptació (per ara); el contacte, quan hi hagi
     l'adreça (CONTACTE, a sota: si és buit, no surt).
-Abans d'escriure comprova que hi siguin el Cover.jpg, el styles.css i els 27
+Abans d'escriure comprova que hi siguin el Cover.jpg, el SClogo.png, el styles.css i els 27
 XHTML; si en falta algun, s'atura.
 
 ÚS (des de C:\\dicK):   python scripts\\15_opf_ncx.py
@@ -36,7 +36,7 @@ TITOL = "Diccionari Anglès Català v5"
 NOM_CURT = "English-Catalan v5"
 NOM_LLARG = "English Catalan Dictionary v5"
 UUID = "urn:uuid:c9460eff-73b8-4799-b28f-266f4e3d7044"      # nou per a la v5 (la v4: a4c0e845-…)
-AUTOR = "Softcatalà"                                        # les dades; l'adaptació, sense nom (1/11)
+AUTOR = "Dades: Softcatalà · Edició: angcatdic"            # 8/12: que quedi clar que no és un producte de Softcatalà
 CONTACTE = "angcatdic@gmail.com"                                               # p. ex. "nom@gmail.com" (quan existeixi)
 SECCIONS = list(string.ascii_lowercase) + ["zz"]
 
@@ -63,6 +63,11 @@ FRONT = f"""    <h1>{NOM_LLARG}</h1>
         <b>Versió:</b> v5<br/>
         <b>Dades:</b> diccionari anglès-català de Softcatalà, versió del 18 de juliol de 2026 ({E.COMMIT_SOFTCATALA})<br/>
         <b>Generat:</b> {{data}}
+    </p>
+    <p>
+        Les entrades i les traduccions són del <b>diccionari anglès-català de Softcatalà</b>. Aquesta edició
+        per al Kindle i el Kobo <b>no és un producte de Softcatalà ni la distribueix Softcatalà</b>: només
+        n'adapta les dades.
     </p>
 
     <h2>Com fer-lo servir al Kindle</h2>
@@ -95,6 +100,7 @@ FRONT = f"""    <h1>{NOM_LLARG}</h1>
 BACK = f"""    <h1>Crèdits i llicència</h1>
 
     <h2>Les dades</h2>
+    <p class="logo"><img src="SClogo.png" alt="Softcatalà" width="120" /></p>
     <p>
         Les entrades i les traduccions són del <b>diccionari anglès-català de Softcatalà</b>
         (David Cànovas, Jaume Ortolà, Marc Riera), publicat amb la llicència Creative Commons
@@ -103,6 +109,10 @@ BACK = f"""    <h1>Crèdits i llicència</h1>
         Softcatalà, al seu torn, hi incorpora dades revisades del Wiktionary, el Catalan Dictionary, el TERMCAT
         (terminologia oberta), l'Open English Wordnet i la llista de Xavier Pàmies.<br/>
         Moltes gràcies a Softcatalà per la feina i per publicar-les.
+    </p>
+    <p>
+        Aquesta edició per al Kindle i el Kobo <b>no és un producte de Softcatalà ni la distribueix Softcatalà</b>:
+        només n'adapta les dades. Els errors que s'hi puguin haver introduït són de l'adaptació.
     </p>
 
     <h2>Altres fonts</h2>
@@ -176,6 +186,7 @@ def opf(data: str) -> str:
   <manifest>
     <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml" />
     <item id="cover" href="Cover.jpg" media-type="image/jpeg" properties="cover-image" />
+    <item id="sclogo" href="SClogo.png" media-type="image/png" />
     <item id="coverpage" href="cover.xhtml" media-type="application/xhtml+xml" />
     <item id="frontmatter" href="frontmatter.xhtml" media-type="application/xhtml+xml" />
     <item id="backmatter" href="backmatter.xhtml" media-type="application/xhtml+xml" />
@@ -226,7 +237,7 @@ def ncx() -> str:
 
 
 def main():
-    falten = [p for p in [DIR_MOBI / "Cover.jpg", DIR_MOBI / "styles.css"] +
+    falten = [p for p in [DIR_MOBI / "Cover.jpg", DIR_MOBI / "SClogo.png", DIR_MOBI / "styles.css"] +
               [DIR_MOBI / "xhtml" / f"{s}.xhtml" for s in SECCIONS] if not p.exists()]
     if falten:
         sys.exit("Falten fitxers a mobi\\ (fes primer el pas 14 i posa-hi el Cover.jpg):\n  " +

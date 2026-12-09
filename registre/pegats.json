@@ -81,24 +81,6 @@
   "que": "«higiència» → «higiènica»"
  },
  {
-  "id": "R0012",
-  "tipus": "D05 POS",
-  "fitxer": "adjectives-0.xml",
-  "linia": 3731,
-  "vella": "      <eng class=\"n\" tags=\"US attributive\">fiber-optic</eng>",
-  "nova": "      <eng class=\"adj\" tags=\"US attributive\">fiber-optic</eng>",
-  "que": "«fiber-optic» n → adj"
- },
- {
-  "id": "R0012",
-  "tipus": "D05 POS",
-  "fitxer": "adjectives-0.xml",
-  "linia": 3732,
-  "vella": "      <eng class=\"n\" tags=\"UK attributive\">fibre-optic</eng>",
-  "nova": "      <eng class=\"adj\" tags=\"UK attributive\">fibre-optic</eng>",
-  "que": "«fibre-optic» n → adj"
- },
- {
   "id": "R0013",
   "tipus": "D03 typo",
   "fitxer": "adjectives-0.xml",
@@ -1024,15 +1006,6 @@
   "vella": "      <eng class=\"adj\" feminine=\"eterna\">etern</eng>",
   "nova": "      <cat class=\"adj\" feminine=\"eterna\">etern</cat>",
   "que": "correcció de la v4"
- },
- {
-  "id": "R0115",
-  "tipus": "D05 POS",
-  "fitxer": "adjectives-to-check-3.xml",
-  "linia": 14037,
-  "vella": "      <eng class=\"n\" tags=\"attributive\">plastic</eng>",
-  "nova": "      <eng class=\"adj\" tags=\"attributive\">plastic</eng>",
-  "que": "«plastic» n → adj"
  },
  {
   "id": "R0116",
@@ -3024,15 +2997,6 @@
   "que": "«clearange» → «clearance»"
  },
  {
-  "id": "R0331",
-  "tipus": "D06 gènere",
-  "fitxer": "nouns-common-1.xml",
-  "linia": 34816,
-  "vella": "      <cat class=\"f\">clímax</cat>",
-  "nova": "      <cat class=\"m\">clímax</cat>",
-  "que": "«clímax» f → m"
- },
- {
   "id": "R0332",
   "tipus": "D06 gènere",
   "fitxer": "nouns-common-1.xml",
@@ -3780,15 +3744,6 @@
   "que": "«elevació» m → f"
  },
  {
-  "id": "R0419",
-  "tipus": "D03 typo",
-  "fitxer": "nouns-common-2.xml",
-  "linia": 12447,
-  "vella": "      <cat class=\"m\" feminine=\"terrossa\">terròs</cat>",
-  "nova": "      <cat class=\"m\" feminine=\"terrosa\">terròs</cat>",
-  "que": "«terrossa» → «terrosa»"
- },
- {
   "id": "R0420",
   "tipus": "D06 gènere",
   "fitxer": "nouns-common-2.xml",
@@ -4266,15 +4221,6 @@
   "que": "«limitació» m → f"
  },
  {
-  "id": "R0471",
-  "tipus": "D03 typo",
-  "fitxer": "nouns-common-2.xml",
-  "linia": 44857,
-  "vella": "    <e done=\"yes\" src=\"\" area=\"astronomia\" def_cat=\"Moviment orbital d'un cos celest al voltant d'un altre.\">",
-  "nova": "    <e done=\"yes\" src=\"\" area=\"astronomia\" def_cat=\"Moviment orbital d'un cos celeste al voltant d'un altre.\">",
-  "que": "«celest» → «celeste»"
- },
- {
   "id": "R0473",
   "tipus": "D06 gènere",
   "fitxer": "nouns-common-2.xml",
@@ -4363,15 +4309,6 @@
   "vella": "      <eng class=\"n\">esthesia</eng>",
   "nova": "      <eng class=\"n\" tags=\"US\">esthesia</eng>",
   "que": "«esthesia» + US"
- },
- {
-  "id": "R0481",
-  "tipus": "D03 typo",
-  "fitxer": "nouns-common-2.xml",
-  "linia": 51022,
-  "vella": "      <cat class=\"f\">sintència</cat>",
-  "nova": "      <cat class=\"f\">sentència</cat>",
-  "que": "«sintència» → «sentència»"
  },
  {
   "id": "R0482",
@@ -4786,15 +4723,6 @@
   "vella": "      <cat class=\"m\">ensopegada</cat>",
   "nova": "      <cat class=\"f\">ensopegada</cat>",
   "que": "«ensopegada» m → f"
- },
- {
-  "id": "R0528",
-  "tipus": "D03 typo",
-  "fitxer": "nouns-to-check.xml",
-  "linia": 1349,
-  "vella": "      <cat class=\"f\">poruguesa</cat>",
-  "nova": "      <cat class=\"f\">portuguesa</cat>",
-  "que": "«poruguesa» → «portuguesa»"
  },
  {
   "id": "R0529",
