@@ -1,6 +1,6 @@
 """
-fer_pegats_manuals.py — les correccions del full «a mà» (pegats.xlsx), decidides a mà el 23/11/2026,
-escrites com a pegats exactes → registre\\pegats_manuals.json.
+fer_pegats_manuals.py — les correccions del full «a mà» (pegats.xlsx), decidides el 23/11/2026
+amb el Salvador, escrites com a pegats exactes → registre\\pegats_manuals.json.
 S'escriu sobre l'estat dels XML DESPRÉS dels pegats automàtics (pegats.json), amb els números de línia
 de xml_font. Només cal tornar-lo a fer si canvien els XML de Softcatalà o el registre.
 """
@@ -217,7 +217,7 @@ mou_a_cat("nouns-common-1.xml", '<eng class="n">grup empresarial</eng>', '<cat c
 mou_a_cat("nouns-common-1.xml", '<eng class="n">devastació</eng>', '<cat class="f">devastació</cat>', "R0370")
 mou_a_cat("nouns-common-1.xml", '<eng class="n" feminine="fitòloga">fitòleg</eng>', '<cat class="m" feminine="fitòloga">fitòleg</cat>', "R0388")
 
-# ══ 27/11: exemples, usages i tommyrot (revisió dels exemples amb el corrector; decidit a mà) ══
+# ══ 27/11: exemples, usages i tommyrot (revisió dels exemples amb el corrector; decidit amb el Salvador) ══
 def canvia_tots(ids, f, a, b, n, que):
     """Canvia «a» per «b» a TOTES les línies del fitxer que el porten; n = quantes n'hi ha d'haver."""
     ls = fitxer(f)
@@ -301,6 +301,9 @@ canvia_tots("30/11 light", "nouns-common-2.xml", 'def_cat="Brillantorbrillantor.
 
 # 30/11: in broad day light → in broad daylight
 canvia_tots("30/11 daylight", "adverbs.xml", ">in broad day light<", ">in broad daylight<", 1, "in broad daylight")
+
+# 10/12 (Softcatalà): terròs, com a insult (blockhead), no té femení
+canvia_tots("10/12 terròs", "nouns-common-2.xml", '<cat class="m" feminine="terrossa">terròs<', '<cat class="m">terròs<', 1, "terròs sense femení")
 
 (ARREL / "registre" / "pegats_manuals.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"{len(out)} pegats manuals → registre\\pegats_manuals.json · ja fets pels automàtics: {ja_fets}")

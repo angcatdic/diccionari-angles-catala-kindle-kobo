@@ -1492,5 +1492,14 @@
   "vella": "      <eng class=\"adv\">in broad day light</eng>",
   "nova": "      <eng class=\"adv\">in broad daylight</eng>",
   "que": "in broad daylight"
+ },
+ {
+  "id": "10/12 terròs",
+  "tipus": "exemples (27/11)",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 12447,
+  "vella": "      <cat class=\"m\" feminine=\"terrossa\">terròs</cat>",
+  "nova": "      <cat class=\"m\">terròs</cat>",
+  "que": "terròs sense femení"
  }
 ]

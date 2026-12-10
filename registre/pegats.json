@@ -4221,6 +4221,15 @@
   "que": "«limitació» m → f"
  },
  {
+  "id": "R0471",
+  "tipus": "D03 typo",
+  "fitxer": "nouns-common-2.xml",
+  "linia": 44857,
+  "vella": "    <e done=\"yes\" src=\"\" area=\"astronomia\" def_cat=\"Moviment orbital d'un cos celest al voltant d'un altre.\">",
+  "nova": "    <e done=\"yes\" src=\"\" area=\"astronomia\" def_cat=\"Moviment orbital d'un cos celeste al voltant d'un altre.\">",
+  "que": "«celest» → «celeste»"
+ },
+ {
   "id": "R0473",
   "tipus": "D06 gènere",
   "fitxer": "nouns-common-2.xml",
