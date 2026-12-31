@@ -10,7 +10,7 @@ Les respostes es desen a memoria\\ordre_ia_v5.json a mesura que arriben (si es
 talla, continua on era; no es pregunta mai dues vegades el mateix). El muntatge
 (pas 13) les fa servir; on no n'hi ha, ordena amb les regles simples.
 
-CLAU: $env:ANTHROPIC_API_KEY = (Get-Content C:\\dick_v4\\claude_api_key.txt -Raw).Trim()
+CLAU: $env:ANTHROPIC_API_KEY = (Get-Content C:\\ClausAI\\claude_api_key.txt -Raw).Trim()
 ÚS (des de C:\\dicK):   python scripts\\ordre_ia.py            (--prova N: només N consultes)
 ENTRADA: json\\12_amfitrio.json
 SORTIDA: memoria\\ordre_ia_v5.json · control\\ordre_ia_errors.txt (les respostes que no s'han pogut fer servir)
@@ -188,7 +188,7 @@ def main():
         return
     if not clau_api:
         sys.exit("No trobo la clau. Escriu primer:\n"
-                 "  $env:ANTHROPIC_API_KEY = (Get-Content C:\\dick_v4\\claude_api_key.txt -Raw).Trim()")
+                 "  $env:ANTHROPIC_API_KEY = (Get-Content C:\\ClausAI\\claude_api_key.txt -Raw).Trim()")
 
     pany = threading.Lock()
     fetes = [0]

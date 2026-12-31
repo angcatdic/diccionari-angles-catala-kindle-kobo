@@ -474,6 +474,86 @@
 "etim": "1",
 "motiu": "«Donar ferro / donar fulla» (ajustar la fulla d'una eina) correspon al sentit general de 'set' com a posar, col·locar o ajustar en una posició determinada. L'etim 5 només fa referència a dividir alumnes per nivell i no hi encaixa.",
 "model": "claude-sonnet-5-5"
+},
+"fossa|n|fossa": {
+"etim": "1",
+"motiu": "«Fossa» com a sinònim de «pit» (cavitat, sots) correspon a l'etim 1, el llatí; l'etim 2 és l'animal de Madagascar.",
+"model": "claude-sonnet-5-5"
+},
+"pastel|n|pastel": {
+"etim": "1",
+"motiu": "Pastel en pintura (art) correspon al color suau o al dibuix fet amb pastel, etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to spit out|v|escopir": {
+"etim": "2",
+"motiu": "Escopir és expulsar saliva o menjar de la boca, etim 2.",
+"model": "claude-sonnet-5-5"
+},
+"to spit up|v|regurgitar": {
+"etim": "2",
+"motiu": "Regurgitar (spat up) és expulsar de la boca, relacionat amb escopir; etim 2.",
+"model": "claude-sonnet-5-5"
+},
+"to break something into small pieces|v|destrossar ; esmicolar ; fer miques": {
+"etim": "1",
+"motiu": "Esmicolar o destrossar és trencar en trossos, sentit bàsic de break (etim 1).",
+"model": "claude-sonnet-5-5"
+},
+"to break into small pieces|v|destrossar-se ; esmicolar-se ; fer-se miques": {
+"etim": "1",
+"motiu": "Esmicolar-se és trencar-se en trossos, etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to tear asunder|v|desmembrar ; esquinçar ; separar violentament": {
+"etim": "1",
+"motiu": "Esquinçar o separar violentament és estripar, etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to wear away|v|desgastar": {
+"etim": "1",
+"motiu": "Desgastar (erosionar) correspon a 'to erode' de l'etim 1.",
+"model": "claude-sonnet-5-5"
+},
+"to bid farewell|v|acomiadar ; acomiadar-se ; dir adeu": {
+"etim": "1",
+"motiu": "«Bid farewell» és 'to utter a greeting or salutation' (acomiadar-se), sentit de l'etim 1 (formes bid/bade/bidden). L'etim 2 és de subhastes i ofertes.",
+"model": "claude-sonnet-5-5"
+},
+"to say farewell|v|acomiadar ; acomiadar-se ; dir adeu": {
+"etim": "1",
+"motiu": "«Say farewell» usa 'say' en el sentit de pronunciar o dir, de l'etim 1 (passat said). L'etim 3 vol dir 'intentar'.",
+"model": "claude-sonnet-5-5"
+},
+"to say goodbye|v|acomiadar ; acomiadar-se ; dir adeu": {
+"etim": "1",
+"motiu": "«Said goodbye» és 'dir' (pronunciar), etim 1, amb passat said, no pas l'etim 3 'intentar'.",
+"model": "claude-sonnet-5-5"
+},
+"sum|n|agrupació ; categoria ; classe ; conjunt ; divisió ; família ; grup ; gènere ; mena ; tipus ; índole": {
+"etim": null,
+"motiu": "L'entrada tracta de 'categoria, classe, grup', que no correspon a cap dels etims de 'sum' (quantitat, moneda, districte administratiu). Sembla una entrada d'un altre mot (p. ex. 'set'), així que no hi ha coincidència.",
+"model": "claude-sonnet-5-5"
+},
+"to set upright|v|adreçar ; alçar ; dreçar ; posar dret ; redreçar": {
+"etim": "1",
+"motiu": "Les traduccions 'adreçar, alçar, posar dret' corresponen al sentit verbal de 'set' com a posar o col·locar en una posició o estat. L'etim 5 (dividir una classe segons l'habilitat) no hi encaixa.",
+"model": "claude-sonnet-5-5"
+},
+"sum|n|agrupació ; categoria ; classe ; conjunt ; divisió ; família ; grup ; gènere ; mena ; tipus": {
+"etim": null,
+"motiu": "L'entrada significa 'categoria, classe' (sort/kind/type), que no correspon a cap dels etims de 'sum' (suma, moneda, districte). Probablement hi ha un error d'assignació de paraula.",
+"model": "claude-sonnet-5-5"
+},
+"to will|v|deixar ; entregar ; llegar": {
+"etim": "3",
+"motiu": "Sentit jurídic de llegar (to bequeath), que correspon a l'etim 3 de 'will' com a verb: llegar en testament.",
+"model": "claude-sonnet-5-5"
+},
+"to bear|v|afectar ; repercutir": {
+"etim": "2",
+"motiu": "'Bear on/upon' (afectar, repercutir) deriva del sentit 'to press or impinge upon' de l'etim 2, amb passat 'bore'.",
+"model": "claude-sonnet-5-5"
 }
 }
 }

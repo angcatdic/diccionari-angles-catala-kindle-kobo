@@ -44,7 +44,7 @@ informations només lupa).
 VARIANTS (variant_de) i FORMES CURTES (see): les seves formes, nomes_lupa.
 
 CLAU DE L'API (només per al cas B): variable d'entorn ANTHROPIC_API_KEY.
-    $env:ANTHROPIC_API_KEY = (Get-Content C:\\dick_v4\\claude_api_key.txt -Raw).Trim()
+    $env:ANTHROPIC_API_KEY = (Get-Content C:\\ClausAI\\claude_api_key.txt -Raw).Trim()
 Amb --sense-ia no es fa cap consulta (el cas B queda amb la regla, marcat).
 
 ÚS (des de C:\\dicK):   python scripts\\11_flexions.py     (o --sense-ia)
@@ -496,7 +496,7 @@ def main():
     if falten and not sense_ia:
         if not clau_api:
             sys.exit("No trobo la clau. Escriu primer:\n"
-                     "  $env:ANTHROPIC_API_KEY = (Get-Content C:\\dick_v4\\claude_api_key.txt -Raw).Trim()\n"
+                     "  $env:ANTHROPIC_API_KEY = (Get-Content C:\\ClausAI\\claude_api_key.txt -Raw).Trim()\n"
                      "(o executa amb --sense-ia)")
         for i in range(0, len(falten), 8):
             tros, text, per_id = falten[i:i + 8], [], {}

@@ -1,5 +1,5 @@
 """
-15_opf_ncx.py — PAS 15 de la v5: el que falta perquè el kindlegen faci el .mobi
+15_opf_ncx.py — PAS 15 de la v6: el que falta perquè el kindlegen faci el .mobi
 ═══════════════════════════════════════════════════════════════════════════════
 Escriu a mobi\\ la portada (cover.xhtml), la introducció (frontmatter.xhtml), els
 crèdits i la llicència (backmatter.xhtml), l'OPF i l'NCX. Fa com la v4
@@ -15,7 +15,7 @@ Abans d'escriure comprova que hi siguin el Cover.jpg, el SClogo.png, el styles.c
 XHTML; si en falta algun, s'atura.
 
 ÚS (des de C:\\dicK):   python scripts\\15_opf_ncx.py
-DESPRÉS:  kindlegen mobi\\Diccionari.opf -c1 -dont_append_source -o DicK_v5.mobi
+DESPRÉS:  kindlegen mobi\\Diccionari.opf -c1 -dont_append_source -o DicK_v6.mobi
 SORTIDA:  mobi\\cover.xhtml · frontmatter.xhtml · backmatter.xhtml · style.css ·
           Diccionari.opf · toc.ncx
 """
@@ -32,10 +32,10 @@ import esquema as E                      # noqa: E402
 from control import ARREL                # noqa: E402
 
 DIR_MOBI = ARREL / "mobi"
-TITOL = "Diccionari Anglès Català v5"
-NOM_CURT = "English-Catalan v5"
-NOM_LLARG = "English Catalan Dictionary v5"
-UUID = "urn:uuid:c9460eff-73b8-4799-b28f-266f4e3d7044"      # nou per a la v5 (la v4: a4c0e845-…)
+TITOL = "Diccionari Anglès Català v6"
+NOM_CURT = "English-Catalan v6"
+NOM_LLARG = "English Catalan Dictionary v6"
+UUID = "urn:uuid:2c6fb008-e176-483f-847c-7540516c07af"      # nou per a la v6 (la v5: c9460eff-…, la v4: a4c0e845-…)
 AUTOR = "Dades: Softcatalà · Edició: angcatdic"            # 8/12: que quedi clar que no és un producte de Softcatalà
 CONTACTE = "angcatdic@gmail.com"                                               # p. ex. "nom@gmail.com" (quan existeixi)
 SECCIONS = list(string.ascii_lowercase) + ["zz"]
@@ -60,8 +60,8 @@ COVER = """    <div>
 
 FRONT = f"""    <h1>{NOM_LLARG}</h1>
     <p>
-        <b>Versió:</b> v5<br/>
-        <b>Dades:</b> diccionari anglès-català de Softcatalà, versió del 18 de juliol de 2026 ({E.COMMIT_SOFTCATALA})<br/>
+        <b>Versió:</b> v6<br/>
+        <b>Dades:</b> diccionari anglès-català de Softcatalà, versió del 7 de desembre de 2026 ({E.COMMIT_SOFTCATALA})<br/>
         <b>Generat:</b> {{data}}
     </p>
     <p>
@@ -82,8 +82,10 @@ FRONT = f"""    <h1>{NOM_LLARG}</h1>
     <p>
         <b>Primera línia:</b> la paraula; el número petit (<i>bank</i><sup>1</sup>, <i>bank</i><sup>2</sup>) separa
         paraules que s'escriuen igual però són d'origen o de categoria diferents.<br/>
-        <b>Segona línia:</b> la categoria (n, v, adj…), les formes flexionades entre parèntesis i, si cal, la regió
-        (US, UK, AU) i el registre (slang).<br/>
+        <b>Segona línia:</b> la categoria (n, v, adj…), la pronúncia (americana i britànica: <i>US</i> /hɑrt/ ·
+        <i>UK</i> /hɑːt/; si és la mateixa, una sola vegada), les formes flexionades entre parèntesis i, si cal,
+        la regió (US, UK, AU) i el registre (slang). La pronúncia és la de Softcatalà; on no n'hi ha, la del
+        Wiktionary o, si tampoc, una de feta amb IA. Les locucions no en porten.<br/>
         <b>Tercera línia:</b> les altres maneres d'escriure-la (<i>UK:</i> harbour) o, als números, les xifres
         (100 · C · a hundred).<br/>
         <b>Accepcions:</b> numerades, de la més usual a la menys usual. Al davant, en lletra petita, la definició
@@ -118,7 +120,9 @@ BACK = f"""    <h1>Crèdits i llicència</h1>
     <h2>Altres fonts</h2>
     <p>
         <b>Wiktionary</b>, a través de <b>kaikki.org</b> (Wiktextract, Tatu Ylonen): les formes flexionades, els
-        orígens de les paraules i l'ordre dels sentits. Dades amb llicència CC-BY-SA i GFDL.<br/>
+        orígens de les paraules, l'ordre dels sentits i algunes pronúncies (sobretot les de paraules que
+        s'escriuen igual i es pronuncien diferent: <i>tear</i> «llàgrima» /tɪr/ i «estrip» /ter/). Dades amb
+        llicència CC-BY-SA i GFDL.<br/>
         <a href="https://kaikki.org/">https://kaikki.org/</a> · <a href="https://en.wiktionary.org/">https://en.wiktionary.org/</a>
     </p>
     <p>
@@ -141,7 +145,10 @@ BACK = f"""    <h1>Crèdits i llicència</h1>
         flexionades, ajunta les entrades i les locucions, ordena les accepcions de la més usual a la menys usual
         i corregeix alguns errors evidents de les dades. No hi afegeix traduccions pròpies.
         Una IA (Claude, d'Anthropic) ha proposat l'ordre de les accepcions i, en els casos dubtosos, l'origen
-        d'algunes paraules i l'entrada on va alguna locució; les decisions s'han revisat a mà.
+        d'algunes paraules i l'entrada on va alguna locució. També ha assenyalat les traduccions d'un grup de
+        Softcatalà que no van bé amb una de les paraules del grup (només s'amaguen a l'entrada d'aquella paraula)
+        i ha fet la pronúncia de les unes 8.000 paraules que no en tenien. Les decisions s'han revisat a mà, sovint
+        amb mostres.
     </p>
     <p>
         Els programes (scripts de Python) que fan el diccionari a partir de les dades de Softcatalà s'han escrit
@@ -260,7 +267,7 @@ def main():
     (DIR_MOBI / "style.css").write_text((DIR_MOBI / "styles.css").read_text(encoding="utf-8"), encoding="utf-8")
     print(f"Escrits a {DIR_MOBI}: " + ", ".join(fitxers) + ", style.css")
     print(f"Títol: {TITOL} · UUID: {UUID}" + ("" if CONTACTE else " · contacte: encara no"))
-    print("Ara:  kindlegen mobi\\Diccionari.opf -c1 -dont_append_source -o DicK_v5.mobi")
+    print("Ara:  kindlegen mobi\\Diccionari.opf -c1 -dont_append_source -o DicK_v6.mobi")
 
 
 if __name__ == "__main__":

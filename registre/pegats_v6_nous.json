@@ -1,0 +1,122 @@
+[
+ {
+  "id": "V6-01",
+  "tipus": "v6 (19/12)",
+  "que": "corking: oportunity → opportunity",
+  "origen": "v6",
+  "ocurrencia": 1,
+  "context": [
+   "<eng class=\"adj\">corking</eng>"
+  ],
+  "vella": "<example sent_cat=\"una oportunitat immillorable\" sent_eng=\"a corking oportunity\"/>",
+  "nova": "<example sent_cat=\"una oportunitat immillorable\" sent_eng=\"a corking opportunity\"/>"
+ },
+ {
+  "id": "V6-02",
+  "tipus": "v6 (19/12)",
+  "que": "adulterer: femenins separats per punt i coma",
+  "origen": "v6",
+  "ocurrencia": 1,
+  "context": [
+   "<cat class=\"m\" feminine=\"adúltera\">adúlter</cat>"
+  ],
+  "vella": "<eng class=\"n\" feminine=\"adulteress or adultress\">adulterer</eng>",
+  "nova": "<eng class=\"n\" feminine=\"adulteress; adultress\">adulterer</eng>"
+ },
+ {
+  "id": "V6-03",
+  "tipus": "v6 (19/12)",
+  "que": "lead n «principal»: + attributive",
+  "origen": "v6",
+  "ocurrencia": 1,
+  "context": [
+   "<cat class=\"adj\">principal</cat>"
+  ],
+  "vella": "<eng class=\"n\" ipa_manual=\"yes\">lead</eng>",
+  "nova": "<eng class=\"n\" ipa_manual=\"yes\" tags=\"attributive\">lead</eng>"
+ },
+ {
+  "id": "V6-04",
+  "tipus": "v6 (20/12)",
+  "que": "refit → to refit (reconvertir)",
+  "origen": "v6",
+  "ocurrencia": 1,
+  "context": [
+   "<cat class=\"v\" grammar=\"tr\">reconvertir</cat>"
+  ],
+  "vella": "<eng class=\"v\" grammar=\"tr\">refit</eng>",
+  "nova": "<eng class=\"v\" grammar=\"tr\">to refit</eng>"
+ },
+ {
+  "id": "V6-05",
+  "tipus": "v6 (20/12)",
+  "que": "refit → to refit (retocar)",
+  "origen": "v6",
+  "ocurrencia": 1,
+  "context": [
+   "<cat class=\"v\" grammar=\"tr\">retocar</cat>"
+  ],
+  "vella": "<eng class=\"v\" grammar=\"tr\">refit</eng>",
+  "nova": "<eng class=\"v\" grammar=\"tr\">to refit</eng>"
+ },
+ {
+  "id": "V6-06",
+  "tipus": "v6 (20/12)",
+  "que": "patch together → to patch together",
+  "origen": "v6",
+  "ocurrencia": 1,
+  "context": [
+   "<eng class=\"v\" grammar=\"tr\">to patchwork</eng>"
+  ],
+  "vella": "<eng class=\"v\" grammar=\"tr\">patch together</eng>",
+  "nova": "<eng class=\"v\" grammar=\"tr\">to patch together</eng>"
+ },
+ {
+  "id": "V6-07",
+  "tipus": "v6 (20/12)",
+  "que": "stultify → to stultify (estupiditzar)",
+  "origen": "v6",
+  "ocurrencia": 1,
+  "context": [
+   "<cat class=\"v\" grammar=\"tr\">estupiditzar</cat>"
+  ],
+  "vella": "<eng class=\"v\" grammar=\"tr\">stultify</eng>",
+  "nova": "<eng class=\"v\" grammar=\"tr\">to stultify</eng>"
+ },
+ {
+  "id": "V6-08",
+  "tipus": "v6 (20/12)",
+  "que": "stultify → to stultify (atordir)",
+  "origen": "v6",
+  "ocurrencia": 1,
+  "context": [
+   "<cat class=\"v\" grammar=\"tr\">atordir</cat>"
+  ],
+  "vella": "<eng class=\"v\" grammar=\"tr\">stultify</eng>",
+  "nova": "<eng class=\"v\" grammar=\"tr\">to stultify</eng>"
+ },
+ {
+  "id": "V6-09",
+  "tipus": "v6 (20/12)",
+  "que": "optimise: es treu (ja hi ha to optimise)",
+  "origen": "v6",
+  "ocurrencia": 1,
+  "context": [
+   "<eng class=\"v\" grammar=\"tr\" tags=\"UK\">to optimise</eng>"
+  ],
+  "vella": "<eng class=\"v\" grammar=\"tr\" tags=\"UK\">optimise</eng>",
+  "nova": null
+ },
+ {
+  "id": "V6-10",
+  "tipus": "v6 (31/12)",
+  "que": "a nickle's worth of → a nickel's worth of",
+  "origen": "v6",
+  "ocurrencia": 1,
+  "context": [
+   "<cat class=\"adj\" feminine=\"petita\">petit</cat>"
+  ],
+  "vella": "<eng class=\"n\">a nickle's worth of</eng>",
+  "nova": "<eng class=\"n\">a nickel's worth of</eng>"
+ }
+]

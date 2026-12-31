@@ -1393,13 +1393,14 @@
 ]
 },
 "on the fly|adv|fly": {
-"entrada": "fly|v|2",
-"motiu": "'on the fly' ve de volar (fly, verb), 'al vol'. Les altres entrades (mosca, bragueta, adjectiu eixerit) no hi encaixen. L'etim 2 del verb és 'desaparèixer', però és l'únic verb disponible.",
+"entrada": "fly|n|3",
+"motiu": "'on the fly' = al vol, nom referit al vol",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "fly|adj|",
 "fly|n|",
 "fly|n|1",
+"fly|n|3",
 "fly|v|2"
 ]
 },
@@ -1553,12 +1554,12 @@
 },
 "on the bright side|adv|side": {
 "entrada": "side|n|",
-"motiu": "Nom: part, vessant.",
+"motiu": "nom: part, vessant",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "for the time being|adv|time": {
@@ -1820,12 +1821,12 @@
 },
 "on the right-hand side|adv|side": {
 "entrada": "side|n|",
-"motiu": "'right-hand side' és un nom: costat.",
+"motiu": "nom: costat",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "on the bias|adv|bias": {
@@ -3210,12 +3211,12 @@
 },
 "at the side|adv|side": {
 "entrada": "side|n|",
-"motiu": "'the side' és un nom (al costat).",
+"motiu": "nom: costat",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "at the start|adv|start": {
@@ -3433,13 +3434,12 @@
 },
 "before too long|adv|long": {
 "entrada": "long|adv|",
-"motiu": "'before too long' usa 'long' com a adverbi de temps.",
+"motiu": "'too long' = massa temps, adverbi",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "long|adj|1",
 "long|adv|",
-"long|n|",
-"long|v|3"
+"long|n|"
 ]
 },
 "at the back|adv|back": {
@@ -4012,13 +4012,12 @@
 },
 "far too long|adv|long": {
 "entrada": "long|adj|1",
-"motiu": "'too long' és adjectiu (llarg).",
+"motiu": "'massa llarg', adjectiu",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "long|adj|1",
 "long|adv|",
-"long|n|",
-"long|v|3"
+"long|n|"
 ]
 },
 "first of all|adv|first": {
@@ -4434,7 +4433,7 @@
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "from ancient times|adv|time": {
@@ -4494,12 +4493,12 @@
 },
 "from side to side|adv|side": {
 "entrada": "side|n|",
-"motiu": "'side' és un nom: 'de banda a banda'.",
+"motiu": "nom: banda",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "from square one|adv|square": {
@@ -4754,10 +4753,11 @@
 },
 "like a shot|adv|shot": {
 "entrada": "shot|n|2",
-"motiu": "'a shot' és un nom: un tret.",
+"motiu": "tret, nom",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "shot|adj|",
+"shot|n|",
 "shot|n|2"
 ]
 },
@@ -6455,12 +6455,12 @@
 },
 "just to be on the safe side|adv|side": {
 "entrada": "side|n|",
-"motiu": "'side' és un nom (banda).",
+"motiu": "nom: banda",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "just to be safe|adv|safe": {
@@ -6926,12 +6926,12 @@
 },
 "on both sides|adv|side": {
 "entrada": "side|n|",
-"motiu": "«sides» és un nom (costats).",
+"motiu": "nom: banda",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "on credit terms|adv|term": {
@@ -7218,12 +7218,12 @@
 },
 "on the father's side|adv|side": {
 "entrada": "side|n|",
-"motiu": "'side' = part, costat; nom",
+"motiu": "nom: part (família)",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "on the increase|adv|increase": {
@@ -7242,7 +7242,7 @@
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "on the left|adv|left": {
@@ -7268,12 +7268,12 @@
 },
 "on the maternal side|adv|side": {
 "entrada": "side|n|",
-"motiu": "nom: part (familiar)",
+"motiu": "nom: part (família)",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "on the mend|adv|mend": {
@@ -7287,12 +7287,12 @@
 },
 "on the mother's side|adv|side": {
 "entrada": "side|n|",
-"motiu": "nom: part (familiar)",
+"motiu": "nom: part (família)",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "on the move|adv|move": {
@@ -7333,12 +7333,12 @@
 },
 "on the paternal side|adv|side": {
 "entrada": "side|n|",
-"motiu": "nom: part (familiar)",
+"motiu": "nom: part (família)",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "on the phone|adv|phone": {
@@ -7875,13 +7875,13 @@
 ]
 },
 "on this side|adv|side": {
-"entrada": null,
-"motiu": "Nom: costat.",
+"entrada": "side|n|",
+"motiu": "nom: costat",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "over my dead body|adv|body": {
@@ -7948,14 +7948,13 @@
 ]
 },
 "quite long enough|adv|long": {
-"entrada": "long|adj|1",
-"motiu": "«long enough» té «long» com a adjectiu, en el sentit de llarg.",
+"entrada": "long|adv|",
+"motiu": "'long enough' = prou temps, adverbi",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "long|adj|1",
 "long|adv|",
-"long|n|",
-"long|v|3"
+"long|n|"
 ]
 },
 "ready to operate|adv|ready": {
@@ -8059,12 +8058,12 @@
 },
 "side by side|adv|side": {
 "entrada": "side|n|",
-"motiu": "'side by side': nom (costat)",
+"motiu": "nom: costat",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "since ancient times|adv|times": {
@@ -8465,12 +8464,12 @@
 },
 "to be on the safe side|adv|side": {
 "entrada": "side|n|",
-"motiu": "nom: costat, banda",
+"motiu": "nom: banda",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "to be perfectly frank|adv|frank": {
@@ -8516,7 +8515,7 @@
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "to right and left|adv|right": {
@@ -9255,12 +9254,12 @@
 },
 "wrong side out|adv|side": {
 "entrada": "side|n|",
-"motiu": "Nom: cara, costat (de la roba).",
+"motiu": "nom: cara",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "under cover of anonymity|adv|cover": {
@@ -9312,22 +9311,22 @@
 },
 "on the port side|adv|side": {
 "entrada": "side|n|",
-"motiu": "«on the port side»: nom (costat)",
+"motiu": "nom: costat de la nau",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "on the starbord side|adv|side": {
 "entrada": "side|n|",
-"motiu": "«on the starboard side»: nom (costat)",
+"motiu": "nom: costat de la nau",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "with one's eyes open|adv|eye": {
@@ -9418,13 +9417,12 @@
 },
 "as long as|conj|long": {
 "entrada": "long|adv|",
-"motiu": "«as long as»: long és adverbi (tant de temps)",
+"motiu": "'as long as' amb 'long' adverbi",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "long|adj|1",
 "long|adv|",
-"long|n|",
-"long|v|3"
+"long|n|"
 ]
 },
 "on condition that|conj|condition": {
@@ -9706,13 +9704,14 @@
 },
 "not give a damn|expr|damn": {
 "entrada": "damn|n|",
-"motiu": "'a damn' és un nom: un rave.",
+"motiu": "'give a damn': nom (un rave).",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "damn|adj|",
 "damn|adv|",
 "damn|ij|",
-"damn|n|"
+"damn|n|",
+"damn|v|"
 ]
 },
 "not give a hoot|expr|hoot": {
@@ -13178,7 +13177,9 @@
 "candidats": [
 "flag|n|1",
 "flag|n|3",
-"flag|v|"
+"flag|n|5",
+"flag|v|2",
+"flag|v|4"
 ]
 },
 "measure of inquiry|n|measure": {
@@ -14235,9 +14236,10 @@
 },
 "flight of capital|n|flight": {
 "entrada": "flight|n|2",
-"motiu": "Flight com a fugida.",
+"motiu": "'flight of capital': fugida.",
 "model": "claude-sonnet-5-5",
 "candidats": [
+"flight|n|",
 "flight|n|1",
 "flight|n|2"
 ]
@@ -15951,9 +15953,10 @@
 },
 "bloody milk cap|n|cap": {
 "entrada": "cap|n|1",
-"motiu": "cap del bolet (pileu), no lletra majúscula",
+"motiu": "Capell del bolet, parts de cobertora.",
 "model": "claude-sonnet-5-5",
 "candidats": [
+"cap|n|",
 "cap|n|1",
 "cap|n|2",
 "cap|v|1"
@@ -16268,10 +16271,11 @@
 ]
 },
 "interest rate cap|n|cap": {
-"entrada": "cap|n|1",
-"motiu": "«cap» com a tapa o sostre; el nom de sentit físic de límit/coberta, no la lletra majúscula",
+"entrada": "cap|n|",
+"motiu": "Límit superior (sostre d'interès).",
 "model": "claude-sonnet-5-5",
 "candidats": [
+"cap|n|",
 "cap|n|1",
 "cap|n|2",
 "cap|v|1"
@@ -16288,9 +16292,10 @@
 },
 "stick of explosive|n|stick": {
 "entrada": "stick|n|1",
-"motiu": "«stick» és un nom: barra, cartutx",
+"motiu": "'stick' nom (barra de dinamita).",
 "model": "claude-sonnet-5-5",
 "candidats": [
+"stick|adj|",
 "stick|n|1",
 "stick|v|1",
 "stick|v|2"
@@ -17283,9 +17288,10 @@
 },
 "saffron milk cap|n|cap": {
 "entrada": "cap|n|1",
-"motiu": "'milk cap' és un bolet, 'cap' com a capell/caputxó.",
+"motiu": "Capell del bolet.",
 "model": "claude-sonnet-5-5",
 "candidats": [
+"cap|n|",
 "cap|n|1",
 "cap|n|2",
 "cap|v|1"
@@ -18257,12 +18263,12 @@
 },
 "both sides of the aisle|expr|side": {
 "entrada": "side|n|",
-"motiu": "«both sides» és un nom: bàndol, part.",
+"motiu": "'sides' – nom, bàndol.",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "object of passion|n|object": {
@@ -18648,10 +18654,11 @@
 },
 "push and tip shot|n|shot": {
 "entrada": "shot|n|2",
-"motiu": "'shot' és un nom: un llançament",
+"motiu": "'shot' com a llançament o tir (esport).",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "shot|adj|",
+"shot|n|",
 "shot|n|2"
 ]
 },
@@ -19244,12 +19251,12 @@
 },
 "side to side|n|side": {
 "entrada": "side|n|",
-"motiu": "Side to side: nom, costat.",
+"motiu": "'side to side' és un nom (balanceig) i 'side' hi és un nom.",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "sign of the zodiac|n|sign": {
@@ -19377,11 +19384,12 @@
 },
 "spiral of smoke|n|spiral": {
 "entrada": "spiral|n|",
-"motiu": "'spiral of smoke' és un nom: espiral de fum.",
+"motiu": "Espiral de fum: nom.",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "spiral|adj|",
-"spiral|n|"
+"spiral|n|",
+"spiral|v|"
 ]
 },
 "ring of smoke|n|ring": {
@@ -19436,9 +19444,10 @@
 },
 "stick of dynamite|n|stick": {
 "entrada": "stick|n|1",
-"motiu": "'stick' és un nom: barra de dinamita.",
+"motiu": "Un bastó o barra de dinamita: nom.",
 "model": "claude-sonnet-5-5",
 "candidats": [
+"stick|adj|",
 "stick|n|1",
 "stick|v|1",
 "stick|v|2"
@@ -19520,9 +19529,10 @@
 },
 "sum of money|n|sum": {
 "entrada": null,
-"motiu": "'sum|n|1' (essència) no és el sentit de suma de diners.",
+"motiu": "Cap entrada de 'sum|n' recull el sentit de 'quantitat o suma de diners'; les dues glosses són 'essència' i 'categoria'.",
 "model": "claude-sonnet-5-5",
 "candidats": [
+"sum|n|",
 "sum|n|1",
 "sum|v|"
 ]
@@ -20082,12 +20092,12 @@
 },
 "side of personality|n|side": {
 "entrada": "side|n|",
-"motiu": "faceta, nom",
+"motiu": "Faceta de la personalitat: nom.",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "side|adj|",
 "side|n|",
-"side|v|1"
+"side|v|"
 ]
 },
 "fit of anger|n|fit": {
@@ -20901,10 +20911,11 @@
 },
 "to bear in mind|v|bear": {
 "entrada": "bear|v|2",
-"motiu": "verb 'bear in mind'.",
+"motiu": "«bear in mind» és un verb que significa portar, tenir (al cap); l'entrada bear|v|2 recull els sentits de portar, aguantar i comportar, que són els més pròxims.",
 "model": "claude-sonnet-5-5",
 "candidats": [
 "bear|n|1",
+"bear|v|",
 "bear|v|2"
 ]
 },
@@ -22594,9 +22605,10 @@
 },
 "to let a blow pass|v|pass": {
 "entrada": "pass|v|",
-"motiu": "«let a blow pass»: pass és verb.",
+"motiu": "'to let ... pass' és un verb.",
 "model": "claude-sonnet-5-5",
 "candidats": [
+"pass|n|",
 "pass|n|2",
 "pass|v|"
 ]
@@ -22933,9 +22945,10 @@
 },
 "to raise from below|v|raise": {
 "entrada": "raise|v|",
-"motiu": "'to raise' és verb: aixecar.",
+"motiu": "«to raise» és un verb que significa aixecar, i l'única entrada verbal és raise|v|.",
 "model": "claude-sonnet-5-5",
 "candidats": [
+"raise|n|",
 "raise|n|1",
 "raise|v|"
 ]
@@ -23197,6 +23210,5768 @@
 "candidats": [
 "rocker|n|2",
 "rocker|n|3"
+]
+},
+"sentenced for life|adj|sentence": {
+"entrada": "sentence|n|",
+"motiu": "'sentenced' és participi del verb condemnar",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sentence|n|",
+"sentence|v|"
+]
+},
+"second from last|adj|second": {
+"entrada": "second|adj|",
+"motiu": "'second' és ordinal adjectiu (segon)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"second|adj|",
+"second|n|1",
+"second|n|2"
+]
+},
+"last but one|adj|last": {
+"entrada": "last|adj|",
+"motiu": "'last' és adjectiu (últim)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"last|adj|",
+"last|n|",
+"last|n|3",
+"last|v|2"
+]
+},
+"third from last|adj|third": {
+"entrada": "third|adj|",
+"motiu": "ordinal adjectiu (tercer)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"third|adj|",
+"third|n|"
+]
+},
+"fond of dancing|adj|dance": {
+"entrada": "dance|n|1",
+"motiu": "'of dancing' és gerundi nominal; però l'amfitrió 'dance' com a verb sembla més adequat",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dance|n|1",
+"dance|v|"
+]
+},
+"on the job|expr|job": {
+"entrada": "job|n|1",
+"motiu": "feina, treball",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"job|n|1",
+"job|n|2",
+"job|v|"
+]
+},
+"in Indian file|adv|Indian file": {
+"entrada": "Indian file|adv|",
+"motiu": "la locució és adverbial",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Indian file|adv|",
+"Indian file|n|"
+]
+},
+"in single file|adv|single file": {
+"entrada": "single file|adv|",
+"motiu": "la locució és adverbial: en fila",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"single file|adv|",
+"single file|n|"
+]
+},
+"quite a bit|adv|bit": {
+"entrada": null,
+"motiu": "cap entrada de bit no correspon a 'una mica'",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bit|n|1",
+"bit|n|3"
+]
+},
+"to the contrary|adv|contrary": {
+"entrada": null,
+"motiu": "amb article, nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"contrary|adj|",
+"contrary|n|"
+]
+},
+"to the contrary|expr|contrary": {
+"entrada": null,
+"motiu": "amb article, nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"contrary|adj|",
+"contrary|n|"
+]
+},
+"the other way around|expr|way": {
+"entrada": "way|n|1",
+"motiu": "nom: direcció, sentit",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"way|adv|",
+"way|n|1"
+]
+},
+"to put a stop|expr|stop": {
+"entrada": "stop|n|1",
+"motiu": "'a stop' és un nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"stop|n|1",
+"stop|v|"
+]
+},
+"to put an end to one's life|expr|end": {
+"entrada": "end|n|",
+"motiu": "'put an end to': end és un nom (fi).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"end|adj|",
+"end|ij|",
+"end|n|",
+"end|v|"
+]
+},
+"to put a brave face|expr|face": {
+"entrada": "face|n|",
+"motiu": "'a brave face' és un nom (cara).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"face|n|",
+"face|v|"
+]
+},
+"to grin and bear it|expr|grin": {
+"entrada": "grin|v|",
+"motiu": "'grin and bear it' és verb (somriure).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"grin|n|1",
+"grin|v|"
+]
+},
+"to make the best of it|expr|best": {
+"entrada": "best|n|",
+"motiu": "'make the best of it': best nominalitzat (el millor).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"best|adj|",
+"best|adv|",
+"best|n|",
+"best|v|1"
+]
+},
+"to keep oneself together|expr|keep": {
+"entrada": "keep|v|",
+"motiu": "Verb 'keep' (mantenir).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"keep|n|",
+"keep|v|"
+]
+},
+"to hold it together|expr|hold": {
+"entrada": null,
+"motiu": "'hold it together' és verb, però l'entrada hold|v| només recull sentits d'acord/coincidir, no el sentit de mantenir.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hold|ij|",
+"hold|n|1",
+"hold|n|2",
+"hold|v|"
+]
+},
+"to swallow one's pain|expr|pain": {
+"entrada": "pain|n|1",
+"motiu": "'pain' és nom (dolor), l'única entrada nominal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pain|n|1",
+"pain|v|"
+]
+},
+"to keep one's end up|expr|end": {
+"entrada": "end|n|",
+"motiu": "'keep one's end up': end és nom (part, extrem).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"end|adj|",
+"end|ij|",
+"end|n|",
+"end|v|"
+]
+},
+"to be on the rise|expr|rise": {
+"entrada": "rise|n|1",
+"motiu": "'on the rise': nom (augment).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"rise|n|1",
+"rise|v|"
+]
+},
+"to be in the ascendant|expr|ascendant": {
+"entrada": "ascendant|n|",
+"motiu": "'in the ascendant': nom (ascendent, supremacia).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ascendant|adj|",
+"ascendant|n|"
+]
+},
+"to be out on a limb|expr|limb": {
+"entrada": "limb|n|1",
+"motiu": "Limb és la branca d'arbre.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"limb|n|1",
+"limb|n|2"
+]
+},
+"champing at the bit|expr|bit": {
+"entrada": "bit|n|1",
+"motiu": "Bit és el mos del cavall (brida), no informàtic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bit|n|1",
+"bit|n|3"
+]
+},
+"chomping at the bit|expr|bit": {
+"entrada": "bit|n|1",
+"motiu": "Bit és el mos del cavall (brida).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bit|n|1",
+"bit|n|3"
+]
+},
+"to run as fast as you can|expr|run": {
+"entrada": "run|v|",
+"motiu": "'run' és verb (córrer).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"run|n|",
+"run|v|"
+]
+},
+"have one's fill|expr|fill": {
+"entrada": "fill|n|",
+"motiu": "'have one's fill': nom (fart).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fill|n|",
+"fill|v|"
+]
+},
+"a fair deal of|expr|deal": {
+"entrada": "deal|n|1",
+"motiu": "'a fair deal of': quantitat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"deal|n|1",
+"deal|n|2",
+"deal|n|3",
+"deal|v|"
+]
+},
+"drag and drop|expr|drag": {
+"entrada": "drag|v|1",
+"motiu": "'drag and drop': verb arrossegar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"drag|n|1",
+"drag|v|1"
+]
+},
+"to take the lead|expr|lead": {
+"entrada": "lead|n|2",
+"motiu": "'take the lead': nom (iniciativa, avantatge), no el metall ni la pista; el sentit de direcció s'acosta a l'etim 2.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"lead|adj|",
+"lead|n|1",
+"lead|n|2",
+"lead|v|1",
+"lead|v|2"
+]
+},
+"to do more harm than good|expr|harm": {
+"entrada": "harm|n|",
+"motiu": "'more harm than good': nom (dany).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"harm|n|",
+"harm|v|"
+]
+},
+"to defeat the purpose|expr|purpose": {
+"entrada": "purpose|n|",
+"motiu": "'defeat the purpose': nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"purpose|n|",
+"purpose|v|"
+]
+},
+"to do one's utmost|expr|utmost": {
+"entrada": "utmost|n|",
+"motiu": "'do one's utmost': nom (el màxim).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"utmost|adj|",
+"utmost|n|"
+]
+},
+"couldn't give a fuck|expr|fuck": {
+"entrada": "fuck|n|",
+"motiu": "'give a fuck': nom, complement de give.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fuck|n|",
+"fuck|v|"
+]
+},
+"don't give a fuck|expr|fuck": {
+"entrada": "fuck|n|",
+"motiu": "'give a fuck': nom, complement de give.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fuck|n|",
+"fuck|v|"
+]
+},
+"slip of the tongue|n|slip": {
+"entrada": "slip|n|1",
+"motiu": "'slip of the tongue': lapsus.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"slip|n|1",
+"slip|n|2",
+"slip|n|3",
+"slip|v|"
+]
+},
+"a matter of course|expr|course": {
+"entrada": "course|n|",
+"motiu": "'matter of course': nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"course|n|",
+"course|v|"
+]
+},
+"in the middle of|expr|middle": {
+"entrada": "middle|n|",
+"motiu": "'in the middle of': nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"middle|adj|",
+"middle|n|"
+]
+},
+"Greek gift sacrifice|n|sacrifice": {
+"entrada": "sacrifice|n|",
+"motiu": "Nom (sacrifici d'escacs).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sacrifice|n|",
+"sacrifice|v|"
+]
+},
+"precision and recall|n|recall": {
+"entrada": "recall|n|",
+"motiu": "Recall com a nom (exhaustivitat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"recall|n|",
+"recall|v|"
+]
+},
+"stroke of genius|n|stroke": {
+"entrada": "stroke|n|2",
+"motiu": "'stroke of genius': cop, jugada; no ictus ni carícia, però la més propera és la n|2.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"stroke|n|1",
+"stroke|n|2",
+"stroke|v|"
+]
+},
+"castor oil plant|n|plant": {
+"entrada": "plant|n|",
+"motiu": "Castor oil plant: planta (nom).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"plant|adj|",
+"plant|n|",
+"plant|v|"
+]
+},
+"call to arms|n|arms": {
+"entrada": "arms|pl_n|",
+"motiu": "'call to arms': armes, plural.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"arms|n|",
+"arms|pl_n|"
+]
+},
+"graphics accelerator card|n|card": {
+"entrada": "card|n|1",
+"motiu": "Targeta gràfica.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"card|n|1",
+"card|v|"
+]
+},
+"angle of incidence|n|angle": {
+"entrada": "angle|n|1",
+"motiu": "Angle, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"angle|n|1",
+"angle|v|2"
+]
+},
+"angle of reflection|n|angle": {
+"entrada": "angle|n|1",
+"motiu": "Angle, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"angle|n|1",
+"angle|v|2"
+]
+},
+"angle of refraction|n|angle": {
+"entrada": "angle|n|1",
+"motiu": "Angle, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"angle|n|1",
+"angle|v|2"
+]
+},
+"to have a crush|expr|crush": {
+"entrada": "crush|n|",
+"motiu": "'have a crush': nom (enamorament).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"crush|n|",
+"crush|v|"
+]
+},
+"lack of clarity|n|lack": {
+"entrada": "lack|n|1",
+"motiu": "'lack of': nom (manca).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"lack|n|1",
+"lack|v|"
+]
+},
+"lack of discipline|n|lack": {
+"entrada": "lack|n|1",
+"motiu": "'lack of discipline' és un sintagma nominal; lack hi és nom (manca).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"lack|n|1",
+"lack|v|"
+]
+},
+"wine measure of about 7.5 litres|n|measure": {
+"entrada": "measure|n|",
+"motiu": "Mesura de vi: nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"measure|n|",
+"measure|v|"
+]
+},
+"mountain rescue team|n|team": {
+"entrada": "team|n|",
+"motiu": "'team' és nom en 'rescue team' (grup).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"team|n|",
+"team|v|1"
+]
+},
+"place where firewood is stored|n|store": {
+"entrada": "store|v|",
+"motiu": "'is stored' és el verb emmagatzemar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"store|n|",
+"store|v|"
+]
+},
+"glass container with a long tapering spout from which wine is served or drunk|n|drunk": {
+"entrada": "drunk|adj|",
+"motiu": "'drunk' és participi de 'drink' (beure), però entre les entrades l'adjectiu és la més propera; el nom (borratxo) no encaixa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"drunk|adj|",
+"drunk|n|"
+]
+},
+"prehistoric monument consisting of a large tower with drystone walls found mainly in Mallorca and Menorca|n|tower": {
+"entrada": "tower|n|1",
+"motiu": "Torre com a construcció.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"tower|n|1",
+"tower|n|3",
+"tower|v|"
+]
+},
+"professional who advises and recommends the purchase of particular products or services within their field or area of expertise|n|purchase": {
+"entrada": "purchase|n|",
+"motiu": "'purchase of products' – nom (compra).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"purchase|n|",
+"purchase|v|"
+]
+},
+"piece of ass|n|piece": {
+"entrada": "piece|n|",
+"motiu": "'piece of' – nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"piece|n|",
+"piece|v|"
+]
+},
+"piece of tail|n|piece": {
+"entrada": "piece|n|",
+"motiu": "'piece of' – nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"piece|n|",
+"piece|v|"
+]
+},
+"separation anxiety disorder|n|disorder": {
+"entrada": "disorder|n|",
+"motiu": "Trastorn, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"disorder|n|",
+"disorder|v|"
+]
+},
+"store that sells cod|n|cod": {
+"entrada": "cod|n|1",
+"motiu": "Cod és el bacallà (peix).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cod|n|1",
+"cod|n|2"
+]
+},
+"state of grace|n|state": {
+"entrada": "state|n|",
+"motiu": "'estat de gràcia': nom, estat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"state|n|",
+"state|v|"
+]
+},
+"point of contention|n|point": {
+"entrada": "point|n|",
+"motiu": "'point of contention' – nom, punt.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"point|n|",
+"point|v|2"
+]
+},
+"term of notice|n|term": {
+"entrada": "term|n|1",
+"motiu": "Període/termini, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"term|n|1",
+"term|v|"
+]
+},
+"bomb disposal expert|n|expert": {
+"entrada": "expert|n|",
+"motiu": "'expert' és nom (persona experta).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"expert|adj|",
+"expert|n|"
+]
+},
+"edge of the takeoff|n|edge": {
+"entrada": "edge|n|",
+"motiu": "Vora, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"edge|n|",
+"edge|v|"
+]
+},
+"oil of vitriol|n|oil": {
+"entrada": "oil|n|",
+"motiu": "'oil of vitriol' – oli (nom).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"oil|n|",
+"oil|v|"
+]
+},
+"Great Plains wolf|n|wolf": {
+"entrada": "wolf|n|",
+"motiu": "Llop, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"wolf|n|",
+"wolf|v|"
+]
+},
+"cult of the leader|n|cult": {
+"entrada": "cult|n|",
+"motiu": "'cult of' – nom (culte).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cult|adj|",
+"cult|n|"
+]
+},
+"Red Sea cliff swallow|n|swallow": {
+"entrada": "swallow|n|2",
+"motiu": "Oreneta (ocell).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"swallow|n|1",
+"swallow|n|2",
+"swallow|v|"
+]
+},
+"Red Sea swallow|n|swallow": {
+"entrada": "swallow|n|2",
+"motiu": "Oreneta (ocell).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"swallow|n|1",
+"swallow|n|2",
+"swallow|v|"
+]
+},
+"Ridgway's rough-winged swallow|n|swallow": {
+"entrada": "swallow|n|2",
+"motiu": "Oreneta (ocell).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"swallow|n|1",
+"swallow|n|2",
+"swallow|v|"
+]
+},
+"in vitro culture|n|culture": {
+"entrada": "culture|n|",
+"motiu": "Cultiu, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"culture|n|",
+"culture|v|"
+]
+},
+"thing gnawed or nibbled.|n|nibble": {
+"entrada": "nibble|v|",
+"motiu": "'gnawed or nibbled' és el verb en participi; l'única entrada verbal és la del verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"nibble|n|1",
+"nibble|v|"
+]
+},
+"ice cream shop|n|shop": {
+"entrada": "shop|n|",
+"motiu": "Botiga, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shop|n|",
+"shop|v|"
+]
+},
+"through the mill|expr|mill": {
+"entrada": "mill|n|1",
+"motiu": "Mill és el molí (nom).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mill|n|",
+"mill|n|1",
+"mill|v|"
+]
+},
+"hustle and bustle|n|bustle": {
+"entrada": "bustle|n|",
+"motiu": "'hustle and bustle' – nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bustle|n|",
+"bustle|v|"
+]
+},
+"stroke of luck|n|stroke": {
+"entrada": "stroke|n|1",
+"motiu": "'stroke of luck' – cop; el nom 1 és l'única amb sentit de cop (ictus). Cap entrada és perfecta, però és la més propera.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"stroke|n|1",
+"stroke|n|2",
+"stroke|v|"
+]
+},
+"order to appear in court|n|court": {
+"entrada": "court|n|",
+"motiu": "Tribunal, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"court|n|",
+"court|v|"
+]
+},
+"chunk of wood|n|chunk": {
+"entrada": "chunk|n|1",
+"motiu": "Tros, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"chunk|n|1",
+"chunk|v|"
+]
+},
+"plot of land|n|plot": {
+"entrada": null,
+"motiu": "'plot of land' és parcel·la; cap entrada nominal recull aquest sentit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"plot|n|",
+"plot|v|"
+]
+},
+"lost to follow-up|n|follow-up": {
+"entrada": "follow-up|n|",
+"motiu": "Seguiment, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"follow-up|adj|",
+"follow-up|n|"
+]
+},
+"sense of inevitability|n|sense": {
+"entrada": "sense|n|",
+"motiu": "'sense of' – nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sense|n|",
+"sense|v|"
+]
+},
+"time added on|n|on": {
+"entrada": "on|adv|",
+"motiu": "'added on' – adverbi (partícula del verb).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"on|adj|",
+"on|adv|",
+"on|prep|"
+]
+},
+"flash of lightning|n|flash": {
+"entrada": null,
+"motiu": "'flash of lightning' és nom (llampec), però l'entrada n|1 no recull el sentit i no és clara.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"flash|adj|",
+"flash|n|1",
+"flash|v|"
+]
+},
+"plume of smoke|n|plume": {
+"entrada": "plume|n|",
+"motiu": "Plomall de fum: nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"plume|n|",
+"plume|v|"
+]
+},
+"Joan of Arc|n|arc": {
+"entrada": "arc|n|",
+"motiu": "Part del nom propi Joan of Arc; l'única entrada que hi encaixa és el nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"arc|n|",
+"arc|v|"
+]
+},
+"to look forward to|expr|look": {
+"entrada": "look|v|",
+"motiu": "'look forward to' és un verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"look|n|",
+"look|v|"
+]
+},
+"to hit the sack|v|sack": {
+"entrada": "sack|n|1",
+"motiu": "'the sack' és el llit (nom), no el verb d'acomiadar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sack|n|1",
+"sack|v|1"
+]
+},
+"to go to sleep|v|sleep": {
+"entrada": "sleep|n|",
+"motiu": "A 'go to sleep', 'sleep' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sleep|n|",
+"sleep|v|"
+]
+},
+"to poop your pants|v|poop": {
+"entrada": "poop|v|",
+"motiu": "'to poop' és un verb: defecar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"poop|n|1",
+"poop|n|4",
+"poop|v|"
+]
+},
+"to place in front|v|place": {
+"entrada": "place|v|",
+"motiu": "'to place' és el verb col·locar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"place|n|",
+"place|v|"
+]
+},
+"to crush to a pulp|expr|pulp": {
+"entrada": "pulp|n|",
+"motiu": "Reduir a polpa: 'pulp' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pulp|n|",
+"pulp|v|"
+]
+},
+"to smash something to pieces|expr|piece": {
+"entrada": "piece|n|",
+"motiu": "'to pieces' és un nom (trossos).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"piece|n|",
+"piece|v|"
+]
+},
+"to break something into small pieces|expr|piece": {
+"entrada": "piece|n|",
+"motiu": "'small pieces' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"piece|n|",
+"piece|v|"
+]
+},
+"to break into small pieces|expr|break": {
+"entrada": "break|v|1",
+"motiu": "'to break' és el verb trencar(-se).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"break|n|1",
+"break|n|2",
+"break|v|1"
+]
+},
+"to pound something to pieces|expr|piece": {
+"entrada": "piece|n|",
+"motiu": "'to pieces' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"piece|n|",
+"piece|v|"
+]
+},
+"to get a cramp|v|cramp": {
+"entrada": "cramp|n|",
+"motiu": "'get a cramp' és un nom (rampa), tot i que les traduccions de l'entrada no ho reflecteixen.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cramp|n|",
+"cramp|v|"
+]
+},
+"to cramp someone's style|expr|style": {
+"entrada": "style|n|",
+"motiu": "'someone's style' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"style|n|",
+"style|v|"
+]
+},
+"to put something in the corner of one's mind|expr|mind": {
+"entrada": "mind|n|",
+"motiu": "'one's mind' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mind|n|",
+"mind|v|"
+]
+},
+"to turn one's back on|expr|turn": {
+"entrada": "turn|v|",
+"motiu": "'to turn one's back' és un verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"turn|n|",
+"turn|v|"
+]
+},
+"to come into force|expr|force": {
+"entrada": "force|n|1",
+"motiu": "'in force' és un nom: vigència.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"force|n|1",
+"force|v|2",
+"force|v|4"
+]
+},
+"to spiral out of control|expr|control": {
+"entrada": "control|n|",
+"motiu": "'out of control' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"control|n|",
+"control|v|"
+]
+},
+"to dangle one's arms|expr|arm": {
+"entrada": "arm|n|1",
+"motiu": "Braços: nom en el sentit de membre.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"arm|n|1",
+"arm|n|3",
+"arm|v|3"
+]
+},
+"to get out of control|expr|control": {
+"entrada": "control|n|",
+"motiu": "'out of control' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"control|n|",
+"control|v|"
+]
+},
+"to get out of hand|expr|hand": {
+"entrada": "hand|n|",
+"motiu": "'out of hand' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hand|n|",
+"hand|v|"
+]
+},
+"to get the better of|expr|better": {
+"entrada": null,
+"motiu": "A 'get the better of', 'better' és un nom, però no hi ha cap entrada nominal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"better|adj|",
+"better|adv|",
+"better|v|3"
+]
+},
+"to eke out a living|expr|living": {
+"entrada": "living|n|",
+"motiu": "'a living' és el nom: mitjà de vida.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"living|adj|",
+"living|n|"
+]
+},
+"to toe the line|expr|line": {
+"entrada": "line|n|1",
+"motiu": "'the line' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"line|adv|",
+"line|n|1",
+"line|v|1",
+"line|v|3"
+]
+},
+"to bask in the glory|expr|glory": {
+"entrada": "glory|n|",
+"motiu": "'the glory' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"glory|ij|",
+"glory|n|"
+]
+},
+"to see someone off|v|see": {
+"entrada": "see|v|",
+"motiu": "'to see someone off' és un verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"see|n|",
+"see|v|"
+]
+},
+"to wave someone off|v|wave": {
+"entrada": "wave|v|1",
+"motiu": "'to wave' és un verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"wave|n|2",
+"wave|v|1"
+]
+},
+"to take the credit|expr|credit": {
+"entrada": "credit|n|",
+"motiu": "'the credit' és un nom (mèrit).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"credit|n|",
+"credit|v|"
+]
+},
+"to have an impact on|expr|impact": {
+"entrada": "impact|n|",
+"motiu": "'an impact' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"impact|n|",
+"impact|v|"
+]
+},
+"to take off balance|v|balance": {
+"entrada": "balance|n|",
+"motiu": "'off balance' és un nom: equilibri.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"balance|n|",
+"balance|v|"
+]
+},
+"to fumble one's way|expr|fumble": {
+"entrada": "fumble|v|",
+"motiu": "'to fumble' és un verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fumble|n|",
+"fumble|n|1",
+"fumble|v|"
+]
+},
+"to use as an excuse|expr|excuse": {
+"entrada": null,
+"motiu": "A «use as an excuse», «excuse» és un nom (an excuse), amb el sentit d'excusa o pretext.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"excuse|n|",
+"excuse|v|"
+]
+},
+"to turn over a new leaf|expr|leaf": {
+"entrada": "leaf|n|1",
+"motiu": "«Leaf» és un nom (a new leaf), en sentit figurat de full o pàgina nova.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"leaf|n|1",
+"leaf|v|"
+]
+},
+"to take an interest|expr|interest": {
+"entrada": null,
+"motiu": "A «take an interest», «interest» és un nom precedit de l'article «an».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"interest|n|",
+"interest|v|"
+]
+},
+"to take a slash|v|slash": {
+"entrada": "slash|n|1",
+"motiu": "A 'take a slash', 'slash' és un nom (una pixada), no un verb; l'única entrada nominal és slash|n|1.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"slash|n|1",
+"slash|v|1"
+]
+},
+"in distress|adj|distress": {
+"entrada": "distress|n|",
+"motiu": "Després de 'in' va un nom: 'in distress' vol dir en situació d'angoixa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"distress|n|",
+"distress|v|"
+]
+},
+"to be incumbent|expr|incumbent": {
+"entrada": "incumbent|adj|",
+"motiu": "'To be incumbent (on)' és un adjectiu predicatiu: correspon, és un deure.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"incumbent|adj|",
+"incumbent|n|"
+]
+},
+"in disguise|adj|disguise": {
+"entrada": "disguise|n|",
+"motiu": "'In disguise' porta un nom darrere la preposició.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"disguise|n|",
+"disguise|v|"
+]
+},
+"on call|adj|call": {
+"entrada": "call|n|",
+"motiu": "'On call' és a la vista; 'call' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"call|n|",
+"call|v|"
+]
+},
+"at call|adj|call": {
+"entrada": "call|n|",
+"motiu": "'At call' té 'call' com a nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"call|n|",
+"call|v|"
+]
+},
+"in shape|adj|shape": {
+"entrada": "shape|n|",
+"motiu": "'In shape' vol dir en forma, amb 'shape' com a nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shape|n|",
+"shape|v|"
+]
+},
+"off base|adj|base": {
+"entrada": "base|n|1",
+"motiu": "'Off base' ve del beisbol: fora de la base, i 'base' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"base|adj|",
+"base|n|",
+"base|n|1",
+"base|v|"
+]
+},
+"on time|expr|time": {
+"entrada": "time|n|",
+"motiu": "'On time' té 'time' com a nom (temps).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"time|n|",
+"time|v|"
+]
+},
+"in print|adj|print": {
+"entrada": "print|n|",
+"motiu": "'In print' vol dir en forma impresa; 'print' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"print|n|",
+"print|v|"
+]
+},
+"at rest|adj|rest": {
+"entrada": "rest|n|1",
+"motiu": "'At rest' vol dir en repòs, i per extensió mort; 'rest' és el nom 'descans'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"rest|n|",
+"rest|n|1",
+"rest|n|3",
+"rest|v|2"
+]
+},
+"beyond dispute|adj|dispute": {
+"entrada": "dispute|n|",
+"motiu": "Després de 'beyond' va un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dispute|n|",
+"dispute|v|"
+]
+},
+"of import|adj|import": {
+"entrada": "import|n|",
+"motiu": "'Of import' vol dir d'importància; 'import' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"import|n|",
+"import|v|1"
+]
+},
+"beyond repair|adj|repair": {
+"entrada": "repair|n|1",
+"motiu": "'Beyond repair' porta el nom 'reparació'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"repair|n|1",
+"repair|v|1",
+"repair|v|2"
+]
+},
+"on point|adj|point": {
+"entrada": "point|n|",
+"motiu": "'On point' porta 'point' com a nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"point|n|",
+"point|v|2"
+]
+},
+"on fire|adj|fire": {
+"entrada": "fire|n|",
+"motiu": "'On fire' porta 'fire' com a nom (foc).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fire|n|",
+"fire|v|"
+]
+},
+"above reproach|adj|reproach": {
+"entrada": "reproach|n|",
+"motiu": "Després de 'above' va un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"reproach|n|",
+"reproach|v|"
+]
+},
+"beyond reproach|adj|reproach": {
+"entrada": "reproach|n|",
+"motiu": "Després de 'beyond' va un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"reproach|n|",
+"reproach|v|"
+]
+},
+"in advance|adj|advance": {
+"entrada": "advance|n|",
+"motiu": "'In advance' porta 'advance' com a nom (avançament); la glossa adjectiva ve de la funció de la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"advance|adj|",
+"advance|n|",
+"advance|v|"
+]
+},
+"beyond words|adv|words": {
+"entrada": "words|pl_n|",
+"motiu": "'Beyond words' té 'words' com a plural nom (paraules); l'altra entrada és la dels sentits de baralla.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"words|n|",
+"words|pl_n|"
+]
+},
+"on display|adj|display": {
+"entrada": "display|n|",
+"motiu": "'On display' porta 'display' com a nom (exhibició).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"display|n|",
+"display|v|"
+]
+},
+"in force|adj|force": {
+"entrada": "force|n|1",
+"motiu": "'In force' vol dir vigent; 'force' és el nom amb sentit de vigència.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"force|n|1",
+"force|v|2",
+"force|v|4"
+]
+},
+"in love|adj|love": {
+"entrada": "love|n|1",
+"motiu": "«in love»: 'love' és el nom, amor (no el sentit de 'zero' del tennis).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"love|n|1",
+"love|n|2",
+"love|v|1"
+]
+},
+"in batter|adj|batter": {
+"entrada": "batter|n|2",
+"motiu": "'In batter' vol dir arrebossat; 'batter' és la massa per arrebossar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"batter|n|2",
+"batter|n|3",
+"batter|n|4",
+"batter|v|1"
+]
+},
+"in peril|adj|peril": {
+"entrada": "peril|n|",
+"motiu": "'In peril' porta 'peril' com a nom (perill).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"peril|n|",
+"peril|v|"
+]
+},
+"within reach|adj|reach": {
+"entrada": "reach|n|1",
+"motiu": "'Within reach' vol dir a l'abast; 'reach' és el nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"reach|n|1",
+"reach|v|",
+"reach|v|1"
+]
+},
+"at hand|expr|hand": {
+"entrada": "hand|n|",
+"motiu": "'At hand' porta 'hand' com a nom (mà).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hand|n|",
+"hand|v|"
+]
+},
+"in play|adj|play": {
+"entrada": "play|n|",
+"motiu": "«in play» (en joc): 'play' és el nom, l'acció del joc.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"play|n|",
+"play|v|"
+]
+},
+"in need|adj|need": {
+"entrada": "need|n|",
+"motiu": "«in need» (necessitat, indigent): 'need' és el nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"need|n|",
+"need|v|"
+]
+},
+"under contract|adj|contract": {
+"entrada": "contract|n|",
+"motiu": "«under contract»: 'contract' és el nom, contracte.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"contract|n|",
+"contract|v|"
+]
+},
+"in question|adj|question": {
+"entrada": "question|n|",
+"motiu": "«in question»: 'question' és el nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"question|n|",
+"question|v|"
+]
+},
+"pain in the ass|n|pain": {
+"entrada": "pain|n|1",
+"motiu": "'pain in the ass' és un nom: molèstia, persona pesada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pain|n|1",
+"pain|v|"
+]
+},
+"in focus|adj|focus": {
+"entrada": "focus|n|",
+"motiu": "«in focus»: 'focus' és el nom, enfocament.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"focus|n|",
+"focus|v|"
+]
+},
+"on standby|adv|standby": {
+"entrada": "standby|n|",
+"motiu": "«on standby»: darrere la preposició 'on' va el nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"standby|adj|",
+"standby|n|"
+]
+},
+"on furlough|adv|furlough": {
+"entrada": "furlough|n|",
+"motiu": "«on furlough»: nom, permís.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"furlough|n|",
+"furlough|v|"
+]
+},
+"in kind|adv|kind": {
+"entrada": "kind|n|",
+"motiu": "«in kind» (de la mateixa manera): 'kind' és el nom, tipus o classe.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"kind|adj|",
+"kind|n|"
+]
+},
+"beyond doubt|expr|doubt": {
+"entrada": "doubt|n|",
+"motiu": "«beyond doubt»: nom, dubte.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"doubt|n|",
+"doubt|v|"
+]
+},
+"on display|adv|display": {
+"entrada": "display|n|",
+"motiu": "«on display»: nom, exhibició.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"display|n|",
+"display|v|"
+]
+},
+"in jail|adv|jail": {
+"entrada": "jail|n|",
+"motiu": "«in jail»: nom, presó.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"jail|n|",
+"jail|v|"
+]
+},
+"without help|adv|help": {
+"entrada": "help|n|",
+"motiu": "«without help»: nom, ajuda.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"help|n|",
+"help|v|"
+]
+},
+"without equal|adv|equal": {
+"entrada": "equal|n|",
+"motiu": "«without equal»: nom, igual (persona comparable).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"equal|adj|",
+"equal|n|",
+"equal|v|"
+]
+},
+"out walking|adv|walking": {
+"entrada": "walking|n|",
+"motiu": "«out walking»: 'walking' és el gerundi/nom de l'acció de caminar, no un adjectiu com 'vivent'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"walking|adj|",
+"walking|n|"
+]
+},
+"in triumph|adv|triumph": {
+"entrada": "triumph|n|",
+"motiu": "«in triumph»: nom, triomf.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"triumph|n|",
+"triumph|v|"
+]
+},
+"in action|adv|action": {
+"entrada": "action|n|",
+"motiu": "«in action»: nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"action|n|",
+"action|v|"
+]
+},
+"at ease|adv|ease": {
+"entrada": "ease|n|",
+"motiu": "«at ease»: nom, comoditat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ease|n|",
+"ease|v|"
+]
+},
+"at first|adv|first": {
+"entrada": "first|n|1",
+"motiu": "«at first»: 'first' funciona com a nom (el principi) darrere preposició.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"first|adj|",
+"first|adv|",
+"first|n|1"
+]
+},
+"beyond repair|adv|repair": {
+"entrada": "repair|n|1",
+"motiu": "«beyond repair»: nom, reparació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"repair|n|1",
+"repair|v|1",
+"repair|v|2"
+]
+},
+"at work|adv|work": {
+"entrada": "work|n|",
+"motiu": "«at work» = a la feina; nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"work|adj|",
+"work|n|",
+"work|v|"
+]
+},
+"in total|adv|total": {
+"entrada": "total|n|",
+"motiu": "'in total' = en total; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"total|adj|",
+"total|n|",
+"total|v|"
+]
+},
+"against time|adv|time": {
+"entrada": "time|n|",
+"motiu": "«against time»: nom, temps.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"time|n|",
+"time|v|"
+]
+},
+"above board|adv|board": {
+"entrada": "board|n|1",
+"motiu": "«above board»: nom, taula (a la vista).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"board|n|1",
+"board|v|"
+]
+},
+"above ground|adv|ground": {
+"entrada": "ground|n|",
+"motiu": "«above ground»: nom, terra.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ground|n|",
+"ground|v|1"
+]
+},
+"after dark|adv|dark": {
+"entrada": "dark|n|",
+"motiu": "«after dark»: nom, foscor.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dark|adj|",
+"dark|n|"
+]
+},
+"in general|adv|general": {
+"entrada": "general|n|",
+"motiu": "«in general»: 'general' funciona com a nom després de la preposició.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"general|adj|",
+"general|n|"
+]
+},
+"at best|adv|best": {
+"entrada": "best|n|",
+"motiu": "«at best»: nom, el millor.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"best|adj|",
+"best|adv|",
+"best|n|",
+"best|v|1"
+]
+},
+"at bottom|adv|bottom": {
+"entrada": "bottom|n|",
+"motiu": "«at bottom»: nom, fons.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bottom|adj|",
+"bottom|n|",
+"bottom|v|"
+]
+},
+"at cost|adv|cost": {
+"entrada": "cost|n|2",
+"motiu": "«at cost»: nom, preu de cost.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cost|n|2",
+"cost|v|"
+]
+},
+"at hand|adv|hand": {
+"entrada": "hand|n|",
+"motiu": "«at hand»: nom, mà.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hand|n|",
+"hand|v|"
+]
+},
+"at issue|adv|issue": {
+"entrada": "issue|n|",
+"motiu": "«at issue»: nom, assumpte.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"issue|n|",
+"issue|v|"
+]
+},
+"at last|adv|last": {
+"entrada": "last|n|",
+"motiu": "«at last»: last és el nom que significa fi, terme (per fi).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"last|adj|",
+"last|n|",
+"last|n|3",
+"last|v|2"
+]
+},
+"at level|adv|level": {
+"entrada": "level|n|",
+"motiu": "«at level»: nom, nivell.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"level|adj|",
+"level|n|",
+"level|v|"
+]
+},
+"at play|adv|play": {
+"entrada": "play|n|",
+"motiu": "«at play» = en joc; 'play' és el nom (joc).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"play|n|",
+"play|v|"
+]
+},
+"at present|adv|present": {
+"entrada": "present|n|1",
+"motiu": "«at present» = en el moment actual; present és el nom (actualitat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"present|adj|",
+"present|n|1",
+"present|n|2",
+"present|v|2"
+]
+},
+"at risk|adv|risk": {
+"entrada": "risk|n|",
+"motiu": "«at risk»: risk és el nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"risk|n|",
+"risk|v|"
+]
+},
+"before dark|adv|dark": {
+"entrada": "dark|n|",
+"motiu": "«before dark»: nom (la foscor).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dark|adj|",
+"dark|n|"
+]
+},
+"before long|adv|long": {
+"entrada": "long|adv|",
+"motiu": "«before long» = aviat; 'long' funciona com a adverbi (molt de temps).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"long|adj|1",
+"long|adv|",
+"long|n|"
+]
+},
+"in front|adv|front": {
+"entrada": "front|n|",
+"motiu": "«in front» és un nom: la part davantera.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"front|adj|",
+"front|n|",
+"front|v|"
+]
+},
+"up front|adv|front": {
+"entrada": "front|n|",
+"motiu": "«up front» = francament; 'front' com a nom dins la locució.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"front|adj|",
+"front|n|",
+"front|v|"
+]
+},
+"in advance|adv|advance": {
+"entrada": "advance|n|",
+"motiu": "«in advance»: advance és un nom (avançament).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"advance|adj|",
+"advance|n|",
+"advance|v|"
+]
+},
+"below cost|adv|cost": {
+"entrada": "cost|n|2",
+"motiu": "«below cost»: cost és el nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cost|n|2",
+"cost|v|"
+]
+},
+"below ground|adv|ground": {
+"entrada": "ground|n|",
+"motiu": "«below ground»: ground és el nom (terra).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ground|n|",
+"ground|v|1"
+]
+},
+"between times|adv|times": {
+"entrada": "times|n|",
+"motiu": "«between times»: 'times' és plural nominal; l'única entrada nominal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"times|n|",
+"times|v|"
+]
+},
+"beyond measure|adv|measure": {
+"entrada": "measure|n|",
+"motiu": "«beyond measure»: nom (mesura).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"measure|n|",
+"measure|v|"
+]
+},
+"beyond question|adv|question": {
+"entrada": "question|n|",
+"motiu": "«beyond question»: nom (dubte).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"question|n|",
+"question|v|"
+]
+},
+"by air|adv|air": {
+"entrada": "air|n|",
+"motiu": "«by air»: nom (aire).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"air|n|",
+"air|v|1"
+]
+},
+"by birth|adv|birth": {
+"entrada": "birth|n|1",
+"motiu": "«by birth»: nom (naixement).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"birth|n|1",
+"birth|v|"
+]
+},
+"by chance|expr|chance": {
+"entrada": "chance|n|",
+"motiu": "«by chance»: nom (casualitat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"chance|n|",
+"chance|v|"
+]
+},
+"by check|adv|check": {
+"entrada": "check|n|1",
+"motiu": "«by check» = amb xec; nom. Cap entrada no recull el sentit de xec, però la nominal 'check|n|1' és la més propera.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"check|n|",
+"check|n|1",
+"check|v|2"
+]
+},
+"by commission|adv|commission": {
+"entrada": "commission|n|1",
+"motiu": "«by commission»: nom (comissió).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"commission|n|1",
+"commission|v|"
+]
+},
+"by default|adv|default": {
+"entrada": "default|n|",
+"motiu": "«by default»: nom després de preposició.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"default|adj|",
+"default|adv|",
+"default|n|",
+"default|v|"
+]
+},
+"by force|adv|force": {
+"entrada": "force|n|1",
+"motiu": "«by force»: nom (força).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"force|n|1",
+"force|v|2",
+"force|v|4"
+]
+},
+"by half|adv|half": {
+"entrada": "half|n|",
+"motiu": "«by half» = per la meitat; 'half' com a nom (meitat). L'entrada num és la que té 'la meitat'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"half|adj|",
+"half|adv|",
+"half|num|",
+"half|n|"
+]
+},
+"by hand|adv|hand": {
+"entrada": "hand|n|",
+"motiu": "«by hand»: nom (mà).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hand|n|",
+"hand|v|"
+]
+},
+"by moonlight|adv|moonlight": {
+"entrada": "moonlight|n|",
+"motiu": "«by moonlight»: nom (claror de la lluna).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"moonlight|n|",
+"moonlight|v|"
+]
+},
+"by name|adv|name": {
+"entrada": "name|n|1",
+"motiu": "«by name»: nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"name|n|1",
+"name|v|"
+]
+},
+"by piece|adv|piece": {
+"entrada": "piece|n|",
+"motiu": "«by piece»: nom (peça).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"piece|n|",
+"piece|v|"
+]
+},
+"by plane|adv|plane": {
+"entrada": "plane|n|3",
+"motiu": "«by plane» = per avió; plane = avió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"plane|adj|",
+"plane|n|1",
+"plane|n|2",
+"plane|n|3",
+"plane|n|4",
+"plane|v|2",
+"plane|v|3"
+]
+},
+"by right|adv|right": {
+"entrada": "right|n|",
+"motiu": "«by right» = de dret; nom (dret, legitimitat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"right|adj|",
+"right|adv|",
+"right|n|",
+"right|v|"
+]
+},
+"by train|adv|train": {
+"entrada": "train|n|1",
+"motiu": "«by train»: nom (tren).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"train|n|1",
+"train|v|1"
+]
+},
+"by mail|adv|mail": {
+"entrada": "mail|n|1",
+"motiu": "«by mail» = per correu; mail com a correu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mail|n|1",
+"mail|n|2",
+"mail|v|1"
+]
+},
+"in batter|adv|batter": {
+"entrada": "batter|n|2",
+"motiu": "«in batter» = a la romana; massa per arrebossar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"batter|n|2",
+"batter|n|3",
+"batter|n|4",
+"batter|v|1"
+]
+},
+"in time|adv|time": {
+"entrada": "time|n|",
+"motiu": "'in time' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"time|n|",
+"time|v|"
+]
+},
+"at home|adv|home": {
+"entrada": "home|n|",
+"motiu": "«at home» = a l'interior (del país); nom després de la preposició.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"home|adj|",
+"home|adv|",
+"home|n|"
+]
+},
+"without cost|adv|cost": {
+"entrada": "cost|n|2",
+"motiu": "«without cost»: cost és un nom (sense cost).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cost|n|2",
+"cost|v|"
+]
+},
+"without charge|adv|charge": {
+"entrada": null,
+"motiu": "charge hi és el nom 'càrrec/preu', però l'entrada nominal llistada només recull sentits de persona a càrrec, emoció i càrrega, no el de preu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"charge|n|",
+"charge|v|"
+]
+},
+"for nothing|adv|nothing": {
+"entrada": "nothing|n|",
+"motiu": "«for nothing»: nothing és un nom o pronom; es tria el nom perquè va darrere preposició.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"nothing|n|",
+"nothing|pron|"
+]
+},
+"for real|adv|real": {
+"entrada": "real|adj|",
+"motiu": "«for real»: real és adjectiu (de veritat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"real|adj|",
+"real|n|1",
+"real|n|2"
+]
+},
+"for short|adv|short": {
+"entrada": "short|adj|",
+"motiu": "«for short»: short és adjectiu (curt).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"short|adj|",
+"short|n|"
+]
+},
+"for good|adv|good": {
+"entrada": "good|n|",
+"motiu": "'for good' (definitivament) és un nom, no un adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"good|adj|1",
+"good|adv|",
+"good|n|",
+"good|pl_n|"
+]
+},
+"from behind|adv|behind": {
+"entrada": "behind|n|",
+"motiu": "«from behind»: behind funciona com a nom (la part del darrere).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"behind|adv|",
+"behind|n|",
+"behind|prep|"
+]
+},
+"from scratch|adv|scratch": {
+"entrada": "scratch|n|",
+"motiu": "«from scratch»: scratch és un nom (la línia de sortida).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"scratch|adj|",
+"scratch|n|",
+"scratch|v|"
+]
+},
+"in Spanish|adv|Spanish": {
+"entrada": "Spanish|n|",
+"motiu": "«in Spanish»: Spanish és el nom de l'idioma.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Spanish|adj|",
+"Spanish|n|"
+]
+},
+"in bloom|adv|bloom": {
+"entrada": "bloom|n|1",
+"motiu": "«in bloom»: bloom és el nom flor/floració.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bloom|n|1",
+"bloom|n|3",
+"bloom|v|"
+]
+},
+"in blossom|adv|blossom": {
+"entrada": "blossom|n|",
+"motiu": "«in blossom»: blossom és un nom (flor).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"blossom|n|",
+"blossom|v|"
+]
+},
+"in bold|adv|bold": {
+"entrada": "bold|n|",
+"motiu": "«in bold»: bold és el nom (negreta).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bold|adj|",
+"bold|n|"
+]
+},
+"in brief|adv|brief": {
+"entrada": "brief|n|",
+"motiu": "«in brief»: brief hi és un nom (en resum).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"brief|adj|",
+"brief|n|",
+"brief|v|"
+]
+},
+"in bulk|adv|bulk": {
+"entrada": "bulk|n|",
+"motiu": "«in bulk»: bulk és un nom (volum).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bulk|n|",
+"bulk|v|"
+]
+},
+"in case|adv|case": {
+"entrada": "case|n|1",
+"motiu": "«in case»: case és un nom (cas, hipòtesi).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"case|n|1",
+"case|n|2",
+"case|v|"
+]
+},
+"in charge|adv|charge": {
+"entrada": "charge|n|",
+"motiu": "«in charge»: charge és un nom (càrrec, responsabilitat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"charge|n|",
+"charge|v|"
+]
+},
+"in color|adv|color": {
+"entrada": "color|n|",
+"motiu": "«in color»: nom (en color).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"color|n|",
+"color|v|"
+]
+},
+"in command|adv|command": {
+"entrada": "command|n|",
+"motiu": "«in command»: nom (comandament).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"command|n|",
+"command|v|"
+]
+},
+"in common|adv|common": {
+"entrada": "common|n|",
+"motiu": "«in common»: common és un nom (allò comú).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"common|adj|",
+"common|n|"
+]
+},
+"in debate|adv|debate": {
+"entrada": "debate|n|",
+"motiu": "«in debate»: nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"debate|n|",
+"debate|v|"
+]
+},
+"in decline|adv|decline": {
+"entrada": "decline|n|",
+"motiu": "«in decline»: nom (decadència).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"decline|n|",
+"decline|v|"
+]
+},
+"in disgrace|adv|disgrace": {
+"entrada": "disgrace|n|",
+"motiu": "«in disgrace»: nom (desgràcia).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"disgrace|n|",
+"disgrace|v|"
+]
+},
+"in dispute|adv|dispute": {
+"entrada": "dispute|n|",
+"motiu": "«in dispute»: nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dispute|n|",
+"dispute|v|"
+]
+},
+"in dock|adv|dock": {
+"entrada": "dock|n|3",
+"motiu": "«in dock»: dock és el moll o dàrsena.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dock|n|1",
+"dock|n|2",
+"dock|n|3",
+"dock|n|4",
+"dock|v|2",
+"dock|v|3"
+]
+},
+"in duplicate|adv|duplicate": {
+"entrada": "duplicate|n|",
+"motiu": "«in duplicate»: nom (duplicat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"duplicate|adj|",
+"duplicate|n|",
+"duplicate|v|"
+]
+},
+"in earnest|adv|earnest": {
+"entrada": "earnest|n|1",
+"motiu": "«in earnest»: earnest és un nom (seriositat, decisió).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"earnest|adj|",
+"earnest|n|1",
+"earnest|n|2"
+]
+},
+"in effect|adv|effect": {
+"entrada": "effect|n|",
+"motiu": "«in effect»: nom (efecte).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"effect|n|",
+"effect|v|"
+]
+},
+"in evidence|adv|evidence": {
+"entrada": "evidence|n|",
+"motiu": "«in evidence»: nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"evidence|n|",
+"evidence|v|"
+]
+},
+"in exchange|adv|exchange": {
+"entrada": "exchange|n|",
+"motiu": "«in exchange»: nom (canvi).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"exchange|n|",
+"exchange|v|"
+]
+},
+"in fashion|adv|fashion": {
+"entrada": "fashion|n|",
+"motiu": "«in fashion»: nom (moda).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fashion|n|",
+"fashion|v|"
+]
+},
+"in favor|adv|favor": {
+"entrada": "favor|n|",
+"motiu": "«in favor» fa servir el nom «favor».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"favor|n|",
+"favor|v|"
+]
+},
+"in flower|adv|flower": {
+"entrada": "flower|n|1",
+"motiu": "«in flower» és un nom: la planta té flors.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"flower|n|1",
+"flower|v|"
+]
+},
+"in force|adv|force": {
+"entrada": "force|n|1",
+"motiu": "«in force» és un nom, amb el sentit de vigència.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"force|n|1",
+"force|v|2",
+"force|v|4"
+]
+},
+"in full|adv|full": {
+"entrada": "full|adj|",
+"motiu": "«in full» fa servir «full» com a adjectiu, 'complet'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"full|adj|",
+"full|n|",
+"full|v|",
+"full|v|2"
+]
+},
+"in fun|adv|fun": {
+"entrada": "fun|n|",
+"motiu": "«in fun» és un nom: diversió, broma.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fun|adj|",
+"fun|n|"
+]
+},
+"in future|adv|future": {
+"entrada": "future|n|",
+"motiu": "«in future» és un nom: el futur.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"future|adj|",
+"future|n|"
+]
+},
+"in half|adv|half": {
+"entrada": "half|num|",
+"motiu": "«in half» vol dir 'per la meitat', que correspon al sentit de «la meitat».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"half|adj|",
+"half|adv|",
+"half|num|",
+"half|n|"
+]
+},
+"in hand|adv|hand": {
+"entrada": "hand|n|",
+"motiu": "«in hand» és un nom: la mà.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hand|n|",
+"hand|v|"
+]
+},
+"in jest|adv|jest": {
+"entrada": "jest|n|",
+"motiu": "«in jest» és un nom: broma.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"jest|n|",
+"jest|v|"
+]
+},
+"in leaf|adv|leaf": {
+"entrada": "leaf|n|1",
+"motiu": "«in leaf» és un nom: fulla.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"leaf|n|1",
+"leaf|v|"
+]
+},
+"over time|adv|time": {
+"entrada": "time|n|",
+"motiu": "«over time» és un nom: el temps.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"time|n|",
+"time|v|"
+]
+},
+"in mourning|adv|mourning": {
+"entrada": "mourning|n|",
+"motiu": "«in mourning» és un nom: dol.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mourning|adj|",
+"mourning|n|"
+]
+},
+"in outline|adv|outline": {
+"entrada": "outline|n|",
+"motiu": "«in outline» és un nom: esquema, grans trets.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"outline|n|",
+"outline|v|"
+]
+},
+"in parallel|adv|parallel": {
+"entrada": "parallel|n|",
+"motiu": "«in parallel» és un nom darrere la preposició «in».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"parallel|adj|",
+"parallel|adv|",
+"parallel|n|"
+]
+},
+"in part|adv|part": {
+"entrada": "part|n|",
+"motiu": "«in part» és un nom: una part.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"part|n|",
+"part|v|"
+]
+},
+"in particular|adv|particular": {
+"entrada": "particular|adj|",
+"motiu": "«in particular» fa servir «particular» com a adjectiu, 'especial'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"particular|adj|",
+"particular|n|"
+]
+},
+"in passing|adv|passing": {
+"entrada": "passing|n|",
+"motiu": "«in passing» és un nom: el pas, de passada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"passing|adj|",
+"passing|n|"
+]
+},
+"in pencil|adv|pencil": {
+"entrada": "pencil|n|",
+"motiu": "«in pencil» és un nom: llapis.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pencil|n|",
+"pencil|v|"
+]
+},
+"in place|adv|place": {
+"entrada": "place|n|",
+"motiu": "«in place» és un nom: lloc.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"place|n|",
+"place|v|"
+]
+},
+"in play|adv|play": {
+"entrada": "play|n|",
+"motiu": "«in play» és un nom: el joc.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"play|n|",
+"play|v|"
+]
+},
+"in plenty|adv|plenty": {
+"entrada": "plenty|n|",
+"motiu": "«in plenty» és un nom: abundància.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"plenty|adv|",
+"plenty|n|",
+"plenty|pron|"
+]
+},
+"in power|adv|power": {
+"entrada": "power|n|",
+"motiu": "«in power» és un nom: el poder.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"power|n|",
+"power|v|"
+]
+},
+"in private|adv|private": {
+"entrada": "private|adj|",
+"motiu": "«in private» fa servir «private» amb valor d'adjectiu, 'privat'; el nom vol dir 'soldat ras'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"private|adj|",
+"private|n|"
+]
+},
+"in proportion|adv|proportion": {
+"entrada": "proportion|n|",
+"motiu": "«in proportion» és un nom: proporció, prorrata.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"proportion|n|",
+"proportion|v|"
+]
+},
+"in public|adv|public": {
+"entrada": "public|n|1",
+"motiu": "«in public» és un nom: el públic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"public|adj|",
+"public|n|1"
+]
+},
+"in question|adv|question": {
+"entrada": "question|n|",
+"motiu": "«in question» és un nom: qüestió.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"question|n|",
+"question|v|"
+]
+},
+"in reply|adv|reply": {
+"entrada": "reply|n|",
+"motiu": "«in reply» és un nom: resposta.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"reply|n|",
+"reply|v|"
+]
+},
+"in reserve|adv|reserve": {
+"entrada": "reserve|n|",
+"motiu": "«in reserve» és un nom: reserva.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"reserve|adj|",
+"reserve|n|",
+"reserve|v|"
+]
+},
+"in return|adv|return": {
+"entrada": "return|n|",
+"motiu": "«in return» és un nom: retorn, a canvi.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"return|adj|",
+"return|n|",
+"return|v|"
+]
+},
+"in reverse|adv|reverse": {
+"entrada": "reverse|n|",
+"motiu": "«in reverse» és un nom: el revers.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"reverse|adj|",
+"reverse|n|",
+"reverse|v|"
+]
+},
+"in secret|adv|secret": {
+"entrada": "secret|n|",
+"motiu": "'in secret' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"secret|adj|",
+"secret|n|"
+]
+},
+"in shape|adv|shape": {
+"entrada": "shape|n|",
+"motiu": "«in shape» és un nom: forma.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shape|n|",
+"shape|v|"
+]
+},
+"in short|adv|short": {
+"entrada": "short|adj|",
+"motiu": "«in short» fa servir «short» com a adjectiu, 'breu'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"short|adj|",
+"short|n|"
+]
+},
+"in sight|adv|sight": {
+"entrada": "sight|n|",
+"motiu": "'in sight' = a la vista; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sight|n|",
+"sight|v|"
+]
+},
+"in step|adv|step": {
+"entrada": "step|n|1",
+"motiu": "«in step» és un nom: pas.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"step|n|1",
+"step|v|"
+]
+},
+"in stock|adv|stock": {
+"entrada": null,
+"motiu": "El sentit d'existències de magatzem no apareix en cap entrada de «stock».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"stock|adj|",
+"stock|n|",
+"stock|n|1",
+"stock|v|"
+]
+},
+"in sum|adv|sum": {
+"entrada": "sum|n|1",
+"motiu": "«in sum» vol dir 'en resum', que s'acosta al sentit d'essència (sum|n|1), però la tria no és del tot clara.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sum|n|",
+"sum|n|1",
+"sum|v|"
+]
+},
+"in summary|adv|summary": {
+"entrada": "summary|n|",
+"motiu": "'in summary' = en resum; 'summary' hi és un nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"summary|adj|",
+"summary|n|"
+]
+},
+"in tow|adv|tow": {
+"entrada": "tow|n|1",
+"motiu": "'in tow' = a remolc; nom, sentit de remolc",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"tow|n|1",
+"tow|n|2",
+"tow|v|"
+]
+},
+"in trust|adv|trust": {
+"entrada": "trust|n|",
+"motiu": "'in trust' = en fideïcomís; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"trust|n|",
+"trust|v|"
+]
+},
+"in tune|adv|tune": {
+"entrada": "tune|n|",
+"motiu": "'in tune' = a to; nom (melodia, to)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"tune|n|",
+"tune|v|"
+]
+},
+"in turn|adv|turn": {
+"entrada": "turn|n|",
+"motiu": "'in turn' amb 'turn' com a nom (torn)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"turn|n|",
+"turn|v|"
+]
+},
+"without doubt|adv|doubt": {
+"entrada": "doubt|n|",
+"motiu": "'without doubt' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"doubt|n|",
+"doubt|v|"
+]
+},
+"on purpose|adv|purpose": {
+"entrada": "purpose|n|",
+"motiu": "'on purpose' = a propòsit; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"purpose|n|",
+"purpose|v|"
+]
+},
+"into action|adv|action": {
+"entrada": "action|n|",
+"motiu": "'into action' = en acció; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"action|n|",
+"action|v|"
+]
+},
+"into disgrace|adv|disgrace": {
+"entrada": "disgrace|n|",
+"motiu": "'into disgrace' = en desgràcia; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"disgrace|n|",
+"disgrace|v|"
+]
+},
+"into play|adv|play": {
+"entrada": "play|n|",
+"motiu": "'into play' = en joc; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"play|n|",
+"play|v|"
+]
+},
+"into position|adv|position": {
+"entrada": "position|n|",
+"motiu": "'into position' = a lloc; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"position|n|",
+"position|v|"
+]
+},
+"into shape|adv|shape": {
+"entrada": "shape|n|",
+"motiu": "'into shape' = en forma; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shape|n|",
+"shape|v|"
+]
+},
+"into use|adv|use": {
+"entrada": "use|n|",
+"motiu": "'into use' = en ús; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"use|n|",
+"use|v|"
+]
+},
+"into view|adv|view": {
+"entrada": "view|n|",
+"motiu": "'into view' = a la vista; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"view|n|",
+"view|v|"
+]
+},
+"in shorthand|adv|shorthand": {
+"entrada": "shorthand|n|",
+"motiu": "'in shorthand' = de manera abreujada; nom precedit de preposició",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shorthand|adj|",
+"shorthand|n|"
+]
+},
+"by mistake|adv|mistake": {
+"entrada": "mistake|n|",
+"motiu": "'by mistake' = per error; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mistake|n|",
+"mistake|v|"
+]
+},
+"of course|adv|course": {
+"entrada": "course|n|",
+"motiu": "'of course' = naturalment; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"course|n|",
+"course|v|"
+]
+},
+"on account|adv|account": {
+"entrada": "account|n|",
+"motiu": "'on account' = a compte; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"account|n|",
+"account|v|"
+]
+},
+"on alert|adv|alert": {
+"entrada": "alert|n|",
+"motiu": "'on alert' = en alerta; nom (estat d'alerta)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"alert|adj|",
+"alert|n|",
+"alert|v|"
+]
+},
+"on bail|adv|bail": {
+"entrada": "bail|n|1",
+"motiu": "'on bail' = sota fiança; nom, sentit de fiança",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bail|n|1",
+"bail|n|3",
+"bail|v|"
+]
+},
+"on board|adv|board": {
+"entrada": "board|n|1",
+"motiu": "'on board' = a bord; nom (únic nom disponible)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"board|n|1",
+"board|v|"
+]
+},
+"on call|adv|call": {
+"entrada": "call|n|",
+"motiu": "'on call' = de guàrdia; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"call|n|",
+"call|v|"
+]
+},
+"at call|adv|call": {
+"entrada": "call|n|",
+"motiu": "'at call' = de guàrdia; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"call|n|",
+"call|v|"
+]
+},
+"on commission|adv|commission": {
+"entrada": "commission|n|1",
+"motiu": "'on commission' = a comissió; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"commission|n|1",
+"commission|v|"
+]
+},
+"on credit|adv|credit": {
+"entrada": "credit|n|",
+"motiu": "'on credit' = a crèdit; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"credit|n|",
+"credit|v|"
+]
+},
+"on cue|adv|cue": {
+"entrada": "cue|n|2",
+"motiu": "'on cue' = en el moment just; cue com a senyal, no el tac",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cue|n|2",
+"cue|n|3",
+"cue|v|"
+]
+},
+"on demand|adv|demand": {
+"entrada": "demand|n|",
+"motiu": "'on demand' = a petició; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"demand|n|",
+"demand|v|"
+]
+},
+"on form|adv|form": {
+"entrada": "form|n|",
+"motiu": "'on form' = en forma; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"form|n|",
+"form|v|"
+]
+},
+"on hand|adv|hand": {
+"entrada": "hand|n|",
+"motiu": "'on hand' = a mà; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hand|n|",
+"hand|v|"
+]
+},
+"on line|adv|line": {
+"entrada": "line|n|1",
+"motiu": "'on line' = en línia; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"line|adv|",
+"line|n|1",
+"line|v|1",
+"line|v|3"
+]
+},
+"on record|adv|record": {
+"entrada": "record|n|",
+"motiu": "'on record' = oficialment; nom",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"record|adj|",
+"record|n|",
+"record|v|"
+]
+},
+"on request|adv|request": {
+"entrada": "request|n|",
+"motiu": "'on request' és un sintagma preposicional amb nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"request|n|",
+"request|v|"
+]
+},
+"on shore|adv|shore": {
+"entrada": "shore|n|1",
+"motiu": "'on shore' = en terra, a la riba; sentit de costa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shore|n|1",
+"shore|n|2",
+"shore|v|"
+]
+},
+"on land|adv|land": {
+"entrada": "land|n|1",
+"motiu": "'on land' és un nom (terra); l'entrada n|1 és l'única nominal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"land|adj|",
+"land|n|1",
+"land|v|"
+]
+},
+"on sight|adv|sight": {
+"entrada": "sight|n|",
+"motiu": "'on sight' és un nom (vista).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sight|n|",
+"sight|v|"
+]
+},
+"on stage|adv|stage": {
+"entrada": "stage|n|1",
+"motiu": "'on stage' = a l'escenari; nom amb el sentit d'escenari.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"stage|n|",
+"stage|n|1",
+"stage|n|2",
+"stage|v|1"
+]
+},
+"on average|adv|average": {
+"entrada": "average|n|1",
+"motiu": "'on average' és un nom (mitjana).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"average|adj|",
+"average|n|1"
+]
+},
+"on time|adv|time": {
+"entrada": "time|n|",
+"motiu": "'on time' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"time|n|",
+"time|v|"
+]
+},
+"on top|adv|top": {
+"entrada": "top|n|",
+"motiu": "'on top' és un nom (part de dalt).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"top|adj|",
+"top|n|",
+"top|v|"
+]
+},
+"at times|adv|times": {
+"entrada": "times|n|",
+"motiu": "'at times' és un nom plural; entre les dues entrades, la nominal és la més adequada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"times|n|",
+"times|v|"
+]
+},
+"by telephone|adv|telephone": {
+"entrada": "telephone|n|",
+"motiu": "'by telephone' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"telephone|n|",
+"telephone|v|"
+]
+},
+"under contract|adv|contract": {
+"entrada": "contract|n|",
+"motiu": "'under contract' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"contract|n|",
+"contract|v|"
+]
+},
+"under control|adv|control": {
+"entrada": "control|n|",
+"motiu": "'under control' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"control|n|",
+"control|v|"
+]
+},
+"under cover|adv|cover": {
+"entrada": "cover|n|",
+"motiu": "'under cover' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cover|n|",
+"cover|v|"
+]
+},
+"under guard|adv|guard": {
+"entrada": "guard|n|",
+"motiu": "'under guard' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"guard|n|",
+"guard|v|"
+]
+},
+"under license|adv|license": {
+"entrada": "license|n|",
+"motiu": "'under license' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"license|n|",
+"license|v|"
+]
+},
+"under review|adv|review": {
+"entrada": "review|n|",
+"motiu": "'under review' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"review|n|",
+"review|v|"
+]
+},
+"under sail|adv|sail": {
+"entrada": "sail|n|",
+"motiu": "'under sail' és un nom (vela).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sail|n|",
+"sail|v|"
+]
+},
+"on wait|adv|wait": {
+"entrada": "wait|n|",
+"motiu": "'on wait' (a l'aguait) és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"wait|n|",
+"wait|v|"
+]
+},
+"upon request|adv|request": {
+"entrada": "request|n|",
+"motiu": "'upon request' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"request|n|",
+"request|v|"
+]
+},
+"with time|adv|time": {
+"entrada": "time|n|",
+"motiu": "'with time' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"time|n|",
+"time|v|"
+]
+},
+"within reason|adv|reason": {
+"entrada": "reason|n|1",
+"motiu": "'within reason' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"reason|n|1",
+"reason|v|"
+]
+},
+"within sight distance|adv|sight": {
+"entrada": "sight|n|",
+"motiu": "'within sight distance' conté el nom sight.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sight|n|",
+"sight|v|"
+]
+},
+"within sight|adv|sight": {
+"entrada": "sight|n|",
+"motiu": "'within sight' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sight|n|",
+"sight|v|"
+]
+},
+"without dispute|adv|dispute": {
+"entrada": "dispute|n|",
+"motiu": "'without dispute' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dispute|n|",
+"dispute|v|"
+]
+},
+"without fail|adv|fail": {
+"entrada": "fail|n|",
+"motiu": "'without fail' és un nom (falta); l'única entrada nominal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fail|n|",
+"fail|v|"
+]
+},
+"without notice|adv|notice": {
+"entrada": "notice|n|",
+"motiu": "'without notice' és un nom (avís).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"notice|n|",
+"notice|v|"
+]
+},
+"without prejudice|adv|prejudice": {
+"entrada": "prejudice|n|",
+"motiu": "'without prejudice' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"prejudice|n|",
+"prejudice|v|"
+]
+},
+"without question|adv|question": {
+"entrada": "question|n|",
+"motiu": "'without question' és un nom (dubte).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"question|n|",
+"question|v|"
+]
+},
+"without trace|adv|trace": {
+"entrada": "trace|n|",
+"motiu": "'without trace' és un nom (rastre).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"trace|n|",
+"trace|v|"
+]
+},
+"in practice|adv|practice": {
+"entrada": "practice|n|",
+"motiu": "'in practice' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"practice|n|",
+"practice|v|"
+]
+},
+"off course|adv|course": {
+"entrada": "course|n|",
+"motiu": "'off course' és un nom (rumb).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"course|n|",
+"course|v|"
+]
+},
+"without warning|adv|warning": {
+"entrada": "warning|n|",
+"motiu": "'without warning' és un nom (advertència).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"warning|adj|",
+"warning|n|"
+]
+},
+"in case|conj|case": {
+"entrada": "case|n|1",
+"motiu": "'in case' usa case com a cas/hipòtesi.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"case|n|1",
+"case|n|2",
+"case|v|"
+]
+},
+"by design|expr|design": {
+"entrada": "design|n|",
+"motiu": "'by design' és un nom (concepció).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"design|n|",
+"design|v|"
+]
+},
+"in practice|expr|practice": {
+"entrada": "practice|n|",
+"motiu": "'in practice' és un sintagma nominal: 'en la pràctica'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"practice|n|",
+"practice|v|"
+]
+},
+"to be exact|expr|exact": {
+"entrada": "exact|adj|",
+"motiu": "'to be exact' = ser exacte; adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"exact|adj|",
+"exact|v|"
+]
+},
+"to be fair|expr|fair": {
+"entrada": "fair|adj|",
+"motiu": "'to be fair' = ser just; adjectiu amb el sentit de just.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fair|adj|",
+"fair|n|2"
+]
+},
+"to be frank|expr|frank": {
+"entrada": "frank|adj|",
+"motiu": "'to be frank' = ser franc; adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"frank|adj|",
+"frank|n|"
+]
+},
+"in stock|expr|stock": {
+"entrada": "stock|n|1",
+"motiu": "'in stock' = en existència; és el nom de les existències de mercaderies, i l'entrada amb bestiar/brou és la més propera de les dues de nom, tot i que no encaixa del tot.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"stock|adj|",
+"stock|n|",
+"stock|n|1",
+"stock|v|"
+]
+},
+"at stake|expr|stake": {
+"entrada": "stake|n|",
+"motiu": "'at stake' és un nom (allò que s'aposta), no el verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"stake|n|",
+"stake|v|"
+]
+},
+"for rent|expr|rent": {
+"entrada": "rent|n|1",
+"motiu": "'for rent' = de lloguer; nom 'lloguer'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"rent|n|1",
+"rent|n|2",
+"rent|v|1"
+]
+},
+"on track|expr|track": {
+"entrada": "track|n|",
+"motiu": "'on track' = pel bon camí; nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"track|n|",
+"track|v|"
+]
+},
+"to be one|expr|one": {
+"entrada": "one|adj|",
+"motiu": "'to be one' = ser tot u; 'one' com a adjectiu/numeral en sentit d'unitat; l'adjectiu és el millor encaix.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"one|adj|",
+"one|num|",
+"one|n|",
+"one|pron|"
+]
+},
+"to let alone|expr|alone": {
+"entrada": "alone|adj|",
+"motiu": "'let alone' és el complement de 'let'; 'alone' funciona com a adjectiu predicatiu (deixar sol).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"alone|adj|",
+"alone|adv|"
+]
+},
+"for effect|expr|effect": {
+"entrada": "effect|n|",
+"motiu": "'for effect' amb nom 'efecte'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"effect|n|",
+"effect|v|"
+]
+},
+"in kind|expr|kind": {
+"entrada": "kind|n|",
+"motiu": "'in kind' = en espècie; nom 'classe, tipus'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"kind|adj|",
+"kind|n|"
+]
+},
+"to be unlike|expr|unlike": {
+"entrada": "unlike|adj|",
+"motiu": "'to be unlike' = ser diferent; adjectiu predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"unlike|adj|",
+"unlike|prep|"
+]
+},
+"to go ape|expr|ape": {
+"entrada": "ape|n|",
+"motiu": "'to go ape' = posar-se com una mona; 'ape' és el nom de l'animal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ape|n|",
+"ape|v|"
+]
+},
+"at will|expr|will": {
+"entrada": "will|n|2",
+"motiu": "'at will' = a voluntat; nom 'voluntat'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"will|n|2",
+"will|v|"
+]
+},
+"to become overweight|expr|overweight": {
+"entrada": "overweight|adj|",
+"motiu": "'become overweight' = esdevenir amb sobrepès; adjectiu predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"overweight|adj|",
+"overweight|n|"
+]
+},
+"to be overweight|expr|overweight": {
+"entrada": "overweight|adj|",
+"motiu": "'to be overweight' = tenir sobrepès; adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"overweight|adj|",
+"overweight|n|"
+]
+},
+"at bay|expr|bay": {
+"entrada": "bay|n|3",
+"motiu": "'at bay' (mantenir a ratlla) ve de bay en el sentit de situació de l'acorralament; cap entrada no hi encaixa del tot, i 'bay|v|' (bordar) és el més proper etimològicament, però la tria és dubtosa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bay|adj|",
+"bay|n|1",
+"bay|n|2",
+"bay|n|3",
+"bay|n|5",
+"bay|v|"
+]
+},
+"to be mercenary|expr|mercenary": {
+"entrada": "mercenary|adj|",
+"motiu": "'to be mercenary' = ser interessat; adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mercenary|adj|",
+"mercenary|n|"
+]
+},
+"of course|expr|course": {
+"entrada": "course|n|",
+"motiu": "'of course' conté el nom 'course'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"course|n|",
+"course|v|"
+]
+},
+"to spread virally|expr|spread": {
+"entrada": "spread|v|1",
+"motiu": "'to spread virally' = escampar-se; verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"spread|adj|",
+"spread|n|1",
+"spread|v|1"
+]
+},
+"in general|expr|general": {
+"entrada": "general|n|",
+"motiu": "'in general' amb sentit 'el comú, la massa' és nominal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"general|adj|",
+"general|n|"
+]
+},
+"to be straight|expr|straight": {
+"entrada": "straight|adj|",
+"motiu": "'to be straight' = ser franc; adjectiu predicatiu després de 'be'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"straight|adj|",
+"straight|adv|",
+"straight|n|"
+]
+},
+"without concern|expr|concern": {
+"entrada": "concern|n|",
+"motiu": "'without concern' = sense preocupació; nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"concern|n|",
+"concern|v|"
+]
+},
+"to fall short|expr|short": {
+"entrada": "short|adj|",
+"motiu": "'fall short' amb 'short' adjectiu predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"short|adj|",
+"short|n|"
+]
+},
+"to fall short of|expr|short": {
+"entrada": "short|adj|",
+"motiu": "'fall short of' amb 'short' adjectiu predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"short|adj|",
+"short|n|"
+]
+},
+"to go Dutch|expr|Dutch": {
+"entrada": "Dutch|adj|",
+"motiu": "'go Dutch' = pagar cadascú el seu; 'Dutch' és adjectiu predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"Dutch|adj|",
+"Dutch|n|"
+]
+},
+"without fail|expr|fail": {
+"entrada": "fail|n|",
+"motiu": "'without fail' = sense falta; nom (fallada).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fail|n|",
+"fail|v|"
+]
+},
+"of course|ij|course": {
+"entrada": "course|n|",
+"motiu": "'of course' conté el nom 'course'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"course|n|",
+"course|v|"
+]
+},
+"binding in boards|n|binding": {
+"entrada": "binding|n|",
+"motiu": "'binding in boards' = enquadernació; nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"binding|adj|",
+"binding|n|"
+]
+},
+"rise in cost|n|rise": {
+"entrada": "rise|n|1",
+"motiu": "'rise in cost' = augment del cost; nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"rise|n|1",
+"rise|v|"
+]
+},
+"pain in the neck|n|pain": {
+"entrada": "pain|n|1",
+"motiu": "'pain in the neck' = molèstia; nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pain|n|1",
+"pain|v|"
+]
+},
+"right to strike|n|right": {
+"entrada": "right|n|",
+"motiu": "'right to strike' = dret de vaga; nom 'dret'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"right|adj|",
+"right|adv|",
+"right|n|",
+"right|v|"
+]
+},
+"Catalan sport similar to baseball|n|sport": {
+"entrada": "sport|n|",
+"motiu": "'sport' és un nom: esport.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sport|n|",
+"sport|v|"
+]
+},
+"Catalan celebration where participants dress as devils and dance through the streets waving giant sparklers|n|dance": {
+"entrada": "dance|n|1",
+"motiu": "En la locució 'dance' és un substantiu (celebració amb ball).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dance|n|1",
+"dance|v|"
+]
+},
+"Catalan sweet treat, similar to biscotti, containing almonds|n|sweet": {
+"entrada": "sweet|n|",
+"motiu": "'Sweet treat' designa una llaminadura; 'sweet' hi és un nom, tot i que fa de modificador.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sweet|adj|",
+"sweet|n|"
+]
+},
+"issue at stake|n|issue": {
+"entrada": "issue|n|",
+"motiu": "Nom: qüestió o problema.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"issue|n|",
+"issue|v|"
+]
+},
+"proof by contradiction|n|proof": {
+"entrada": "proof|n|",
+"motiu": "Nom: demostració.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"proof|n|",
+"proof|v|"
+]
+},
+"a Catalan dance in which participants form a ring|n|dance": {
+"entrada": "dance|n|1",
+"motiu": "Nom: dansa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dance|n|1",
+"dance|v|"
+]
+},
+"best before date|n|best": {
+"entrada": "best|adj|",
+"motiu": "'Best before' fa referència al millor moment de consum; és un adjectiu en superlatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"best|adj|",
+"best|adv|",
+"best|n|",
+"best|v|1"
+]
+},
+"shot in the dark|n|shot": {
+"entrada": "shot|n|2",
+"motiu": "Shot com a tret o intent a l'atzar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shot|adj|",
+"shot|n|",
+"shot|n|2"
+]
+},
+"leap in the dark|n|leap": {
+"entrada": "leap|n|1",
+"motiu": "Nom: salt.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"leap|n|1",
+"leap|v|"
+]
+},
+"stab in the dark|n|stab": {
+"entrada": "stab|n|1",
+"motiu": "Nom: intent, a partir de punyalada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"stab|n|1",
+"stab|v|"
+]
+},
+"shot in the arm|n|shot": {
+"entrada": "shot|n|2",
+"motiu": "Injecció (shot in the arm).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shot|adj|",
+"shot|n|",
+"shot|n|2"
+]
+},
+"work in progress|n|work": {
+"entrada": "work|n|",
+"motiu": "Nom: obra.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"work|adj|",
+"work|n|",
+"work|v|"
+]
+},
+"right to honor|n|right": {
+"entrada": "right|n|",
+"motiu": "Nom: dret (a l'honor).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"right|adj|",
+"right|adv|",
+"right|n|",
+"right|v|"
+]
+},
+"right to housing|n|right": {
+"entrada": "right|n|",
+"motiu": "Nom: dret (a l'habitatge).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"right|adj|",
+"right|adv|",
+"right|n|",
+"right|v|"
+]
+},
+"notice to pay or perform|n|notice": {
+"entrada": "notice|n|",
+"motiu": "Nom: intimació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"notice|n|",
+"notice|v|"
+]
+},
+"power to persuade|n|power": {
+"entrada": "power|n|",
+"motiu": "Nom: capacitat, poder.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"power|n|",
+"power|v|"
+]
+},
+"call for margin|n|call": {
+"entrada": "call|n|",
+"motiu": "Nom: petició de cobertura.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"call|n|",
+"call|v|"
+]
+},
+"expert at trial|n|expert": {
+"entrada": "expert|n|",
+"motiu": "Nom: pèrit.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"expert|adj|",
+"expert|n|"
+]
+},
+"land without owner|n|land": {
+"entrada": "land|n|1",
+"motiu": "Nom: terra, territori.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"land|adj|",
+"land|n|1",
+"land|v|"
+]
+},
+"binding in papers cover|n|binding": {
+"entrada": "binding|n|",
+"motiu": "Nom: enquadernació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"binding|adj|",
+"binding|n|"
+]
+},
+"run on the bank|n|run": {
+"entrada": "run|n|",
+"motiu": "Nom: correguda bancària, pànic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"run|n|",
+"run|v|"
+]
+},
+"working from home|n|working": {
+"entrada": "working|n|",
+"motiu": "Gerundi del verb 'work' en la locució 'working from home'; l'entrada nominal és la més propera, perquè la locució és un nom (teletreball).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"working|adj|",
+"working|n|"
+]
+},
+"trading in influence|n|trading": {
+"entrada": "trading|n|",
+"motiu": "Nom: tràfic.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"trading|adj|",
+"trading|n|"
+]
+},
+"value for money|n|value": {
+"entrada": "value|n|",
+"motiu": "Nom: valor.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"value|n|",
+"value|v|"
+]
+},
+"call to arms|n|call": {
+"entrada": "call|n|",
+"motiu": "Nom: crida.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"call|n|",
+"call|v|"
+]
+},
+"jab with a bayonet|n|jab": {
+"entrada": "jab|n|",
+"motiu": "Nom: cop, punxada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"jab|n|",
+"jab|v|"
+]
+},
+"outlaw armed with a blunderbuss|n|outlaw": {
+"entrada": "outlaw|n|",
+"motiu": "Nom: fora de la llei.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"outlaw|n|",
+"outlaw|v|"
+]
+},
+"roll in the hay|n|roll": {
+"entrada": null,
+"motiu": "Cap entrada no s'ajusta clarament al sentit de 'roll' (acte sexual).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"roll|n|",
+"roll|n|1",
+"roll|n|2",
+"roll|v|"
+]
+},
+"southwesterly wind which blows inland from the sea during the summer (between April and September)|n|wind": {
+"entrada": "wind|n|1",
+"motiu": "Nom: vent.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"wind|n|1",
+"wind|n|2",
+"wind|v|1",
+"wind|v|2"
+]
+},
+"person who takes part in forming 'human castles'|n|part": {
+"entrada": "part|v|",
+"motiu": "Descripció amb 'takes part': 'part' és nom (take part), però la millor opció és el nom 'part|n|'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"part|n|",
+"part|v|"
+]
+},
+"fight against terrorism|n|fight": {
+"entrada": "fight|n|",
+"motiu": "Nom: lluita.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fight|n|",
+"fight|v|"
+]
+},
+"a twist in the road|n|twist": {
+"entrada": "twist|n|",
+"motiu": "Nom: revolt, tomb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"twist|n|",
+"twist|v|"
+]
+},
+"a twist in one's gut|n|twist": {
+"entrada": "twist|n|",
+"motiu": "Nom: nus, retorciment.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"twist|n|",
+"twist|v|"
+]
+},
+"rise to power|n|rise": {
+"entrada": "rise|n|1",
+"motiu": "Nom: ascens.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"rise|n|1",
+"rise|v|"
+]
+},
+"accessory after the fact|n|accessory": {
+"entrada": "accessory|n|",
+"motiu": "Nom: còmplice.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"accessory|adj|",
+"accessory|n|"
+]
+},
+"ace on service|n|ace": {
+"entrada": "ace|n|1",
+"motiu": "Nom: punt directe de servei.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ace|adj|1",
+"ace|adj|2",
+"ace|n|1",
+"ace|n|2",
+"ace|v|"
+]
+},
+"hole in one|n|hole": {
+"entrada": "hole|n|",
+"motiu": "Nom: forat (en un).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hole|n|",
+"hole|v|"
+]
+},
+"action at law|n|action": {
+"entrada": "action|n|",
+"motiu": "nom: causa, procés judicial",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"action|n|",
+"action|v|"
+]
+},
+"right to vote|n|right": {
+"entrada": "right|n|",
+"motiu": "'right to vote' és un nom: dret.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"right|adj|",
+"right|adv|",
+"right|n|",
+"right|v|"
+]
+},
+"partner in crime|n|partner": {
+"entrada": "partner|n|",
+"motiu": "nom: còmplice, company",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"partner|n|",
+"partner|v|"
+]
+},
+"appeal at law|n|appeal": {
+"entrada": "appeal|n|",
+"motiu": "nom: recurs, apel·lació",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"appeal|n|",
+"appeal|v|"
+]
+},
+"coming into court|n|coming": {
+"entrada": "coming|n|",
+"motiu": "nom verbal: l'acció de venir/comparèixer",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"coming|adj|",
+"coming|n|"
+]
+},
+"order to appear in court|n|order": {
+"entrada": "order|n|",
+"motiu": "nom: ordre, citació",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"order|n|",
+"order|v|"
+]
+},
+"taking into custody|n|taking": {
+"entrada": "taking|n|",
+"motiu": "nom verbal 'l'acció de prendre'; única entrada nominal",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"taking|adj|",
+"taking|n|"
+]
+},
+"award by arbitration|n|award": {
+"entrada": "award|n|",
+"motiu": "nom: sentència arbitral, laude",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"award|n|",
+"award|v|"
+]
+},
+"at ease|n|ease": {
+"entrada": "ease|n|",
+"motiu": "'at ease' amb ease com a nom (descans)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ease|n|",
+"ease|v|"
+]
+},
+"balance on roller|n|balance": {
+"entrada": "balance|n|",
+"motiu": "nom: equilibri",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"balance|n|",
+"balance|v|"
+]
+},
+"offer to purchase|n|offer": {
+"entrada": "offer|n|1",
+"motiu": "nom: oferta",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"offer|n|1",
+"offer|v|"
+]
+},
+"break in work|n|break": {
+"entrada": "break|n|1",
+"motiu": "nom: pausa, descans",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"break|n|1",
+"break|n|2",
+"break|v|1"
+]
+},
+"bump on the forehead|n|bump": {
+"entrada": "bump|n|1",
+"motiu": "nom: bony al front",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bump|n|1",
+"bump|v|1"
+]
+},
+"win by walkover|n|win": {
+"entrada": "win|n|2",
+"motiu": "nom: victòria",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"win|n|2",
+"win|v|1"
+]
+},
+"win by default|n|win": {
+"entrada": "win|n|2",
+"motiu": "nom: victòria",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"win|n|2",
+"win|v|1"
+]
+},
+"case for jewels|n|case": {
+"entrada": "case|n|2",
+"motiu": "case = estoig, caixa (joier)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"case|n|1",
+"case|n|2",
+"case|v|"
+]
+},
+"case in point|n|case": {
+"entrada": "case|n|1",
+"motiu": "case = cas, exemple",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"case|n|1",
+"case|n|2",
+"case|v|"
+]
+},
+"coming into force|n|coming": {
+"entrada": "coming|n|",
+"motiu": "nom verbal: entrada en vigor",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"coming|adj|",
+"coming|n|"
+]
+},
+"levy in execution|n|levy": {
+"entrada": "levy|n|1",
+"motiu": "nom: embargament, execució",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"levy|n|1",
+"levy|v|"
+]
+},
+"eight oars with coxswain|n|eight": {
+"entrada": "eight|n|1",
+"motiu": "nom: vaixell de vuit remers",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"eight|num|",
+"eight|n|1"
+]
+},
+"cross over between straight tracks|n|cross": {
+"entrada": null,
+"motiu": "nom: creuament de vies",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cross|adj|",
+"cross|n|",
+"cross|v|"
+]
+},
+"no through road|n|no": {
+"entrada": "no|det|",
+"motiu": "'no through road': no com a determinant (cap)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"no|adv|",
+"no|det|",
+"no|n|"
+]
+},
+"hit with the cutting edge|n|hit": {
+"entrada": "hit|n|",
+"motiu": "nom: cop",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hit|n|",
+"hit|v|"
+]
+},
+"dead branch still attached to pine tree|n|attached": {
+"entrada": "attached|adj|",
+"motiu": "participi adjectival: attached to",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"attached|adj|",
+"attached|n|"
+]
+},
+"decline in quality|n|decline": {
+"entrada": "decline|n|",
+"motiu": "nom: deteriorament",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"decline|n|",
+"decline|v|"
+]
+},
+"five sheets of paper|n|five": {
+"entrada": "five|num|",
+"motiu": "numeral cinc",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"five|num|",
+"five|n|"
+]
+},
+"command at language|n|command": {
+"entrada": "command|n|",
+"motiu": "nom: domini, facilitat",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"command|n|",
+"command|v|"
+]
+},
+"gun for hire|n|gun": {
+"entrada": "gun|n|1",
+"motiu": "nom: arma, pistola",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"gun|n|1",
+"gun|v|1"
+]
+},
+"potential for conflict|n|potential": {
+"entrada": "potential|n|",
+"motiu": "nom: potencial de conflicte",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"potential|adj|",
+"potential|n|"
+]
+},
+"initiative for social responsibility|n|initiative": {
+"entrada": "initiative|n|",
+"motiu": "nom: iniciativa",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"initiative|adj|",
+"initiative|n|"
+]
+},
+"interchange with uninterrupted flow|n|interchange": {
+"entrada": "interchange|n|",
+"motiu": "nom: enllaç viari",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"interchange|n|",
+"interchange|v|"
+]
+},
+"coming into effect|n|coming": {
+"entrada": "coming|n|",
+"motiu": "nom verbal: entrada en vigor",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"coming|adj|",
+"coming|n|"
+]
+},
+"jab from a horn|n|jab": {
+"entrada": "jab|n|",
+"motiu": "nom: punxada, banyada",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"jab|n|",
+"jab|v|"
+]
+},
+"kick at goal|n|kick": {
+"entrada": "kick|n|",
+"motiu": "nom: xut a porteria; única entrada nominal",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"kick|n|",
+"kick|v|",
+"kick|v|1"
+]
+},
+"shot on goal|n|shot": {
+"entrada": "shot|n|2",
+"motiu": "nom: tir, xut",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shot|adj|",
+"shot|n|",
+"shot|n|2"
+]
+},
+"leave with pay|n|leave": {
+"entrada": "leave|n|2",
+"motiu": "nom: permís",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"leave|n|2",
+"leave|v|1"
+]
+},
+"leave without pay|n|leave": {
+"entrada": "leave|n|2",
+"motiu": "nom: permís, llicència",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"leave|n|2",
+"leave|v|1"
+]
+},
+"long-term damage under sustained loading|n|damage": {
+"entrada": "damage|n|",
+"motiu": "nom: dany",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"damage|n|",
+"damage|v|"
+]
+},
+"order for appearance|n|order": {
+"entrada": "order|n|",
+"motiu": "'order' és un nom: ordre o citació judicial.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"order|n|",
+"order|v|"
+]
+},
+"order to attend|n|order": {
+"entrada": "order|n|",
+"motiu": "'order to attend' és un nom: ordre de comparèixer.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"order|n|",
+"order|v|"
+]
+},
+"patent for invention|n|patent": {
+"entrada": "patent|n|",
+"motiu": "'patent for invention' és un nom: patent d'invenció.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"patent|adj|",
+"patent|n|"
+]
+},
+"point in time|n|point": {
+"entrada": "point|n|",
+"motiu": "'point in time' és un nom: punt, moment.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"point|n|",
+"point|v|2"
+]
+},
+"poke with an elbow|n|poke": {
+"entrada": "poke|n|1",
+"motiu": "nom: colzada, cop (poke with an elbow).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"poke|n|1",
+"poke|n|2",
+"poke|v|"
+]
+},
+"jab with an elbow|n|jab": {
+"entrada": "jab|n|",
+"motiu": "nom: cop o burxada; la locució és nominal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"jab|n|",
+"jab|v|"
+]
+},
+"force per unit area|n|force": {
+"entrada": "force|n|1",
+"motiu": "'force' és un nom: força (física).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"force|n|1",
+"force|v|2",
+"force|v|4"
+]
+},
+"release from prison|n|release": {
+"entrada": "release|n|",
+"motiu": "'release from prison' és un nom: alliberament.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"release|n|",
+"release|v|1",
+"release|v|2"
+]
+},
+"remedy at law|n|remedy": {
+"entrada": "remedy|n|",
+"motiu": "'remedy at law' és un nom: recurs legal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"remedy|n|",
+"remedy|v|"
+]
+},
+"waste in research|n|waste": {
+"entrada": "waste|n|",
+"motiu": "'waste in research' és un nom: malbaratament.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"waste|adj|",
+"waste|n|",
+"waste|v|"
+]
+},
+"return to normal|n|return": {
+"entrada": "return|n|",
+"motiu": "'return to normal' és un nom: retorn a la normalitat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"return|adj|",
+"return|n|",
+"return|v|"
+]
+},
+"shelter in place|n|shelter": {
+"entrada": "shelter|v|",
+"motiu": "'shelter in place' és verbal: confinar-se, refugiar-se al lloc.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shelter|n|",
+"shelter|v|"
+]
+},
+"smack on the bottom|n|smack": {
+"entrada": "smack|n|3",
+"motiu": "nom: cop, copet al darrere.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"smack|adv|",
+"smack|n|1",
+"smack|n|2",
+"smack|n|3",
+"smack|v|3"
+]
+},
+"table to jump|n|table": {
+"entrada": "table|n|",
+"motiu": "'table' és un nom: taula.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"table|n|",
+"table|v|"
+]
+},
+"taste for attention|n|taste": {
+"entrada": "taste|n|",
+"motiu": "'taste for' és un nom: gust, inclinació.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"taste|n|",
+"taste|v|"
+]
+},
+"term in office|n|term": {
+"entrada": "term|n|1",
+"motiu": "'term in office' és un nom: període, mandat.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"term|n|1",
+"term|v|"
+]
+},
+"relapse into crime|n|relapse": {
+"entrada": "relapse|n|",
+"motiu": "'relapse into crime' és un nom: recaiguda, reincidència.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"relapse|n|",
+"relapse|v|"
+]
+},
+"cash in hand|n|cash": {
+"entrada": "cash|n|1",
+"motiu": "'cash in hand' és un nom: diners.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cash|adv|",
+"cash|n|1",
+"cash|v|"
+]
+},
+"time to come|n|time": {
+"entrada": "time|n|",
+"motiu": "'time to come' és un nom: temps, futur.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"time|n|",
+"time|v|"
+]
+},
+"without prejudice to|prep|prejudice": {
+"entrada": "prejudice|n|",
+"motiu": "'without prejudice to' usa el nom prejudici.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"prejudice|n|",
+"prejudice|v|"
+]
+},
+"to be hard|v|hard": {
+"entrada": "hard|adj|",
+"motiu": "'to be hard' té un adjectiu com a atribut.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hard|adj|",
+"hard|adv|"
+]
+},
+"to open officially|v|open": {
+"entrada": "open|v|",
+"motiu": "'to open officially' és el verb obrir/inaugurar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"open|adj|",
+"open|n|",
+"open|v|"
+]
+},
+"to make progress|v|progress": {
+"entrada": "progress|n|1",
+"motiu": "'make progress' usa el nom progrés.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"progress|n|1",
+"progress|v|"
+]
+},
+"to give notice|v|notice": {
+"entrada": "notice|n|",
+"motiu": "'give notice': notice és un nom (avís, preavís).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"notice|n|",
+"notice|v|"
+]
+},
+"to take account|v|account": {
+"entrada": "account|n|",
+"motiu": "'take account' usa el nom compte.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"account|n|",
+"account|v|"
+]
+},
+"to get close|v|close": {
+"entrada": "close|adj|",
+"motiu": "'get close' és adjectiu: proper, a prop.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"close|adj|",
+"close|adv|",
+"close|n|1",
+"close|n|2",
+"close|v|"
+]
+},
+"to make it|v|it": {
+"entrada": "it|pron|",
+"motiu": "«make it» amb pronom it",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"it|n|",
+"it|pron|"
+]
+},
+"to be left|v|left": {
+"entrada": "left|adj|",
+"motiu": "«be left» (quedar) és participi adjectival, però el sentit d'esquerre no hi encaixa; cap entrada no és clarament la bona",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"left|adj|",
+"left|adv|",
+"left|n|"
+]
+},
+"to give birth|v|birth": {
+"entrada": "birth|n|1",
+"motiu": "'give birth': birth és un nom (naixement).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"birth|n|1",
+"birth|v|"
+]
+},
+"to do good|v|good": {
+"entrada": "good|n|",
+"motiu": "'do good' usa 'good' com a nom: el bé.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"good|adj|1",
+"good|adv|",
+"good|n|",
+"good|pl_n|"
+]
+},
+"to be real|v|real": {
+"entrada": "real|adj|",
+"motiu": "'be real' té un adjectiu com a atribut.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"real|adj|",
+"real|n|1",
+"real|n|2"
+]
+},
+"to let slip|v|slip": {
+"entrada": "slip|v|",
+"motiu": "'let slip' és verbal: deixar escapar.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"slip|n|1",
+"slip|n|2",
+"slip|n|3",
+"slip|v|"
+]
+},
+"to have words|v|words": {
+"entrada": "words|n|",
+"motiu": "'have words' significa discutir o renyar, com a 'words' = baralla.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"words|n|",
+"words|pl_n|"
+]
+},
+"to catch fire|v|fire": {
+"entrada": "fire|n|",
+"motiu": "«catch fire»: 'fire' és nom (foc).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fire|n|",
+"fire|v|"
+]
+},
+"to get it|v|it": {
+"entrada": "it|pron|",
+"motiu": "'get it' usa el pronom 'it'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"it|n|",
+"it|pron|"
+]
+},
+"to get onto|v|onto": {
+"entrada": "onto|prep|",
+"motiu": "'get onto' usa la preposició.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"onto|adj|",
+"onto|prep|"
+]
+},
+"to take hold|v|hold": {
+"entrada": "hold|n|1",
+"motiu": "'take hold': hold és un nom (agafall, presa).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hold|ij|",
+"hold|n|1",
+"hold|n|2",
+"hold|v|"
+]
+},
+"to keep company|v|company": {
+"entrada": "company|n|",
+"motiu": "'keep company': company és un nom (companyia).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"company|n|",
+"company|v|"
+]
+},
+"to give chase|v|chase": {
+"entrada": "chase|n|1",
+"motiu": "'give chase': chase és un nom (persecució).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"chase|n|1",
+"chase|v|1"
+]
+},
+"to make clean|v|clean": {
+"entrada": "clean|adj|",
+"motiu": "'make clean': clean és adjectiu, complement predicatiu (net).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"clean|adj|",
+"clean|adv|",
+"clean|n|",
+"clean|v|"
+]
+},
+"to come close|v|close": {
+"entrada": "close|adv|",
+"motiu": "'come close': close és adverbi (a prop).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"close|adj|",
+"close|adv|",
+"close|n|1",
+"close|n|2",
+"close|v|"
+]
+},
+"to get dark|v|dark": {
+"entrada": "dark|adj|",
+"motiu": "'get dark': dark és adjectiu (fosc).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dark|adj|",
+"dark|n|"
+]
+},
+"to make public|v|public": {
+"entrada": "public|adj|",
+"motiu": "'make public': public és adjectiu (públic).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"public|adj|",
+"public|n|1"
+]
+},
+"to run dry|v|dry": {
+"entrada": "dry|adj|",
+"motiu": "'run dry': dry és adjectiu predicatiu (sec).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"dry|adj|",
+"dry|v|"
+]
+},
+"to put pressure|v|pressure": {
+"entrada": "pressure|n|",
+"motiu": "'put pressure': pressure és un nom (pressió).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pressure|n|",
+"pressure|v|"
+]
+},
+"to make ready|v|ready": {
+"entrada": "ready|adj|",
+"motiu": "'make ready': ready és adjectiu (preparat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ready|adj|",
+"ready|adv|",
+"ready|v|"
+]
+},
+"to give tongue|v|tongue": {
+"entrada": "tongue|n|",
+"motiu": "'give tongue': tongue és un nom (llengua, veu).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"tongue|n|",
+"tongue|v|"
+]
+},
+"to go wrong|v|wrong": {
+"entrada": "wrong|adj|",
+"motiu": "'go wrong': wrong és adjectiu predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"wrong|adj|",
+"wrong|adv|",
+"wrong|n|"
+]
+},
+"to give way|v|way": {
+"entrada": "way|n|1",
+"motiu": "«give way» usa el nom way",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"way|adv|",
+"way|n|1"
+]
+},
+"to go bad|v|bad": {
+"entrada": "bad|adj|",
+"motiu": "'go bad': bad és adjectiu (passat, ranci).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bad|adj|",
+"bad|n|"
+]
+},
+"to make full|v|full": {
+"entrada": "full|adj|",
+"motiu": "'make full': full és adjectiu (ple).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"full|adj|",
+"full|n|",
+"full|v|",
+"full|v|2"
+]
+},
+"to become full|v|full": {
+"entrada": "full|adj|",
+"motiu": "'become full': full és adjectiu (ple).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"full|adj|",
+"full|n|",
+"full|v|",
+"full|v|2"
+]
+},
+"to fit snugly|v|fit": {
+"entrada": "fit|v|1",
+"motiu": "'fit snugly': fit és el verb (ajustar-se).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fit|adj|",
+"fit|n|3",
+"fit|v|1"
+]
+},
+"to fit tightly|v|fit": {
+"entrada": "fit|v|1",
+"motiu": "'fit tightly': fit és el verb (ajustar-se).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fit|adj|",
+"fit|n|3",
+"fit|v|1"
+]
+},
+"to take flight|v|flight": {
+"entrada": "flight|n|2",
+"motiu": "'take flight': flight com a fuga, escapada.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"flight|n|",
+"flight|n|1",
+"flight|n|2"
+]
+},
+"to be adrift|v|adrift": {
+"entrada": "adrift|adj|",
+"motiu": "'be adrift': adjectiu predicatiu després de 'be'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"adrift|adj|",
+"adrift|adv|"
+]
+},
+"to have sex|v|sex": {
+"entrada": "sex|n|1",
+"motiu": "'have sex': sex és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sex|n|1",
+"sex|v|"
+]
+},
+"to get hold|v|hold": {
+"entrada": "hold|n|1",
+"motiu": "'get hold': hold és un nom (agafall).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hold|ij|",
+"hold|n|1",
+"hold|n|2",
+"hold|v|"
+]
+},
+"to take place|v|place": {
+"entrada": "place|n|",
+"motiu": "'take place': place és un nom (lloc).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"place|n|",
+"place|v|"
+]
+},
+"to become hard|v|hard": {
+"entrada": "hard|adj|",
+"motiu": "'become hard': hard és adjectiu (dur).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hard|adj|",
+"hard|adv|"
+]
+},
+"to make clear|v|clear": {
+"entrada": "clear|adj|",
+"motiu": "«make clear»: make + adjectiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"clear|adj|",
+"clear|n|",
+"clear|v|"
+]
+},
+"to go well|v|well": {
+"entrada": "well|adv|",
+"motiu": "'go well': well és adverbi (bé).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"well|adj|",
+"well|adv|",
+"well|ij|",
+"well|n|",
+"well|v|"
+]
+},
+"to get drunk|v|drunk": {
+"entrada": "drunk|adj|",
+"motiu": "'get drunk': drunk és adjectiu (begut).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"drunk|adj|",
+"drunk|n|"
+]
+},
+"to get wind|v|wind": {
+"entrada": "wind|n|1",
+"motiu": "'get wind': wind és un nom (vent, rumor).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"wind|n|1",
+"wind|n|2",
+"wind|v|1",
+"wind|v|2"
+]
+},
+"to set free|v|free": {
+"entrada": "free|adj|",
+"motiu": "'set free': free és adjectiu (lliure) com a complement predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"free|adj|",
+"free|adv|",
+"free|v|"
+]
+},
+"to keep going|v|keep": {
+"entrada": "keep|v|",
+"motiu": "'keep going': keep és el verb (continuar, mantenir).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"keep|n|",
+"keep|v|"
+]
+},
+"to make collapse|v|collapse": {
+"entrada": "collapse|v|",
+"motiu": "'make collapse': collapse és verb en infinitiu, causatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"collapse|n|",
+"collapse|v|"
+]
+},
+"to make noise|v|noise": {
+"entrada": "noise|n|",
+"motiu": "'make noise': noise és un nom (soroll).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"noise|n|",
+"noise|v|"
+]
+},
+"to make sure|v|sure": {
+"entrada": "sure|adj|",
+"motiu": "'make sure': sure és adjectiu (segur).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sure|adj|",
+"sure|expr|"
+]
+},
+"to make tremble|v|tremble": {
+"entrada": "tremble|v|",
+"motiu": "«make tremble» causatiu amb verb",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"tremble|n|",
+"tremble|v|"
+]
+},
+"to make shudder|v|shudder": {
+"entrada": "shudder|v|",
+"motiu": "«make shudder»: shudder és verb en infinitiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shudder|n|",
+"shudder|v|"
+]
+},
+"to be wrong|v|wrong": {
+"entrada": "wrong|adj|",
+"motiu": "«be wrong» és un adjectiu predicatiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"wrong|adj|",
+"wrong|adv|",
+"wrong|n|"
+]
+},
+"to treat badly|v|treat": {
+"entrada": "treat|v|",
+"motiu": "«treat badly» és verb",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"treat|n|",
+"treat|v|"
+]
+},
+"to make narrow|v|narrow": {
+"entrada": "narrow|adj|",
+"motiu": "«make narrow»: make + adjectiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"narrow|adj|",
+"narrow|v|"
+]
+},
+"to take note|v|note": {
+"entrada": "note|n|1",
+"motiu": "«take note» usa el nom note, però l'entrada n|1 és de bitllet; cap no encaixa clarament",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"note|n|1",
+"note|v|"
+]
+},
+"to turn pale|v|pale": {
+"entrada": "pale|adj|",
+"motiu": "«turn pale»: turn + adjectiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pale|adj|",
+"pale|n|2",
+"pale|v|"
+]
+},
+"to make pass|v|pass": {
+"entrada": "pass|v|",
+"motiu": "«make pass» és causatiu amb el verb pass",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"pass|n|",
+"pass|n|2",
+"pass|v|"
+]
+},
+"to get inside|v|inside": {
+"entrada": "inside|adv|",
+"motiu": "«get inside» és adverbi de lloc",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"inside|adj|",
+"inside|adv|",
+"inside|n|",
+"inside|prep|"
+]
+},
+"to give rise|v|rise": {
+"entrada": "rise|n|1",
+"motiu": "«give rise» usa el nom rise",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"rise|n|1",
+"rise|v|"
+]
+},
+"to put right|v|right": {
+"entrada": "right|adj|",
+"motiu": "«put right»: complement adjectiu (posar correcte)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"right|adj|",
+"right|adv|",
+"right|n|",
+"right|v|"
+]
+},
+"to be upset|v|upset": {
+"entrada": "upset|adj|",
+"motiu": "«be upset»: adjectiu predicatiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"upset|adj|",
+"upset|n|",
+"upset|v|"
+]
+},
+"to take refuge|v|refuge": {
+"entrada": "refuge|n|",
+"motiu": "«take refuge» usa el nom refuge",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"refuge|n|",
+"refuge|v|"
+]
+},
+"to turn tail|v|tail": {
+"entrada": "tail|n|1",
+"motiu": "«turn tail» usa el nom tail (cua)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"tail|n|1",
+"tail|v|"
+]
+},
+"to be sitting|v|sitting": {
+"entrada": "sitting|adj|",
+"motiu": "«be sitting» és progressiu del verb sit; la forma sitting adjectival és la més propera, però dubtosa",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sitting|adj|",
+"sitting|n|"
+]
+},
+"to set fire|v|fire": {
+"entrada": "fire|n|",
+"motiu": "«set fire» usa el nom fire (foc)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fire|n|",
+"fire|v|"
+]
+},
+"to give shelter|v|shelter": {
+"entrada": "shelter|n|",
+"motiu": "«give shelter» usa el nom shelter",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shelter|n|",
+"shelter|v|"
+]
+},
+"to take shelter|v|shelter": {
+"entrada": "shelter|n|",
+"motiu": "«take shelter» usa el nom shelter",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shelter|n|",
+"shelter|v|"
+]
+},
+"to state precisely|v|state": {
+"entrada": "state|v|",
+"motiu": "«state precisely» és verb (declarar)",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"state|n|",
+"state|v|"
+]
+},
+"to be standing|v|standing": {
+"entrada": "standing|adj|",
+"motiu": "«be standing» (estar dret) és adjectival",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"standing|adj|",
+"standing|n|"
+]
+},
+"to be upright|v|upright": {
+"entrada": "upright|adj|",
+"motiu": "«be upright» és adjectiu predicatiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"upright|adj|",
+"upright|n|"
+]
+},
+"to be spicy|v|spicy": {
+"entrada": "spicy|adj|",
+"motiu": "«be spicy» adjectiu predicatiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"spicy|adj|",
+"spicy|n|"
+]
+},
+"to be sour|v|sour": {
+"entrada": "sour|adj|",
+"motiu": "«be sour» adjectiu predicatiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sour|adj|",
+"sour|n|"
+]
+},
+"to set upright|v|upright": {
+"entrada": "upright|adj|",
+"motiu": "«set upright»: complement adjectiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"upright|adj|",
+"upright|n|"
+]
+},
+"to turn brown|v|brown": {
+"entrada": "brown|adj|",
+"motiu": "«turn brown»: turn + adjectiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"brown|adj|",
+"brown|n|"
+]
+},
+"to make fun|v|fun": {
+"entrada": "fun|n|",
+"motiu": "«make fun» usa el nom fun",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fun|adj|",
+"fun|n|"
+]
+},
+"to give thanks|v|thanks": {
+"entrada": "thanks|n|",
+"motiu": "«give thanks» usa el nom thanks",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"thanks|ij|",
+"thanks|n|"
+]
+},
+"to do business|v|business": {
+"entrada": "business|n|",
+"motiu": "«do business» usa el nom business",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"business|adj|",
+"business|n|"
+]
+},
+"to give chase|expr|chase": {
+"entrada": "chase|n|1",
+"motiu": "«give chase» usa el nom chase",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"chase|n|1",
+"chase|v|1"
+]
+},
+"to be subject|v|subject": {
+"entrada": "subject|adj|",
+"motiu": "«be subject (to)» és adjectiu predicatiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"subject|adj|",
+"subject|n|",
+"subject|v|"
+]
+},
+"to be sick|v|sick": {
+"entrada": "sick|adj|",
+"motiu": "«be sick»: adjectiu predicatiu. Cap entrada adjectiva no recull exactament el sentit, però és l'única categoria correcta.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"sick|adj|",
+"sick|n|",
+"sick|v|1",
+"sick|v|2"
+]
+},
+"to do work|v|work": {
+"entrada": "work|n|",
+"motiu": "«do work» usa el nom work",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"work|adj|",
+"work|n|",
+"work|v|"
+]
+},
+"to be loose|v|loose": {
+"entrada": "loose|adj|",
+"motiu": "«be loose» (ballar) és adjectiu predicatiu",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"loose|adj|",
+"loose|v|1"
+]
+},
+"to go steady|v|steady": {
+"entrada": "steady|adj|",
+"motiu": "«go steady»: 'steady' és adjectiu (relació estable).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"steady|adj|",
+"steady|n|"
+]
+},
+"to make light|expr|light": {
+"entrada": "light|n|4",
+"motiu": "«make light of»: 'light' és adjectiu amb sentit de 'lleuger, poc important'. Entre les opcions, la més propera és adj|4 (lleuger).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"light|adj|3",
+"light|adj|4",
+"light|n|1",
+"light|n|4",
+"light|v|2",
+"light|v|5"
+]
+},
+"to take effect|expr|effect": {
+"entrada": "effect|n|",
+"motiu": "«take effect»: nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"effect|n|",
+"effect|v|"
+]
+},
+"to take fire|v|fire": {
+"entrada": "fire|n|",
+"motiu": "«take fire»: nom (foc).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fire|n|",
+"fire|v|"
+]
+},
+"to feel bad|v|bad": {
+"entrada": "bad|adj|",
+"motiu": "«feel bad»: adjectiu predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bad|adj|",
+"bad|n|"
+]
+},
+"to reveal unintentionally|v|reveal": {
+"entrada": "reveal|v|",
+"motiu": "«reveal»: verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"reveal|n|",
+"reveal|v|"
+]
+},
+"to go awry|expr|awry": {
+"entrada": "awry|adj|",
+"motiu": "«go awry»: predicatiu adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"awry|adj|",
+"awry|adv|"
+]
+},
+"to set fire|expr|fire": {
+"entrada": "fire|n|",
+"motiu": "«set fire»: nom (foc).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fire|n|",
+"fire|v|"
+]
+},
+"to set alight|v|alight": {
+"entrada": "alight|adj|",
+"motiu": "«set alight»: adjectiu (encès).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"alight|adj|",
+"alight|v|1"
+]
+},
+"to catch alight|expr|alight": {
+"entrada": "alight|adj|",
+"motiu": "«catch alight»: adjectiu (encès).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"alight|adj|",
+"alight|v|1"
+]
+},
+"to take care|v|care": {
+"entrada": "care|v|",
+"motiu": "Amb sentit 'preocupar-se' és el verb «care»; tanmateix «take care» és nom. Sentit de la traducció: preocupar-se, entrada verbal.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"care|n|",
+"care|v|"
+]
+},
+"to let alone|v|alone": {
+"entrada": "alone|adj|",
+"motiu": "«let alone»: 'alone' és predicatiu postposat a l'objecte (deixar en pau), adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"alone|adj|",
+"alone|adv|"
+]
+},
+"to run amok|v|amok": {
+"entrada": "amok|adv|",
+"motiu": "«run amok»: adverbi de manera amb verb de moviment.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"amok|adj|",
+"amok|adv|"
+]
+},
+"to go rogue|v|rogue": {
+"entrada": "rogue|adj|",
+"motiu": "«go rogue»: adjectiu predicatiu (rebel).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"rogue|adj|",
+"rogue|n|"
+]
+},
+"to make bank|v|bank": {
+"entrada": "bank|n|1",
+"motiu": "«make bank»: diners, banca; nom del sentit financer.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bank|n|1",
+"bank|n|2",
+"bank|n|4",
+"bank|v|"
+]
+},
+"to make bulletproof|v|bulletproof": {
+"entrada": "bulletproof|adj|",
+"motiu": "«make bulletproof»: adjectiu complement predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bulletproof|adj|",
+"bulletproof|v|"
+]
+},
+"to keep afloat|v|afloat": {
+"entrada": "afloat|adj|",
+"motiu": "«keep afloat»: complement predicatiu, adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"afloat|adj|",
+"afloat|adv|"
+]
+},
+"to grow attached|expr|attached": {
+"entrada": "attached|adj|",
+"motiu": "«grow attached»: adjectiu (unit, afectionat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"attached|adj|",
+"attached|n|"
+]
+},
+"to go bankrupt|expr|bankrupt": {
+"entrada": "bankrupt|adj|",
+"motiu": "«go bankrupt»: adjectiu predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bankrupt|adj|",
+"bankrupt|v|"
+]
+},
+"to go bust|expr|bust": {
+"entrada": "bust|adj|",
+"motiu": "«go bust»: adjectiu (arruïnat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"bust|adj|",
+"bust|n|1",
+"bust|n|2",
+"bust|v|"
+]
+},
+"to take action|expr|action": {
+"entrada": "action|n|",
+"motiu": "«take action»: nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"action|n|",
+"action|v|"
+]
+},
+"to have lunch|v|lunch": {
+"entrada": "lunch|n|",
+"motiu": "«have lunch»: nom objecte de 'have'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"lunch|n|",
+"lunch|v|"
+]
+},
+"to go downhill|v|downhill": {
+"entrada": "downhill|adv|",
+"motiu": "«go downhill»: adverbi de direcció amb verb de moviment.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"downhill|adj|",
+"downhill|adv|",
+"downhill|n|"
+]
+},
+"to go south|v|south": {
+"entrada": "south|adv|",
+"motiu": "«go south»: adverbi de direcció.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"south|adj|",
+"south|adv|",
+"south|n|"
+]
+},
+"to let loose|v|loose": {
+"entrada": "loose|adj|",
+"motiu": "«let loose»: 'loose' és adjectiu predicatiu (lliure); l'entrada verbal no encaixa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"loose|adj|",
+"loose|v|1"
+]
+},
+"to stare vacantly|v|stare": {
+"entrada": "stare|v|",
+"motiu": "«stare»: verb.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"stare|n|",
+"stare|v|"
+]
+},
+"to be far|v|far": {
+"entrada": "far|adv|",
+"motiu": "«be far»: 'far' hi funciona com a adverbi/predicatiu de distància (lluny).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"far|adj|",
+"far|adv|"
+]
+},
+"to be approaching|v|approaching": {
+"entrada": "approaching|adj|",
+"motiu": "«be approaching»: participi present verbal, però entre les opcions l'adjectiu és el més proper.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"approaching|adj|",
+"approaching|n|"
+]
+},
+"to be fitting|v|fitting": {
+"entrada": "fitting|adj|",
+"motiu": "«be fitting»: adjectiu (escaient).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"fitting|adj|",
+"fitting|n|"
+]
+},
+"to be appropriate|v|appropriate": {
+"entrada": "appropriate|adj|",
+"motiu": "«be appropriate»: adjectiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"appropriate|adj|",
+"appropriate|v|"
+]
+},
+"to be thin|v|thin": {
+"entrada": "thin|adj|",
+"motiu": "«be thin»: adjectiu predicatiu.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"thin|adj|",
+"thin|v|"
+]
+},
+"to take delight|v|delight": {
+"entrada": "delight|n|",
+"motiu": "«take delight»: nom (delit, plaer).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"delight|n|",
+"delight|v|"
+]
+},
+"to get ready|v|ready": {
+"entrada": "ready|v|",
+"motiu": "«get ready» vol dir 'preparar-se'; la traducció coincideix amb el verb pronominal «disposar-se».",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ready|adj|",
+"ready|adv|",
+"ready|v|"
+]
+},
+"to have just|v|just": {
+"entrada": "just|adv|",
+"motiu": "«have just» (done) és un ús adverbial: 'acabar de'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"just|adj|",
+"just|adv|"
+]
+},
+"to take course|v|course": {
+"entrada": "course|n|",
+"motiu": "«take a course» = prendre un rumb; «course» és un nom (rumb, trajectòria).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"course|n|",
+"course|v|"
+]
+},
+"to take root|v|root": {
+"entrada": "root|v|1",
+"motiu": "«take root» = arrelar-se, establir-se; coincideix amb l'etim verbal 1.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"root|n|",
+"root|n|1",
+"root|v|1",
+"root|v|2",
+"root|v|3"
+]
+},
+"to take part|v|part": {
+"entrada": "part|n|",
+"motiu": "«take part» = participar; «part» és un nom (participació).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"part|n|",
+"part|v|"
+]
+},
+"petitions and questions|n|petition": {
+"entrada": "petition|n|",
+"motiu": "'petitions' és un nom (precs).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"petition|n|",
+"petition|v|"
+]
+},
+"screaming and yelling|n|screaming": {
+"entrada": "screaming|n|",
+"motiu": "'screaming' nominal: brams, crits.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"screaming|adj|",
+"screaming|n|"
+]
+},
+"reading and writing|n|reading": {
+"entrada": "reading|n|",
+"motiu": "'reading' és un nom (lectura).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"reading|adj|",
+"reading|n|"
+]
+},
+"shock and awe|n|shock": {
+"entrada": "shock|n|1",
+"motiu": "'shock' com a xoc, commoció.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"shock|n|1",
+"shock|n|2",
+"shock|v|1"
+]
+},
+"command and control|n|command": {
+"entrada": "command|n|",
+"motiu": "'command' és un nom (comandament).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"command|n|",
+"command|v|"
+]
+},
+"might and main|n|might": {
+"entrada": "might|n|",
+"motiu": "'might' nominal: força, poder.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"might|n|",
+"might|v|"
+]
+},
+"rank and file|n|rank": {
+"entrada": "rank|n|",
+"motiu": "'rank' com a fila/graduació, nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"rank|adj|",
+"rank|n|",
+"rank|v|"
+]
+},
+"checks and balances|n|check": {
+"entrada": "check|n|1",
+"motiu": "'checks' com a control o aturada (nom), no escletxa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"check|n|",
+"check|n|1",
+"check|v|2"
+]
+},
+"ebb and flow|n|ebb": {
+"entrada": "ebb|n|",
+"motiu": "'ebb' és un nom (reflux).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"ebb|n|",
+"ebb|v|"
+]
+},
+"hustle and bustle|n|hustle": {
+"entrada": null,
+"motiu": "'hustle' aquí és nom (trasbals, activitat), però l'entrada nominal només té el sentit d'estafa.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"hustle|n|",
+"hustle|v|"
+]
+},
+"name and address|n|name": {
+"entrada": "name|n|1",
+"motiu": "'name' és un nom (nom).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"name|n|1",
+"name|v|"
+]
+},
+"armor and weapon|n|armor": {
+"entrada": "armor|n|",
+"motiu": "'armor' és un nom (armadura).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"armor|n|",
+"armor|v|"
+]
+},
+"track and field|n|track": {
+"entrada": "track|n|",
+"motiu": "'track' és un nom (pista).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"track|n|",
+"track|v|"
+]
+},
+"mast and spars|n|mast": {
+"entrada": "mast|n|1",
+"motiu": "'mast' és pal de vaixell.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"mast|n|1",
+"mast|n|2"
+]
+},
+"cease and desist|n|cease": {
+"entrada": "cease|v|",
+"motiu": "'cease' és verb dins 'cease and desist'.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"cease|n|",
+"cease|v|"
+]
+},
+"breaking and entering|n|breaking": {
+"entrada": "breaking|n|",
+"motiu": "'breaking' nominal (gerundi substantivat).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"breaking|adj|",
+"breaking|n|"
+]
+},
+"look and feel|n|look": {
+"entrada": "look|n|",
+"motiu": "'look' és nom (aparença).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"look|n|",
+"look|v|"
+]
+},
+"push and shove|n|push": {
+"entrada": "push|n|1",
+"motiu": "'push' és nom (empenta).",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"push|n|1",
+"push|v|"
+]
+},
+"rock and roll|n|rock": {
+"entrada": "rock|n|3",
+"motiu": "'rock' com a gènere musical.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"rock|adj|",
+"rock|n|1",
+"rock|n|3",
+"rock|v|2"
+]
+},
+"screaming and shouting|n|screaming": {
+"entrada": "screaming|n|",
+"motiu": "'screaming' nominal: crits.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"screaming|adj|",
+"screaming|n|"
+]
+},
+"heads or tails|n|head": {
+"entrada": "head|n|",
+"motiu": "'heads' nom: cara de la moneda.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"head|n|",
+"head|v|"
+]
+},
+"head or tail|n|head": {
+"entrada": "head|n|",
+"motiu": "'head' nom: cara de la moneda.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"head|n|",
+"head|v|"
+]
+},
+"trouble and strife|n|trouble": {
+"entrada": "trouble|n|",
+"motiu": "'trouble' és un nom.",
+"model": "claude-sonnet-5-5",
+"candidats": [
+"trouble|n|",
+"trouble|v|"
 ]
 }
 }

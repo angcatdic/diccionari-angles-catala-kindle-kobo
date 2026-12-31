@@ -124,6 +124,19 @@ def main():
     if EXCEPCIONS.exists():
         exc = json.loads(EXCEPCIONS.read_text(encoding="utf-8"))["excepcions"]
 
+    # v6 (20/12): els id_e canvien quan Softcatalà afegeix entrades, i 63 de les 74 excepcions ja no es
+    # trobaven per la clau. Ara, si la clau exacta no hi és, es busca per la frase (sent_eng|sent_cat),
+    # sempre que la traducció o l'<eng> de l'excepció siguin al mateix <e>.
+    exc_per_frase = defaultdict(list)
+    for k in exc:
+        exc_per_frase[k.split("|", 1)[1]].append(k)
+
+    def aplicable(v, grup) -> bool:
+        if isinstance(v, dict):
+            return any(b[K.ENG_TEXT] == v.get("eng") for b in grup)
+        objectius = [v] if isinstance(v, str) else v
+        return any(x[K.CAT_TEXT] in objectius for b in grup for x in b[K.CATS])
+
     per_e = defaultdict(list)
     for b in blocs:
         per_e[b[K.ID_E]].append(b)
@@ -146,6 +159,12 @@ def main():
                 continue
             total += 1
             clau = f"{id_e}|{ex[K.SENT_ENG]}|{ex[K.SENT_CAT]}"
+            if clau not in exc:
+                for k in exc_per_frase.get(f"{ex[K.SENT_ENG]}|{ex[K.SENT_CAT]}", []):
+                    if k not in exc_usades and aplicable(exc[k]["valor"], grup):
+                        clau = k
+                        tipus_n["excepcio trobada per la frase (id_e canviat)"] += 1
+                        break
 
             # 1. excepció manual
             if clau in exc:
@@ -229,6 +248,9 @@ def main():
     for t, n in tipus_n.most_common():
         c.nota(f"{t}: {n}")
     c.full("per_defecte", ["id_e", "eng_text", "traduccio", "motiu", "eng", "cat", "altres_traduccions"], per_defecte)
+    for k in exc:                                       # v6: les que no han trobat cap frase
+        if k not in exc_usades:
+            exc_no_aplicades.append({"clau": k, "valor": json.dumps(exc[k]["valor"], ensure_ascii=False)})
     c.full("excepcions_no_aplicades", ["clau", "valor"], exc_no_aplicades)
     c.full("perduts", ["id_e", "eng", "cat"], [{"id_e": a, "eng": b, "cat": d} for a, b, d in sorted(perduts)] + sense_desti)
 

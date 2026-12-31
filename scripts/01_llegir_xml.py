@@ -1,5 +1,5 @@
 """
-01_llegir_xml.py — PAS 01 de la v5: llegir els 31 XML
+01_llegir_xml.py — PAS 01 de la v6: llegir els XML (30 a la v6: adjectives-1.xml ja no hi és)
 ═══════════════════════════════════════════════════════════════════════════════
 CÒPIA EXACTA dels XML: no es corregeix ni es normalitza res. S'hi afegeixen:
   - els números: id_e (fitxer_e), id (fitxer_e_eng), cat_num

@@ -21,13 +21,15 @@ import re
 import unicodedata
 
 VERSIO_ESQUEMA = "2026-10-28.1"
-COMMIT_SOFTCATALA = "2e3ea9f"          # 18/07/2026, la base de la v5
+COMMIT_SOFTCATALA = "1fd6ef2"          # 07/12/2026, la base de la v6 (la v5: 2e3ea9f, 18/07/2026)
 
 # ─────────────────────────────────────────────────────────────────────────────
-# 1. Els 31 fitxers (taula fixa de la v4; el número entra a tots els ids)
+# 1. Els fitxers (taula fixa de la v4; el número entra a tots els ids)
+#    v6 (19/12): adjectives-1.xml ja no hi és (la seva única entrada, repayable, és a
+#    adjectives-0.xml); es treu de la taula però els altres números no canvien.
 # ─────────────────────────────────────────────────────────────────────────────
 FITXERS = {
-    1: "adjectives-0.xml", 2: "adjectives-1.xml", 3: "adjectives-to-check-3.xml",
+    1: "adjectives-0.xml", 3: "adjectives-to-check-3.xml",
     4: "adverbs.xml", 5: "affixes.xml", 6: "conjunctions.xml", 7: "determiners.xml",
     8: "expressions.xml", 9: "interjections.xml", 10: "nouns-0.xml", 11: "nouns-1.xml",
     12: "nouns-2.xml", 13: "nouns-3.xml", 14: "nouns-4.xml", 15: "nouns-common-1.xml",
@@ -92,7 +94,8 @@ RANG_GRAMMAR = {"aux": 0, "cop": 1, "tr": 2, "": 2, "ditr": 3,
 # 4. Llistes fixes
 # ─────────────────────────────────────────────────────────────────────────────
 MODALS_PURS = {"can", "could", "may", "might", "must", "must not", "shall",
-               "should", "will", "would"}           # els únics verbs sense "to"
+               "should", "will", "would",
+               "used to"}                           # els únics verbs sense "to" (used to: semimodal, v6 20/12)
 
 VERBS_LLEUGERS = {"be", "have", "get", "give", "go", "come", "keep", "make",
                   "put", "take", "do", "let", "set"}  # regla de l'amfitrió (pas 12)
@@ -180,6 +183,9 @@ class K:
     NO_LEMMA_ENG = "no_lemma_eng"
     INFLECTION_ENG = "inflection_eng"  # llista des del pas 03
     PRIORITY_ENG = "priority_eng"
+    IPA_UK = "ipa_uk"               # v6: la pronúncia britànica de Softcatalà, tal qual
+    IPA_US = "ipa_us"               # v6: la pronúncia americana de Softcatalà, tal qual
+    IPA_MANUAL = "ipa_manual"       # v6: «yes» si Softcatalà l'ha posada a mà (lead, wind…)
     CATS = "cats"                   # llista de traduccions (pas 01: les de l'<e>; pas 02: còpia a cada bloc)
     ENGS = "engs"                   # només al pas 01: els <eng> de l'<e>
     ALTRES_ATRIBUTS = "altres_atributs"   # atributs de l'XML que l'esquema no coneix (no es perd res)
@@ -249,6 +255,7 @@ class M:
     IDX = "idx"                     # la lupa: {"orth": […], "iform": […]}
     ORTH = "orth"
     IFORM = "iform"
+    PRON = "pron"                   # v6: pronúncia de la capçalera, ja simplificada: {"us": "…", "uk": "…"} o None
     CASELLA = "casella"             # al see d'un ghost: quines formes són (["passat", "participi"])
     # ── accepció (i locució) ──
     ORIGEN = "origen"               # ids dels blocs (o de les <cat>) d'on ve
@@ -295,7 +302,8 @@ ATRIBUTS_ENG = {"class": K.POS_ENG, "grammar": K.GRAMMAR_ENG, "tags": K.TAGS_ENG
                 "remark": K.REMARK_ENG, "primary": K.PRIMARY_ENG,
                 "def": K.SINONIM_ENG, "comment": K.COMMENT_ENG,
                 "variants": K.VARIANTS_ENG, "no_lemma": K.NO_LEMMA_ENG,
-                "inflection": K.INFLECTION_ENG, "priority": K.PRIORITY_ENG}
+                "inflection": K.INFLECTION_ENG, "priority": K.PRIORITY_ENG,
+                "ipa_uk": K.IPA_UK, "ipa_us": K.IPA_US, "ipa_manual": K.IPA_MANUAL}
 ATRIBUTS_CAT = {"class": K.POS_CAT, "feminine": K.FEMININE_CAT, "plural": K.PLURAL_CAT,
                 "grammar": K.GRAMMAR_CAT, "after": K.AFTER_CAT, "before": K.BEFORE_CAT,
                 "tags": K.TAGS_CAT, "remark": K.REMARK_CAT, "primary": K.PRIMARY_CAT,
@@ -323,7 +331,7 @@ DETALL_CAT = {K.POS_CAT, K.GRAMMAR_CAT, K.TAGS_CAT, K.PRIMARY_CAT, K.NO_LEMMA_CA
 ORDRE_CONCILIACIO_ENG = [
     "(<e>)", "(blocs)", "(entrades)", "(ghosts)", "(locucions)", "(accepcions)",
     "(accepcions amagades pel see: l'entrada remet sencera)",
-    K.ENG_TEXT, K.POS_ENG, "flexions (visibles)", "flexions (només lupa)", "flex_head (línia 2)", "flex_head — formes",
+    K.ENG_TEXT, K.POS_ENG, K.IPA_US, K.IPA_UK, "flexions (visibles)", "flexions (només lupa)", "flex_head (línia 2)", "flex_head — formes",
     "idx: orth (lupa)", "idx: iform (lupa)", K.INFLECTION_ENG,
     K.PLURAL_ENG, K.FEMININE_ENG, "region (capçalera)", "region (locució)", K.REGION, "register (capçalera)",
     "register (locució)", K.REGISTER, K.VARIANTS_ENG, K.VARIANT_DE, "region (variant)", "tags_eng (variant)",
@@ -331,7 +339,7 @@ ORDRE_CONCILIACIO_ENG = [
     K.DEF_ENG, K.DEF_CAT, K.SCIENTIFIC_NAME, K.AREA, K.REMARK, K.GRAMMAR_ENG, K.REMARK_ENG,
     K.COMMENT_ENG, K.SINONIM_ENG, K.TAGS_ENG, K.EXEMPLES_E, "exemples_e — frases",
     # ── no es mostren (after/before: només serveixen per fer l'usage, pas 05) ──
-    K.AFTER_ENG, K.BEFORE_ENG, K.OLDAREA, K.TYPE, K.DONE, K.SRC, K.PRIMARY_ENG, K.NO_LEMMA_ENG, K.PRIORITY_ENG, K.NOTES_INTERNES,
+    K.AFTER_ENG, K.BEFORE_ENG, K.OLDAREA, K.TYPE, K.DONE, K.SRC, K.PRIMARY_ENG, K.NO_LEMMA_ENG, K.PRIORITY_ENG, K.IPA_MANUAL, K.NOTES_INTERNES,
     K.GRAMMAR_ENG_ORIGEN, K.DERIVA_DE, K.SEE_ORIGEN, K.ETIM, K.ETIM_ORIGEN, K.FLEXIONS_NOTA,
     K.TO_INFINITIU, K.AMFITRIO, K.AMFITRIO_CLAU, K.AMFITRIO_NOTA, K.AMFITRIO_ORIGEN,
     K.ALTRES_ATRIBUTS, K.ALTRES_ATRIBUTS_E]
@@ -399,3 +407,24 @@ def clau_ordre(text: str) -> tuple:
     majuscula = 1 if t[:1].isupper() else 0
     accent = 1 if _sense_accents(t) != t else 0
     return (grup, base, majuscula, accent, t)
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Pronúncia (v6, 18/12/2026): la IPA de Softcatalà (estil Wiktionary) → estil Oxford, més senzill.
+# Provat al Kindle i al Kobo (diari 18/12): les lligadures surten amples al Kindle i els diacrítics
+# de sota sobren per a un lector de novel·les. No canvia la pronúncia, només com s'escriu.
+# ─────────────────────────────────────────────────────────────────────────────
+_IPA_CANVIS = [("ɝ", "ɜːr"), ("ɚ", "ər"), ("ɹ", "r"), ("ɫ", "l"), ("ʍ", "w"), ("ɾ", "t"), ("ɛ", "e"), ("ʰ", "")]
+
+
+def simplifica_ipa(v: str) -> str:
+    """t͡ʃæns/ [t͡ʃʰæns] → tʃæns; ˈbɝd, ˈbɚ̞d → ˈbɜːrd, ˈbərd; variants repetides, una sola vegada."""
+    if not v:
+        return ""
+    v = v.split("/")[0]                                  # treu «/ [transcripció estreta]»
+    v = v.replace("\u0361", "")                          # lligadura (t͡ʃ → tʃ)
+    v = re.sub("[\u0300-\u036f]", "", unicodedata.normalize("NFD", v))   # diacrítics combinants
+    v = unicodedata.normalize("NFC", v)
+    for a, b in _IPA_CANVIS:
+        v = v.replace(a, b)
+    return ", ".join(dict.fromkeys(x.strip() for x in v.split(",") if x.strip()))

@@ -14,7 +14,10 @@ PER A LA RESTA, en aquest ordre (decidit el 28/10 i el 31/10):
      més llarga que existeixi (to put up with → put up → put).
   2. NOMS COMPOSTOS: el tros final més llarg que ja és una entrada
      (malacca walking stick → walking stick; electronic mail address → address);
-     «X of Y» → X (place of work → place; board of trustees → board).
+     «X and Y» → X, si a cada banda hi ha una sola paraula (bread and butter → bread; brother and
+     sister → brother; 29/12). «X of Y» → X (place of work → place; board of trustees → board); des del 29/12 també amb
+     altres preposicions (party in default → party; right to vote → right), llevat que la Y porti
+     majúscula després de «from» (person from Seville → from Seville) o que hi hagi una entrada més llarga al principi.
   3. LES FRASES (frases verbals, adverbials, expressions…) — revisat el 31/10:
      la regla de la primera paraula plena no sap si una paraula fa de nom o
      d'adjectiu (under separate cover → separate), i aquí la v4 triava millor:
@@ -29,8 +32,16 @@ PER A LA RESTA, en aquest ordre (decidit el 28/10 i el 31/10):
   Afinaments de la v4 (31/10): si la paraula de la v4 és el lema d'un verb de la frase
   (caught up in → catch) → v; si fa d'adjectiu davant d'un nom (for good measure,
   on a daily basis, to turn a blind eye) → el nom que ve després.
+  LOCUCIONS DE DUES PARAULES (decidit el 24/12, aplicat el 29/12): la llista revisada pel Salvador
+  (memoria\\locucions_2_paraules_v6.xlsx) diu quines van dins d'una altra entrada: A) verb lleuger +
+  adj/nom → la 2a paraula (to be able → able); B) verb + adverbi → el verb (to treat badly → treat);
+  C) preposició + nom → el nom (at peace → peace). Columna «decisió»: buida = com diu la llista;
+  «queda» = entrada pròpia; una paraula (o «paraula|POS», p. ex. «care|n») = aquest amfitrió,
+  i la IA ja no el canvia. Si l'amfitrió no existeix, es queda.
+  Les locucions de 3+ paraules que anaven a una d'aquestes van al mateix amfitrió (to be able to →
+  able): mai una locució dins d'una altra.
   CLAU DE L'API (només si hi ha frases noves sense resposta desada):
-    $env:ANTHROPIC_API_KEY = (Get-Content C:\\dick_v4\\claude_api_key.txt -Raw).Trim()
+    $env:ANTHROPIC_API_KEY = (Get-Content C:\\ClausAI\\claude_api_key.txt -Raw).Trim()
 
 L'amfitrió és una entrada (grafia + POS + etim) que no és ella mateixa una
 locució. Si la paraula té diversos POS, es tria segons el paper a la locució
@@ -65,9 +76,14 @@ MEM_V4 = ARREL / "memoria" / "amfitrions_v4.json"
 MEM_IA = ARREL / "memoria" / "amfitrions_ia_v5.json"
 MEM_ENTRADA = ARREL / "memoria" / "amfitrio_entrada_ia_v5.json"   # 27/11: a quina ENTRADA de la paraula (POS, etim)
 MANUAL = ARREL / "memoria" / "amfitrions_manual.xlsx"   # decisions manuals: manen per sobre de tot
+DUES = ARREL / "memoria" / "locucions_2_paraules_v6.xlsx"   # 29/12: locucions de 2 paraules que van dins d'una altra
 KAIKKI = ARREL / "wiktionary" / "formes_kaikki.json"   # només els «form of»: minds → mind, pieces → piece
 MODEL = "claude-sonnet-5-5"
 POS_V4 = {"n_p": "pl_n", "np": "pl_n"}
+# 29/12: noms compostos «X prep Y» → X (com «X of Y»): party in default → party; right to vote → right
+PREP_COMPOST = {"of", "in", "on", "at", "by", "for", "with", "without", "under", "to", "from", "into", "onto",
+                "over", "after", "before", "behind", "between", "against", "within", "per", "through",
+                "across", "around", "about", "upon", "like", "off", "out"}
 
 PARTICULES = {"up", "down", "in", "out", "on", "off", "over", "away", "back", "through", "about", "around",
               "round", "along", "across", "by", "into", "onto", "upon", "with", "for", "to", "at", "from",
@@ -278,17 +294,38 @@ def main():
             if not res:
                 res, com = busca(ms[0], ["v"]), "frasal (altre POS)"
         elif pos in ("n", "pl_n"):                                                 # 2. nom compost
-            if "of" in [m.lower() for m in ms[1:-1]]:
-                cap = ms[:[m.lower() for m in ms].index("of")]
-                for k in range(len(cap), 0, -1):
-                    r = busca(" ".join(cap[-k:]), ["n"])
-                    if r:
-                        res, com = r, "«X of Y» → X"
+            baixes_ = [m.lower() for m in ms]
+            # 29/12: «X and Y» → X (bread and butter → bread; brother and sister → brother; the whole kit and
+            # caboodle → kit). Només si a cada banda hi ha una sola paraula; «garlic and parsley paste» → paste.
+            nucli_and = ms[2:] if baixes_[:2] == ["the", "whole"] else ms[1:] if baixes_[0] == "the" else ms
+            if len(nucli_and) == 3 and nucli_and[1].lower() in ("and", "or", "&"):
+                x_ = nucli_and[0].strip(",")
+                for t_ in [x_] + lemes_noms(x_):
+                    r = busca(t_, ["n", "pl_n"])
+                    if r and r[1] in ("n", "pl_n"):
+                        res, com = r, "«X and Y» → X"
                         break
+            i_p = None if res else next((i for i in range(1, len(ms) - 1) if baixes_[i] in PREP_COMPOST), None)
+            if i_p is not None and not (baixes_[i_p] == "from" and ms[i_p + 1][:1].isupper()):   # person from Seville → el gentilici
+                for j in range(len(ms) - 1, i_p + 1, -1):             # «leave of absence without pay» → leave of absence
+                    r = busca(" ".join(ms[:j]), ["n", "pl_n"])
+                    if r and r[1] in ("n", "pl_n"):
+                        res, com = r, "«X prep Y» → l'entrada més llarga del principi"
+                        break
+                cap = ms[:i_p]
+                trossos = [" ".join(cap[-k:]) for k in range(len(cap), 0, -1)] + cap[::-1]   # child born out of wedlock → child
+                for t_ in trossos:
+                    if res:
+                        break
+                    r = busca(t_, ["n", "pl_n"])
+                    if r and r[1] in ("n", "pl_n"):
+                        res, com = r, "«X of Y» → X" if baixes_[i_p] == "of" else "«X prep Y» → X"
             if not res:
                 for k in range(len(ms) - 1, 0, -1):
+                    if k == 1 and (ms[-1].lower() in GRAMATICALS or ms[-1].lower() in PREP_COMPOST):   # 31/12: mai una paraula gramatical
+                        continue                                       # (odd man out ≠ out; runnel… through ≠ through)
                     r = busca(" ".join(ms[-k:]), ["n", "pl_n"])
-                    if r:
+                    if r and r[1] not in ("prep", "det", "pron", "conj", "art"):
                         res, com = r, "tros final més llarg"
                         break
         else:                                                                      # 3. frases
@@ -371,7 +408,7 @@ def main():
     if falten and "--sense-ia" not in sys.argv:
         if not clau_api:
             sys.exit("No trobo la clau. Escriu primer:\n"
-                     "  $env:ANTHROPIC_API_KEY = (Get-Content C:\\dick_v4\\claude_api_key.txt -Raw).Trim()\n"
+                     "  $env:ANTHROPIC_API_KEY = (Get-Content C:\\ClausAI\\claude_api_key.txt -Raw).Trim()\n"
                      "(o executa amb --sense-ia)")
         for i in range(0, len(falten), 12):
             tros, text, per_id = falten[i:i + 12], [], {}
@@ -409,6 +446,70 @@ def main():
             files.append({**fila, "origen": "residual", "amfitrio": "",
                           "nota": (r or {}).get("motiu", "sense resposta de la IA"), "v4": v4_txt})
 
+    # ── locucions de dues paraules (29/12) — abans de triar l'entrada (POS i etim) amb la IA ──
+    dues, n_dues = {}, Counter()
+    if DUES.exists():
+        import openpyxl
+        for fila in list(openpyxl.load_workbook(DUES, read_only=True).worksheets[0].iter_rows(values_only=True))[1:]:
+            if fila and fila[2]:
+                dues[str(fila[2]).strip()] = (str(fila[0]).strip(), str(fila[3] or "").strip(),
+                                              str(fila[5] or "").strip())
+    PREFS_GRUP = {"A": ["adj", "n"], "B": ["v"], "C": ["n", "pl_n"]}
+    files2, vistes2 = [], set()
+    for b in blocs:
+        if n_mots(b) != 2 or b[K.ENG_TEXT] not in dues:
+            continue
+        text, pos = b[K.ENG_TEXT], b[K.POS_ENG]
+        vistes2.add(text)
+        grup, amf, dec = dues[text]
+        fila = {"id": b[K.ID], "locucio": text, "POS": pos, "grup": grup}
+        motiu_mai = ("numeral o nom propi" if pos in MAI else "destí d'un see" if b[K.ID] in destins
+                     else "té see (forma curta)" if b[K.SEE] else "variant" if b[K.VARIANT_DE] else "")
+        if motiu_mai or dec.lower() == "queda":
+            n_dues["queda (decisió)" if not motiu_mai else f"queda ({motiu_mai})"] += 1
+            files2.append({**fila, "resultat": "queda", "amfitrio": "", "nota": motiu_mai or "decisió manual"})
+            continue
+        paraula, _, pos_dec = (dec or amf).partition("|")       # decisió «care|n»: paraula i POS
+        paraula, pos_dec = paraula.strip(), pos_dec.strip()
+        primer = mots_de(nucli(text, verbal(b)))[0]
+        prefs = [pos_dec] if pos_dec else ["v"] if paraula.lower() == primer.lower() else PREFS_GRUP.get(grup, [])
+        r = busca(paraula, prefs)
+        if r and pos_dec and r[1] != pos_dec:
+            r = None
+        if not r or r[0][K.ID] == b[K.ID]:
+            n_dues["queda (no hi ha l'amfitrió)"] += 1
+            files2.append({**fila, "resultat": "queda", "amfitrio": paraula, "nota": "l'amfitrió no existeix"})
+            continue
+        h, hpos, nota = r
+        b[K.AMFITRIO] = h[K.ID]
+        b[K.AMFITRIO_CLAU] = f"{nucli(h[K.ENG_TEXT], verbal(h))}|{hpos}|{h[K.ETIM] or ''}"
+        b[K.AMFITRIO_ORIGEN] = "dues paraules" + (" (manual)" if dec else "")
+        b[K.AMFITRIO_NOTA] = nota
+        n_dues["dins d'una altra entrada" + (" (decisió manual)" if dec else "")] += 1
+        files2.append({**fila, "resultat": "dins", "amfitrio": f"{b[K.AMFITRIO_CLAU]}", "nota": nota})
+    # mai una locució dins d'una altra: les que anaven a una locució que ara té amfitrió, van al seu amfitrió
+    per_bloc = {b[K.ID]: b for b in blocs}
+    redirigides = []
+    for b in blocs:
+        h = per_bloc.get(b[K.AMFITRIO]) if b[K.AMFITRIO] else None
+        if h is not None and h[K.AMFITRIO]:
+            redirigides.append({"id": b[K.ID], "locucio": b[K.ENG_TEXT], "POS": b[K.POS_ENG],
+                                "abans": b[K.AMFITRIO_CLAU], "ara": h[K.AMFITRIO_CLAU]})
+            b[K.AMFITRIO], b[K.AMFITRIO_CLAU] = h[K.AMFITRIO], h[K.AMFITRIO_CLAU]
+            b[K.AMFITRIO_NOTA] = (b[K.AMFITRIO_NOTA] + "; " if b[K.AMFITRIO_NOTA] else "") + \
+                f"abans dins de {redirigides[-1]['abans']}, que ara és una locució"
+    c.resum("locucions de 2 paraules de la llista (memoria\\locucions_2_paraules_v6.xlsx)", len(dues),
+            len(vistes2), "les que falten ja no hi són (full 'dues_no_trobades')")
+    for k, v in sorted(n_dues.items()):
+        c.resum(f"   {k}", None, v)
+    c.resum("locucions que anaven a una locució i ara van al seu amfitrió", None, len(redirigides), "full 'redirigides'")
+    c.full("dues_paraules", ["id", "locucio", "POS", "grup", "resultat", "amfitrio", "nota"], files2)
+    c.full("dues_no_trobades", ["locucio", "grup", "amfitrio", "decisio"],
+           [{"locucio": t, "grup": g, "amfitrio": a, "decisio": d} for t, (g, a, d) in dues.items() if t not in vistes2])
+    c.full("redirigides", ["id", "locucio", "POS", "abans", "ara"], redirigides)
+    print(f"Locucions de 2 paraules: " + " · ".join(f"{k}: {v}" for k, v in sorted(n_dues.items()))
+          + f" · redirigides: {len(redirigides)}")
+
     # ── 27/11: A QUINA ENTRADA DE LA PARAULA (POS i etim) ──────────────────────────────────────────
     # La paraula amfitriona no es toca. Si té més d'una entrada (clean n / v / adj / adv; bank¹ / bank²),
     # la IA diu a quina va, segons el paper de la paraula DINS la locució. Les decisions manuals manen.
@@ -427,7 +528,7 @@ def main():
     mem_e = json.loads(MEM_ENTRADA.read_text(encoding="utf-8")) if MEM_ENTRADA.exists() else {"respostes": {}}
     dubtoses = []
     for b in blocs:
-        if not b[K.AMFITRIO] or b[K.AMFITRIO_ORIGEN] == "manual":
+        if not b[K.AMFITRIO] or b[K.AMFITRIO_ORIGEN] in ("manual", "dues paraules (manual)"):   # la IA no canvia les decisions
             continue
         g = b[K.AMFITRIO_CLAU].rsplit("|", 2)[0]
         ops = opcions(g)
@@ -442,7 +543,7 @@ def main():
     if falten_e and "--sense-ia" not in sys.argv:
         if not clau_api:
             sys.exit("No trobo la clau (per a l'entrada de les locucions). Escriu primer:\n"
-                     "  $env:ANTHROPIC_API_KEY = (Get-Content C:\\dick_v4\\claude_api_key.txt -Raw).Trim()\n"
+                     "  $env:ANTHROPIC_API_KEY = (Get-Content C:\\ClausAI\\claude_api_key.txt -Raw).Trim()\n"
                      "(o executa amb --sense-ia)")
         N = 40
         for i in range(0, len(falten_e), N):
@@ -466,8 +567,8 @@ def main():
     canvis_e, n_ok_e = [], 0
     for b, g, ops in dubtoses:
         r = mem_e["respostes"].get(clau_e(b, g))
-        if not r or not r.get("entrada"):
-            continue
+        if not r or not r.get("entrada") or r["entrada"] not in ops:
+            continue                                    # v6: una resposta vella amb una entrada que ja no hi és
         n_ok_e += 1
         if r["entrada"] == b[K.AMFITRIO_CLAU]:
             continue
@@ -496,7 +597,7 @@ def main():
     ids = {b[K.ID] for b in blocs}
     c.resum("amfitrions que no existeixen", 0, sum(1 for b in blocs if b[K.AMFITRIO] and b[K.AMFITRIO] not in ids))
     c.resum("amfitrions que són ells mateixos locucions absorbides", 0,
-            sum(1 for b in blocs if b[K.AMFITRIO] and any(x[K.ID] == b[K.AMFITRIO] and x[K.AMFITRIO] for x in blocs[:0])))
+            sum(1 for b in blocs if b[K.AMFITRIO] and per_bloc.get(b[K.AMFITRIO], {}).get(K.AMFITRIO)))
     # conciliació: una columna per origen de l'amfitrió (el pas només hi afegeix les claus amfitrio_*)
     final = foto(blocs)
     per_o = defaultdict(list)

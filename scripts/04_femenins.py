@@ -4,7 +4,8 @@
 FEMENÍ ANGLÈS (feminine_eng, llista des del pas 03)
   - El bloc original CONSERVA el número (és el masculí).
   - Per a cada forma femenina, un bloc nou: id + f1, f2… (15_2221_2f1), còpia
-    de l'original amb el text femení i `deriva_de` = id de l'original.
+    de l'original amb el text femení i `deriva_de` = id de l'original. Sense la
+    pronúncia (ipa_uk, ipa_us), que és la del masculí (29/12: sisters ≠ /ˈbrʌðərz/).
   - Repartiment de les traduccions:
         amb forma femenina (aviador / aviadora) → masculí: aviador
                                                  femení: aviadora (POS m→f, mp→fp)
@@ -17,6 +18,10 @@ REGLA "NOMÉS ÉS FEMENÍ / MASCULÍ" (el 1b de la v4)
   - Si un bloc porta un comment que diu que el terme només és femení (o
     masculí), les traduccions de l'altre gènere que tenen parella es canvien
     per la parella. Les invariables (pendó) es queden.
+PARELLES DE SEXE BARREJAT (cas 37, 29/12): si la paraula anglesa és «masculí and femení»
+  (brother and sister, husband and wife, son and daughter…, en qualsevol ordre), és sempre un
+  grup mixt: en català va en masculí plural i no se li posa el femení (germans, no germanes).
+  El femení de la <cat> és bo per a les altres <eng> del grup (brothers/sisters, siblings).
 PLURAL ANGLÈS (plural_eng)
   - Va a `flexions.plural` (origen "xml"). NO crea cap bloc. Els blocs femenins
     no hereten el plural.
@@ -51,6 +56,18 @@ RE_NOMES_FEM = re.compile(r"nom[eé]s?\s+(?:es|és)?\s*femen[ií]", re.I)
 RE_NOMES_MASC = re.compile(r"nom[eé]s?\s+(?:es|és)?\s*mascul[ií]", re.I)
 A_FEMENI = {"m": "f", "mp": "fp"}
 A_MASCULI = {"f": "m", "fp": "mp"}
+_PARELLES = [("brother", "sister"), ("husband", "wife"), ("son", "daughter"), ("boy", "girl"), ("man", "woman"),
+             ("men", "women"), ("king", "queen"), ("father", "mother"), ("uncle", "aunt"), ("nephew", "niece"),
+             ("grandfather", "grandmother"), ("grandson", "granddaughter"), ("mr", "mrs"), ("sir", "madam"),
+             ("lord", "lady"), ("gentleman", "lady"), ("gentlemen", "ladies"), ("prince", "princess"),
+             ("brothers", "sisters"), ("sons", "daughters"), ("boys", "girls"), ("bride", "groom"),
+             ("mr.", "mrs."), ("dad", "mum"), ("dad", "mom")]
+PARELLES_MIXTES = {f"{a} and {b}" for x, y in _PARELLES for a, b in ((x, y), (y, x))}
+
+
+def parella_mixta(text: str) -> bool:
+    """brother and sister, husband and wife… (cas 37): grup de dos sexes."""
+    return text.lower().strip() in PARELLES_MIXTES
 
 
 def text_cats(cats):
@@ -126,7 +143,7 @@ def main():
         c.despres(t, tocats)
 
     n_formes_fem = sum(len(b[K.FEMININE_ENG]) for b in blocs)
-    sortida, nous_fem, dubtoses, regla, plurals = [], [], [], [], []
+    sortida, nous_fem, dubtoses, regla, plurals, mixtes = [], [], [], [], [], []
     for b in blocs:
         b.setdefault(K.DERIVA_DE, "")
         b.setdefault(K.FLEXIONS, {})
@@ -137,6 +154,14 @@ def main():
                                        for p in b[K.PLURAL_ENG]]
             plurals.append({"id": b[K.ID], "eng_text": b[K.ENG_TEXT], "plurals": " | ".join(b[K.PLURAL_ENG])})
             b[K.PLURAL_ENG] = []        # 19/11: reclassificat (ara és a flexions); la informació, en un sol lloc
+            c.despres(t, [b])
+
+        if parella_mixta(b[K.ENG_TEXT]) and any(x[K.FEMININE_CAT] for x in b[K.CATS]):   # cas 37
+            t = c.abans("parella de sexes: sense femení", [b])
+            mixtes.append({"id": b[K.ID], "eng_text": b[K.ENG_TEXT], "abans": text_cats(b[K.CATS]) + " · fem: "
+                           + "; ".join(f for x in b[K.CATS] for f in x[K.FEMININE_CAT])})
+            for x in b[K.CATS]:
+                x[K.FEMININE_CAT] = []
             c.despres(t, [b])
 
         formes = b[K.FEMININE_ENG]
@@ -158,6 +183,7 @@ def main():
             f[K.FEMININE_ENG] = []
             f[K.PLURAL_ENG] = []
             f[K.FLEXIONS] = {}
+            f[K.IPA_UK] = f[K.IPA_US] = f[K.IPA_MANUAL] = ""   # 29/12: la pronúncia és la del masculí (sisters ≠ brothers)
             f[K.CATS] = cats_femeni(original_cats, dubtoses if n == 1 else [], {**info, "femeni": forma})
             renumerar(f[K.CATS], f[K.ID])
             femenins.append(f)
@@ -183,17 +209,20 @@ def main():
     c.resum("blocs amb plural anglès → flexions.plural", None, len(plurals))
     c.resum("traduccions masculines sense parella copiades al femení (dubtoses)", None, len(dubtoses))
     c.resum("blocs amb la regla 'només és femení/masculí'", None, len(regla))
+    c.resum("parelles de sexe barrejat sense femení (cas 37)", None, len(mixtes), "full 'parelles_mixtes'")
     c.final(sortida)
     c.full("femenins", ["id", "deriva_de", "masculi", "femeni", "traduccions_masc", "traduccions_fem"], nous_fem)
     c.full("dubtoses", ["id", "eng_text", "femeni", "traduccio", "POS_cat"], dubtoses)
     c.full("nomes_un_genere", ["id", "eng_text", "regla", "comment", "abans", "despres"], regla)
     c.full("plurals", ["id", "eng_text", "plurals"], plurals)
+    c.full("parelles_mixtes", ["id", "eng_text", "abans"], mixtes)
 
     with open(SORTIDA, "w", encoding="utf-8") as f:
         json.dump(sortida, f, ensure_ascii=False, separators=(",", ":"))
     ruta_c = c.desa()
     print(f"{len(blocs)} blocs + {len(nous_fem)} femenins = {len(sortida)} → {SORTIDA}")
-    print(f"  plurals a flexions: {len(plurals)} · dubtoses: {len(dubtoses)} · 'només un gènere': {len(regla)}")
+    print(f"  plurals a flexions: {len(plurals)} · dubtoses: {len(dubtoses)} · 'només un gènere': {len(regla)}"
+          f" · parelles mixtes sense femení: {len(mixtes)}")
     print(f"Control: {ruta_c}  ·  {'TOT QUADRA' if c.tot_quadra() else 'HI HA DIFERÈNCIES: mira el full resum'}")
 
 

@@ -488,21 +488,21 @@
 },
 "shared|adj|col·lectiu ; comunitari ; conjunt|base:share": {
 "etim": "1",
-"motiu": "compartit en comú, de share com a porció/participació",
+"motiu": "col·lectiu, comunitari: que es comparteix, de share (participació)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_679_1"
+"id_v5": "1_785_1"
 },
 "shared|adj|compartit|base:share": {
 "etim": "1",
-"motiu": "compartit: share com a participació",
+"motiu": "compartit: de share (participació)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_680_1"
+"id_v5": "1_786_1"
 },
 "shared|adj|mitger|base:share": {
 "etim": "1",
-"motiu": "mitger (compartit a mitges), de share com a part",
+"motiu": "mitger: que es comparteix a mitges, de share (participació)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_681_1"
+"id_v5": "1_787_1"
 },
 "hissing|adj|xiuxiuejant|base:his": {
 "etim": null,
@@ -667,10 +667,10 @@
 "id_v5": "1_888_1"
 },
 "looming|adj|amenaçador|base:loom": {
-"etim": "3",
-"motiu": "looming: aparença indistinta que s'albira, amenaça que s'acosta; ve de loom (aparèixer)",
+"etim": null,
+"motiu": "looming ve del verb loom (aparèixer vagament), no clarament dels etims llistats",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_893_1"
+"id_v5": "1_999_1"
 },
 "looming|adj|amenaçador ; sinistre|base:loom": {
 "etim": "3",
@@ -679,10 +679,10 @@
 "id_v5": "1_894_1"
 },
 "looming|adj|imminent|base:loom": {
-"etim": "3",
-"motiu": "imminent: cosa que s'albira i s'acosta",
+"etim": null,
+"motiu": "loom verb 'aparèixer amenaçant'; no és el teler ni l'ocell",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_895_1"
+"id_v5": "1_1000_1"
 },
 "looming|adj|imponent|base:loom": {
 "etim": "3",
@@ -691,10 +691,10 @@
 "id_v5": "1_896_1"
 },
 "looming|adj|suspès|base:loom": {
-"etim": "3",
-"motiu": "suspès: cosa que plana de manera indefinida, del verb loom (aparèixer)",
+"etim": null,
+"motiu": "no segur",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_897_1"
+"id_v5": "1_1002_1"
 },
 "looming|adj|atabalador ; intrús|base:loom": {
 "etim": "3",
@@ -710,9 +710,9 @@
 },
 "leery|adj|recelós|base:leer": {
 "etim": null,
-"motiu": "origen dubtós; potser de leer (mirar de reüll)",
+"motiu": "incert",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_3666_1"
+"id_v5": "1_3770_1"
 },
 "fishy|adj|dubtós ; estrany ; qüestionable ; sospitós|base:fish": {
 "etim": "1",
@@ -722,9 +722,9 @@
 },
 "fishy|adj|que fa pudor de socarrim ; tèrbol|base:fish": {
 "etim": "1",
-"motiu": "olor de peix",
+"motiu": "que fa olor de peix, de fish animal",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_5941_1"
+"id_v5": "1_6023_1"
 },
 "recognized|adj|acceptat ; admès ; reconegut|base:recognize": {
 "etim": "1",
@@ -740,9 +740,9 @@
 },
 "unlikely|adj|poc prometedor|base:unlike": {
 "etim": null,
-"motiu": "unlikely és un adjectiu amb prefix un- + likely; no ve del substantiu unlike",
+"motiu": "unlikely ve de un- + likely, no del substantiu unlike",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_1019_2"
+"id_v5": "1_1128_2"
 },
 "unlikely|adj|desenraonat ; sense fonament|base:unlike": {
 "etim": null,
@@ -752,45 +752,45 @@
 },
 "unlikely|adj|difícilment|base:unlike": {
 "etim": null,
-"motiu": "unlikely no ve de unlike nom",
+"motiu": "unlikely ve de un- + likely, no del substantiu unlike",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_1801_1"
+"id_v5": "1_1908_1"
 },
 "unlikely|adj|exagerat|base:unlike": {
 "etim": null,
-"motiu": "unlikely no ve de unlike nom",
+"motiu": "unlikely ve de un- + likely, no del substantiu unlike",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_1802_1"
+"id_v5": "1_1909_1"
 },
 "unlikely|adj|improbable ; poc probable|base:unlike": {
 "etim": null,
-"motiu": "unlikely = un- + likely",
+"motiu": "unlikely ve de un- + likely, no del substantiu unlike",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_1804_1"
+"id_v5": "1_1911_1"
 },
 "unlikely|adj|inconcebible ; insospitat|base:unlike": {
 "etim": null,
-"motiu": "unlikely = un- + likely",
+"motiu": "unlikely ve de un- + likely, no del substantiu unlike",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_1805_1"
+"id_v5": "1_1912_1"
 },
 "unlikely|adj|estrafolari ; estrany ; insòlit|base:unlike": {
 "etim": null,
-"motiu": "unlikely = un- + likely",
+"motiu": "unlikely ve de un- + likely, no del substantiu unlike",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_1806_1"
+"id_v5": "1_1913_1"
 },
 "unlikely|adj|improbable|base:unlike": {
 "etim": null,
-"motiu": "unlikely = un- + likely",
+"motiu": "unlikely ve de un- + likely, no del substantiu unlike",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_11202_2"
+"id_v5": "1_11270_2"
 },
 "unlikely|adj|improbable ; insegur|base:unlike": {
 "etim": null,
-"motiu": "unlikely = un- + likely",
+"motiu": "unlikely ve de un- + likely, no del substantiu unlike",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_11203_2"
+"id_v5": "1_11271_2"
 },
 "engraved|adj|gravat|base:engrave": {
 "etim": "1",
@@ -1645,22 +1645,22 @@
 "id_v5": "1_2863_1"
 },
 "beloved|adj|benvolgut ; entranyable|base:belove": {
-"etim": null,
-"motiu": "beloved ve de be- + love, no de belove",
+"etim": "2",
+"motiu": "participi de belove, 'estimar'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_9922_1"
+"id_v5": "1_9998_1"
 },
 "beloved|adj|amat ; estimat|base:belove": {
-"etim": null,
-"motiu": "beloved ve de be- + love, no de belove",
+"etim": "2",
+"motiu": "participi de belove, 'estimar'",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_363_1"
+"id_v5": "3_361_1"
 },
 "beloved|adj|entranyable|base:belove": {
-"etim": null,
-"motiu": "beloved ve de be- + love, no de belove",
+"etim": "2",
+"motiu": "participi de belove, 'estimar'",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_364_1"
+"id_v5": "3_362_1"
 },
 "boxy|adj|quadrat|base:box": {
 "etim": "1",
@@ -1694,27 +1694,27 @@
 },
 "sunny|adj|agradable ; alegre ; jovial|base:sun": {
 "etim": "1",
-"motiu": "sunny: alegre, de sun (sol), sentit figurat",
+"motiu": "alegre, lluminós com el sol",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_2899_3"
+"id_v5": "1_3001_3"
 },
 "sunny|adj|assolellat ; solell|base:sun": {
 "etim": "1",
-"motiu": "assolellat, de sun (sol)",
+"motiu": "sunny: amb llum del sol",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_3233_1"
+"id_v5": "1_2998_1"
 },
 "sunny|adj|optimista|base:sun": {
 "etim": "1",
-"motiu": "optimista, de sun (sol) figurat",
+"motiu": "optimista, figuradament lluminós",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_3234_1"
+"id_v5": "1_3330_1"
 },
 "sunny|adj|solà|base:sun": {
 "etim": "1",
-"motiu": "solà, de sun (sol)",
+"motiu": "solà, lloc exposat al sol",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_3235_1"
+"id_v5": "1_2999_1"
 },
 "coming|adj|pròxim ; que ve ; vinent|base:come": {
 "etim": null,
@@ -1946,9 +1946,9 @@
 },
 "succeeding|adj|futur ; següent ; successiu|base:succeed": {
 "etim": "1",
-"motiu": "succeeding: seguir en seqüència o temps",
+"motiu": "succeeding: posterior, de succeed (seguir)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_2995_3"
+"id_v5": "1_13052_3"
 },
 "succeeding|adj|següent ; subsegüent|base:succeed": {
 "etim": "1",
@@ -2954,27 +2954,27 @@
 },
 "boring|adj|anodí ; insuls ; sense interès|base:bore": {
 "etim": "1",
-"motiu": "que avorreix, de bore (tabarra)",
+"motiu": "boring ve de bore 'avorrir' (tabarra)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_4270_1"
+"id_v5": "1_4368_1"
 },
 "boring|adj|monòton|base:bore": {
 "etim": "1",
-"motiu": "que avorreix",
+"motiu": "boring de bore 'avorrir'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_4271_1"
+"id_v5": "1_4369_1"
 },
 "boring|adj|avorrit ; carregós ; gris ; monòton ; pesat ; tediós|base:bore": {
 "etim": "1",
-"motiu": "que avorreix",
+"motiu": "que avorreix, de bore 'tabarra'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_7136_1"
+"id_v5": "1_7212_1"
 },
 "boring|adj|avorrit ; carregós ; feixuc ; tediós|base:bore": {
 "etim": "1",
-"motiu": "que avorreix",
+"motiu": "que avorreix, de bore 'tabarra'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_7138_2"
+"id_v5": "1_7214_2"
 },
 "boring|adj|embafador|base:bore": {
 "etim": "1",
@@ -2986,19 +2986,19 @@
 "etim": "1",
 "motiu": "que avorreix",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_9109_1"
+"id_v5": "1_9185_1"
 },
 "boring|adj|ensopit|base:bore": {
 "etim": "1",
 "motiu": "que avorreix",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_9110_1"
+"id_v5": "1_9186_1"
 },
 "boring|adj|pesat|base:bore": {
 "etim": "1",
 "motiu": "que avorreix",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_9111_1"
+"id_v5": "1_9187_1"
 },
 "boundless|adj|fèrtil ; ric|base:bound": {
 "etim": null,
@@ -3025,10 +3025,10 @@
 "id_v5": "1_4291_1"
 },
 "brackish|adj|salabrós|base:brack": {
-"etim": "1",
-"motiu": "salabrós, d'aigua salada",
+"etim": null,
+"motiu": "brackish ve del neerlandès brak, no de l'anglès brack; no és segur",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_10367_2"
+"id_v5": "1_13070_1"
 },
 "braided|adj|rivetejat|base:braid": {
 "etim": "1",
@@ -4022,21 +4022,21 @@
 },
 "foolish|adj|arrauxat|base:fool": {
 "etim": "1",
-"motiu": "Foolish de fool (beneit)",
+"motiu": "foolish deriva de fool, la persona neciaa",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6014_1"
+"id_v5": "1_6096_1"
 },
 "foolish|adj|eixelebrat|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6015_1"
+"id_v5": "1_6097_1"
 },
 "foolish|adj|imprevisor|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6016_1"
+"id_v5": "1_6098_1"
 },
 "foolish|adj|ineficaç ; infructuós ; intranscendent ; inútil ; no servir de res ; ociós ; superflu ; va|base:fool": {
 "etim": "1",
@@ -4046,81 +4046,81 @@
 },
 "foolish|adj|incapaç ; inepte ; inútil ; no servir de res|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6018_1"
+"id_v5": "1_6100_1"
 },
 "foolish|adj|desassenyat ; insensat ; mancat de seny|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6019_1"
+"id_v5": "1_6101_1"
 },
 "foolish|adj|frívol ; poc formal ; poc seriós ; va|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6020_1"
+"id_v5": "1_6102_1"
 },
 "foolish|adj|poca-solta|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6021_1"
+"id_v5": "1_6103_1"
 },
 "foolish|adj|absurd ; ridícul|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6022_1"
+"id_v5": "1_6104_1"
 },
 "foolish|adj|babau ; beneit ; beneitó ; liró ; neci ; tòfol ; ximple ; ximplet|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_8863_2"
+"id_v5": "1_8941_2"
 },
 "foolish|adj|desgavellat|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_11735_3"
+"id_v5": "1_11798_3"
 },
 "foolish|adj|estúpid ; idiota ; ximple|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
 "id_v5": "3_181_4"
 },
 "foolish|adj|desassenyat ; insensat|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_1657_1"
+"id_v5": "3_1631_1"
 },
 "foolish|adj|estúpid ; idiota ; mancat de seny ; ximple|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_1658_1"
+"id_v5": "3_1632_1"
 },
 "foolish|adj|ruc|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_1659_1"
+"id_v5": "3_1633_1"
 },
 "foolish|adj|ximple|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_1660_1"
+"id_v5": "3_1634_1"
 },
 "foolish|adj|babau ; beneit ; burro ; cretí ; curt ; curt de gambals ; encantat ; estúpid ; idiota ; imbècil ; llanut ; neci ; nici ; poca-solta ; potiner ; ruc ; tanoca ; totxo ; ximple ; ximplet|base:fool": {
 "etim": "1",
-"motiu": "De fool (beneit)",
+"motiu": "deriva de fool (neci)",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_3686_3"
+"id_v5": "3_3640_3"
 },
 "pointless|adj|ineficaç ; infructuós ; intranscendent ; inútil ; no servir de res ; ociós ; superflu ; va|base:point": {
 "etim": null,
@@ -5012,27 +5012,27 @@
 },
 "lawful|adj|ajustat a la llei ; legal|base:law": {
 "etim": "1",
-"motiu": "lawful: conforme a la llei",
+"motiu": "lawful: conforme a la llei (law, llei)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6694_1"
+"id_v5": "1_6773_1"
 },
 "lawful|adj|irreprensible ; irreprotxable|base:law": {
 "etim": "1",
-"motiu": "lawful: conforme a la llei, irreprotxable",
+"motiu": "lawful: relatiu a la llei (law, llei)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6695_1"
+"id_v5": "1_6774_1"
 },
 "lawful|adj|legítim ; lícit|base:law": {
 "etim": "1",
-"motiu": "lawful: legítim, conforme a la llei",
+"motiu": "lawful: conforme a la llei (law, llei)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6696_1"
+"id_v5": "1_6775_1"
 },
 "lawful|adj|lícit|base:law": {
 "etim": "1",
-"motiu": "lawful: lícit segons la llei",
+"motiu": "lawful: conforme a la llei (law, llei)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6697_1"
+"id_v5": "1_6776_1"
 },
 "lawful|adj|legítim ; veritable|base:law": {
 "etim": "1",
@@ -5042,51 +5042,51 @@
 },
 "lazy|adj|dropo ; gallof ; malfaener ; malfeiner|base:laze": {
 "etim": null,
-"motiu": "lazy no ve realment de laze (que n'és una formació posterior)",
+"motiu": "lazy no deriva clarament de laze (és al revés)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_6700_1"
+"id_v5": "1_6779_1"
 },
 "lazy|adj|cançoner|base:laze": {
 "etim": null,
-"motiu": "lazy no ve realment de laze",
+"motiu": "lazy no deriva de laze",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2168_1"
+"id_v5": "3_2134_1"
 },
 "lazy|adj|desmenjat|base:laze": {
 "etim": null,
-"motiu": "lazy no ve realment de laze",
+"motiu": "lazy no deriva de laze",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2169_1"
+"id_v5": "3_2135_1"
 },
 "lazy|adj|dropo ; dròpol ; gandul ; mandrós ; peresós ; poltró|base:laze": {
 "etim": null,
-"motiu": "lazy no ve realment de laze",
+"motiu": "lazy no deriva de laze",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2170_1"
+"id_v5": "3_2136_1"
 },
 "lazy|adj|engorronidor|base:laze": {
 "etim": null,
-"motiu": "lazy no ve realment de laze",
+"motiu": "lazy no deriva de laze",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2171_1"
+"id_v5": "3_2137_1"
 },
 "lazy|adj|indolent|base:laze": {
 "etim": null,
-"motiu": "lazy no ve realment de laze",
+"motiu": "lazy no deriva de laze",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2172_1"
+"id_v5": "3_2138_1"
 },
 "lazy|adj|ociós ; regalat|base:laze": {
 "etim": null,
-"motiu": "lazy no ve realment de laze",
+"motiu": "lazy no deriva de laze",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2173_1"
+"id_v5": "3_2139_1"
 },
 "lazy|adj|descansat ; relaxat|base:laze": {
 "etim": null,
-"motiu": "lazy no ve realment de laze",
+"motiu": "lazy no deriva de laze",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2174_1"
+"id_v5": "3_2140_1"
 },
 "likely|adj|versemblant|base:like": {
 "etim": "2",
@@ -5210,9 +5210,9 @@
 },
 "listless|adj|apàtic|base:list": {
 "etim": "4",
-"motiu": "listless: sense desig ni ganes, de list (desig)",
+"motiu": "listless: sense desig ni ganes (list, desig)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_7019_3"
+"id_v5": "1_7095_3"
 },
 "listless|adj|apàtic ; desmenjat ; indiferent ; indolent ; poc convençut ; poc entusiasta|base:list": {
 "etim": "4",
@@ -5222,27 +5222,27 @@
 },
 "listless|adj|decandit ; llangorós ; lànguid|base:list": {
 "etim": "4",
-"motiu": "listless: sense desig ni ganes, de list (desig)",
+"motiu": "listless: sense desig ni ganes (list, desig)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_7945_2"
+"id_v5": "1_8021_2"
 },
 "listless|adj|abúlic ; apàtic|base:list": {
 "etim": "4",
-"motiu": "listless: sense desig ni ganes, de list (desig)",
+"motiu": "listless: sense desig ni ganes (list, desig)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_8006_1"
+"id_v5": "1_8084_1"
 },
 "listless|adj|indiferent|base:list": {
 "etim": "4",
-"motiu": "listless: sense desig ni ganes, de list (desig)",
+"motiu": "listless: sense desig ni ganes (list, desig)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_8007_1"
+"id_v5": "1_8085_1"
 },
 "listless|adj|lànguid|base:list": {
 "etim": "4",
-"motiu": "listless: sense desig ni ganes, de list (desig)",
+"motiu": "listless: sense desig ni ganes (list, desig)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_8008_1"
+"id_v5": "1_8086_1"
 },
 "randy|adj|calent|base:rand": {
 "etim": null,
@@ -5396,9 +5396,9 @@
 },
 "chunky|adj|rabassut ; rodanxó|base:chunk": {
 "etim": "1",
-"motiu": "chunky: rabassut, de chunk (tros gruixut)",
+"motiu": "rabassut: que té trossos, de chunk (tros)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_7193_1"
+"id_v5": "1_7268_1"
 },
 "chunky|adj|migrat ; rebordonit|base:chunk": {
 "etim": "1",
@@ -5668,13 +5668,13 @@
 "etim": null,
 "motiu": "merry no ve de mer",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_7521_4"
+"id_v5": "1_7597_4"
 },
 "merry|adj|alegre ; animat ; jocós ; jovial ; rialler|base:mer": {
 "etim": null,
 "motiu": "merry no ve de mer",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_7522_5"
+"id_v5": "1_7598_5"
 },
 "merry|adj|alegre ; content ; entonat|base:mer": {
 "etim": null,
@@ -5686,37 +5686,37 @@
 "etim": null,
 "motiu": "merry no ve de mer",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_11389_4"
+"id_v5": "1_11457_4"
 },
 "merry|adj|enriolat ; frívol ; gai|base:mer": {
 "etim": null,
 "motiu": "merry no ve de mer",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_1783_2"
+"id_v5": "3_1756_2"
 },
 "merry|adj|alegre|base:mer": {
 "etim": null,
 "motiu": "merry no ve de mer",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2338_1"
+"id_v5": "3_2302_1"
 },
 "merry|adj|alegre ; content|base:mer": {
 "etim": null,
 "motiu": "merry no ve de mer",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2339_1"
+"id_v5": "3_2303_1"
 },
 "merry|adj|feliç|base:mer": {
 "etim": null,
 "motiu": "merry no ve de mer",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2340_1"
+"id_v5": "3_2304_1"
 },
 "merry|adj|rialler|base:mer": {
 "etim": null,
 "motiu": "merry no ve de mer",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_2341_1"
+"id_v5": "3_2305_1"
 },
 "jolly|adj|alegre ; animat ; jocós ; jovial ; rialler|base:jol": {
 "etim": null,
@@ -5941,10 +5941,10 @@
 "id_v5": "1_10677_1"
 },
 "racy|adj|atrevit ; descarat ; picant ; provocador ; provocatiu ; pujat de to|base:race": {
-"etim": null,
-"motiu": "racy 'picant, atrevit' ve de race 'sabor característic' (origen de raça/varietat), poc segur",
+"etim": "3",
+"motiu": "racy: de race 'arrel (de gingebre)', sabor picant, de caràcter fort",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_7992_2"
+"id_v5": "1_8070_2"
 },
 "racy|adj|acre ; embafador ; intens|base:race": {
 "etim": null,
@@ -5953,10 +5953,10 @@
 "id_v5": "1_10429_1"
 },
 "racy|adj|enèrgic ; inquiet|base:race": {
-"etim": "1",
-"motiu": "inquiet, enèrgic: lligat a race 'cursa', ràpid",
+"etim": "2",
+"motiu": "racy: de raça, de bona casta, vigorós",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_10430_1"
+"id_v5": "1_10503_1"
 },
 "gamey|adj|escabrós ; groller ; obscè ; verd|base:game": {
 "etim": null,
@@ -6182,45 +6182,45 @@
 },
 "willful|adj|intencionat ; premeditat|base:will": {
 "etim": "2",
-"motiu": "intencionat: de will (voluntat)",
+"motiu": "intencionat, de will 'voluntat'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_9000_2"
+"id_v5": "1_9077_2"
 },
 "willful|adj|rebec|base:will": {
 "etim": "2",
-"motiu": "willful: voluntariós, de will (voluntat)",
+"motiu": "de will 'voluntat'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_8995_3"
+"id_v5": "1_9072_3"
 },
 "willful|adj|caparrut ; entestat ; obstinat ; repatani ; testarrut ; tossut|base:will": {
 "etim": "2",
-"motiu": "tossut: de will (voluntat)",
+"motiu": "obstinat, de will 'voluntat'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_8996_5"
+"id_v5": "1_9073_5"
 },
 "willful|adj|amb caràcter|base:will": {
 "etim": "2",
-"motiu": "amb caràcter: de will (voluntat)",
+"motiu": "de will 'voluntat'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_8997_2"
+"id_v5": "1_9074_2"
 },
 "willful|adj|insistent|base:will": {
 "etim": "2",
-"motiu": "insistent: de will (voluntat)",
+"motiu": "de will 'voluntat'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_8998_2"
+"id_v5": "1_9075_2"
 },
 "willful|adj|del morro fort ; irreductible ; tenaç|base:will": {
 "etim": "2",
-"motiu": "tenaç: de will (voluntat)",
+"motiu": "de will 'voluntat'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_8999_2"
+"id_v5": "1_9076_2"
 },
 "willful|adj|caparrut ; obstinat ; testarrut ; tossut|base:will": {
 "etim": "2",
-"motiu": "obstinat: de will (voluntat)",
+"motiu": "obstinat, de will 'voluntat'",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_9001_2"
+"id_v5": "1_9078_2"
 },
 "puny|adj|patètic|base:pun": {
 "etim": null,
@@ -6356,15 +6356,15 @@
 },
 "boney|adj|esquelètic ; magre|base:bone": {
 "etim": "1",
-"motiu": "magre, esquelètic: que es veuen els ossos (bone)",
+"motiu": "magre, esquelètic: ple d'ossos, de bone (os)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_12179_2"
+"id_v5": "1_12239_2"
 },
 "boney|adj|ossut|base:bone": {
 "etim": "1",
-"motiu": "ossut: amb ossos prominents (bone)",
+"motiu": "ossut: de bone (os)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_12180_2"
+"id_v5": "1_12240_2"
 },
 "weedy|adj|consumit ; demacrat ; descarnat ; escanyolit ; escarransit ; esquelètic ; flac ; magre ; ossut ; raquític ; ressec ; sec ; xuclat|base:weed": {
 "etim": "1",
@@ -6374,9 +6374,9 @@
 },
 "weedy|adj|envaït de mala herba|base:weed": {
 "etim": "1",
-"motiu": "envaït de mala herba: ve de weed (planta)",
+"motiu": "envaït de mala herba: de weed (planta inoportuna)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_9471_1"
+"id_v5": "1_9550_1"
 },
 "stunted|adj|raquític ; renoc|base:stunt": {
 "etim": "2",
@@ -6572,15 +6572,15 @@
 },
 "strained|adj|tibant ; tibat|base:strain": {
 "etim": "2",
-"motiu": "strained: tibant, tensió; de strain (tensió)",
+"motiu": "tibant, tibat: sota tensió, de strain (tensió)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_9153_4"
+"id_v5": "1_9229_4"
 },
 "strained|adj|forçat|base:strain": {
 "etim": "2",
-"motiu": "forçat: sensació de tensió, no natural",
+"motiu": "forçat: sota tensió o pressió, de strain (tensió)",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_904_3"
+"id_v5": "3_892_3"
 },
 "strained|adj|a l'aguait ; alerta ; angoixant ; nerviós ; tens ; tibant ; violent|base:strain": {
 "etim": "2",
@@ -7892,21 +7892,21 @@
 },
 "border|n|fronterer|base:bord": {
 "etim": null,
-"motiu": "border ve de l'anglès mitjà bordure (francès), no de bord obsolet",
+"motiu": "border ve de l'antic francès bordure, no de bord (taula)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_12154_1"
+"id_v5": "1_12214_1"
 },
 "border|n|cantell ; cantó ; marge ; vora|base:bord": {
 "etim": null,
-"motiu": "border ve del francès bordure, no de bord",
+"motiu": "border no ve de bord anglès",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_10253_3"
+"id_v5": "10_10289_3"
 },
 "border|n|contorn ; marge ; perifèria ; perímetre|base:bord": {
 "etim": null,
-"motiu": "border ve del francès bordure",
+"motiu": "border no ve de bord anglès",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_10257_1"
+"id_v5": "10_10293_1"
 },
 "border|n|franja ; ratlla ; tira|base:bord": {
 "etim": null,
@@ -7916,15 +7916,15 @@
 },
 "border|n|bambolina|base:bord": {
 "etim": null,
-"motiu": "border ve del francès bordure",
+"motiu": "border no ve de bord anglès",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_3673_1"
+"id_v5": "15_3646_1"
 },
 "border|n|confins ; línia divisòria ; partió ; terme ; termenal|base:bord": {
 "etim": null,
-"motiu": "border ve del francès bordure",
+"motiu": "border no ve de bord anglès",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_3674_1"
+"id_v5": "15_3647_1"
 },
 "border|n|franja ; orla ; rivet ; sanefa|base:bord": {
 "etim": null,
@@ -7934,39 +7934,39 @@
 },
 "border|n|frontera|base:bord": {
 "etim": null,
-"motiu": "border ve del francès bordure",
+"motiu": "border no ve de bord anglès",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_3676_1"
+"id_v5": "15_3648_1"
 },
 "border|n|gràfila|base:bord": {
 "etim": null,
-"motiu": "border ve del francès bordure",
+"motiu": "border no ve de bord anglès",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_3677_1"
+"id_v5": "15_3649_1"
 },
 "border|n|contorn ; marge ; vora ; vorada|base:bord": {
 "etim": null,
-"motiu": "border ve del francès bordure",
+"motiu": "border no ve de bord anglès",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_3678_1"
+"id_v5": "15_3650_1"
 },
 "border|n|parterre|base:bord": {
 "etim": null,
-"motiu": "border ve del francès bordure",
+"motiu": "border no ve de bord anglès",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_3679_1"
+"id_v5": "15_3651_1"
 },
 "border|n|delimitació ; frontera ; límit ; línia divisòria ; línia fronterera ; línia limítrofa|base:bord": {
 "etim": null,
-"motiu": "border ve del francès bordure",
+"motiu": "border no ve de bord anglès",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_10748_2"
+"id_v5": "15_10653_2"
 },
 "border|n|demarcació ; divisió ; límit ; línia de demarcació ; línia divisòria ; ratlla|base:bord": {
 "etim": null,
-"motiu": "border ve del francès bordure",
+"motiu": "border no ve de bord anglès",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1876_1"
+"id_v5": "16_1841_1"
 },
 "delayed|adj|cançoner ; tardà|base:delay": {
 "etim": "1",
@@ -8114,9 +8114,9 @@
 },
 "navy|n|naval|base:nave": {
 "etim": null,
-"motiu": "navy ve del llatí navigia/francès antic navie (flota), no del nave de l'església ni del de la roda",
+"motiu": "navy ve del llatí navis (vaixell), no de nave (església)",
 "model": "claude-sonnet-5-5",
-"id_v5": "1_12523_1"
+"id_v5": "1_12582_1"
 },
 "navy|n|armada ; flota ; forces navals ; marina|base:nave": {
 "etim": null,
@@ -8126,9 +8126,9 @@
 },
 "navy|n|blau fosc ; blau marí|base:nave": {
 "etim": null,
-"motiu": "navy blue ve de la marina, no d'aquesta base",
+"motiu": "navy ve de navis, no de nave",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_9465_2"
+"id_v5": "10_9504_2"
 },
 "tainted|adj|impur|base:taint": {
 "etim": "1",
@@ -8570,9 +8570,9 @@
 },
 "diver|n|cabussador ; capbussador|base:div": {
 "etim": null,
-"motiu": "diver ve de dive, no de div",
+"motiu": "diver ve de dive (cabussar), no de div",
 "model": "claude-sonnet-5-5",
-"id_v5": "3_1274_1"
+"id_v5": "3_1255_1"
 },
 "diver|n|bus ; bussejador ; escafandrista ; home granota ; submarinista|base:div": {
 "etim": null,
@@ -8584,19 +8584,19 @@
 "etim": null,
 "motiu": "diver ve de dive, no de div",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_9475_1"
+"id_v5": "15_9384_1"
 },
 "diver|n|saltador|base:div": {
 "etim": null,
 "motiu": "diver ve de dive, no de div",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_9476_1"
+"id_v5": "15_9385_1"
 },
 "diver|n|calàbria ; gaviforme|base:div": {
 "etim": null,
-"motiu": "diver (ocell) ve de dive, no de div",
+"motiu": "diver ve de dive, no de div",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_2134_1"
+"id_v5": "16_2098_1"
 },
 "withered|adj|secallós|base:wither": {
 "etim": "1",
@@ -9026,9 +9026,9 @@
 },
 "namely|adv|concretament|base:name": {
 "etim": "1",
-"motiu": "Namely 'concretament' ve de name 'nom'.",
+"motiu": "namely: pel nom, 'concretament' (name, nom)",
 "model": "claude-sonnet-5-5",
-"id_v5": "4_3839_1"
+"id_v5": "4_3853_1"
 },
 "rather|adv|quelcom ; un poc ; un xic ; una mica ; una miqueta|base:rath": {
 "etim": null,
@@ -9638,9 +9638,9 @@
 },
 "purely|adv|purament|base:pure": {
 "etim": null,
-"motiu": "ve de l'adjectiu pure",
+"motiu": "purely ve de l'adjectiu pure, no dels substantius pure",
 "model": "claude-sonnet-5-5",
-"id_v5": "4_4545_1"
+"id_v5": "4_4561_1"
 },
 "keenly|adv|amb entusiasme|base:keen": {
 "etim": null,
@@ -10022,21 +10022,21 @@
 },
 "press|n|pressió|base:pres": {
 "etim": null,
-"motiu": "Press no ve de l'abreviatura pres.",
+"motiu": "press no ve de l'abreviació pres",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_55_2"
+"id_v5": "10_97_2"
 },
 "press|n|armari rober ; rober|base:pres": {
 "etim": null,
-"motiu": "Press no ve de l'abreviatura pres.",
+"motiu": "press no ve de pres",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_5493_2"
+"id_v5": "10_5521_2"
 },
 "press|n|premsa|base:pres": {
 "etim": null,
-"motiu": "Press no ve de l'abreviatura pres.",
+"motiu": "press no ve de pres",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6073_2"
+"id_v5": "16_5988_2"
 },
 "press|n|aglomeració ; flota ; gentada ; massa ; multitud ; munió ; munió ; munt ; turba|base:pres": {
 "etim": null,
@@ -10046,27 +10046,27 @@
 },
 "press|n|acuit ; defensa pressionant ; pressió|base:pres": {
 "etim": null,
-"motiu": "Press no ve de l'abreviatura pres.",
+"motiu": "press no ve de pres",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6071_1"
+"id_v5": "16_5986_1"
 },
 "press|n|premsa ; premsa pública|base:pres": {
 "etim": null,
-"motiu": "Press no ve de l'abreviatura pres.",
+"motiu": "press no ve de pres",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6074_1"
+"id_v5": "16_5989_1"
 },
 "press|n|premsa d'estampar ; tòrcul|base:pres": {
 "etim": null,
-"motiu": "Press no ve de l'abreviatura pres.",
+"motiu": "press no ve de pres",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6076_1"
+"id_v5": "16_5991_1"
 },
 "press|n|empenta|base:pres": {
 "etim": null,
-"motiu": "Press no ve de l'abreviatura pres.",
+"motiu": "press no ve de pres",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6077_1"
+"id_v5": "16_5992_1"
 },
 "greed|n|avidesa|base:gree": {
 "etim": null,
@@ -10406,33 +10406,33 @@
 },
 "sentiment|n|apreciació ; criteri ; opinió ; parer|base:senti": {
 "etim": null,
-"motiu": "Sentiment ve del llatí sentire, no de senti.",
+"motiu": "sentiment ve del llatí sentire, no de senti (moneda)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_892_4"
+"id_v5": "10_935_4"
 },
 "sentiment|n|actitud ; criteri ; disposició d'ànim ; gust ; inclinació ; judici ; juí ; opinió ; postura|base:senti": {
 "etim": null,
-"motiu": "Sentiment ve del llatí sentire, no de senti.",
+"motiu": "sentiment ve de sentire, no de senti",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8819_1"
+"id_v5": "16_8721_1"
 },
 "sentiment|n|sentiment|base:senti": {
 "etim": null,
-"motiu": "Sentiment ve del llatí sentire, no de senti.",
+"motiu": "sentiment ve de sentire, no de senti",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8821_1"
+"id_v5": "16_8723_1"
 },
 "badness|n|gravetat ; serietat|base:bad": {
 "etim": null,
-"motiu": "Badness ve de bad adjectiu, que no és cap dels etims donats.",
+"motiu": "bad no té un etim adequat; l'adjectiu principal no és a la llista",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_936_3"
+"id_v5": "10_979_3"
 },
 "badness|n|maldat|base:bad": {
 "etim": null,
-"motiu": "Badness ve de bad adjectiu, que no és cap dels etims donats.",
+"motiu": "maldat ve de bad adjectiu, que no és entre els etims llistats",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_2369_2"
+"id_v5": "15_2367_2"
 },
 "badness|n|atreviment ; mala conducta ; maldat ; malícia ; provocació|base:bad": {
 "etim": null,
@@ -10502,111 +10502,111 @@
 },
 "setting|n|ambient ; circumstàncies ; context ; entorn ; marc ; rerefons ; teló de fons|base:set": {
 "etim": "1",
-"motiu": "setting com a entorn/marc: de set, posar (col·locar en un lloc)",
+"motiu": "setting = lloc o marc on es posa alguna cosa (verb set, 'posar')",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_1006_4"
+"id_v5": "10_1049_4"
 },
 "setting|n|ajustament ; tremp|base:set": {
 "etim": "1",
-"motiu": "tremp/ajustament: acció de fixar o endurir, de set verb 'posar, fixar'",
+"motiu": "tremp/ajustament: acció de fixar o ajustar (set)",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_927_3"
+"id_v5": "15_921_3"
 },
 "setting|n|circumstància ; context ; entorn ; substrat ; àmbit|base:set": {
 "etim": "1",
-"motiu": "circumstància/context: de set, posar en un lloc",
+"motiu": "context: lloc on alguna cosa és situada (set, 'posar')",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_10928_4"
+"id_v5": "15_10827_4"
 },
 "setting|n|escena ; escenografia|base:set": {
 "etim": "1",
-"motiu": "escena: lloc on es disposa l'acció, de set 'posar'",
+"motiu": "escena: lloc on es posa l'acció (set)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_3150_3"
+"id_v5": "16_3093_3"
 },
 "setting|n|muntura|base:set": {
 "etim": "1",
-"motiu": "muntura: acció d'encastar, de set verb 'fixar'",
+"motiu": "muntura: allò on es fixa una peça (set, 'fixar')",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_3453_3"
+"id_v5": "16_3391_3"
 },
 "setting|n|encast ; encastament|base:set": {
 "etim": "1",
-"motiu": "encastament: de set 'fixar'",
+"motiu": "encastament: acció d'encastar o fixar (set)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_3454_2"
+"id_v5": "16_3392_2"
 },
 "setting|n|cobert ; coberteria|base:set": {
 "etim": "1",
-"motiu": "coberteria: place setting, de set 'posar (la taula)'",
+"motiu": "coberteria: allò posat a taula (place setting, set 'posar')",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5431_1"
+"id_v5": "16_5354_1"
 },
 "setting|n|endret ; indret ; lloc ; paratge|base:set": {
 "etim": "1",
-"motiu": "indret: lloc on s'ubica, de set 'posar'",
+"motiu": "indret: lloc on alguna cosa és posada (set)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5437_3"
+"id_v5": "16_5360_3"
 },
 "setting|n|encast ; muntura|base:set": {
 "etim": "1",
-"motiu": "encast: de set 'fixar'",
+"motiu": "encast/muntura: fixar una pedra (set)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8915_1"
+"id_v5": "16_8815_1"
 },
 "setting|n|ambient ; ambientació ; espai ; lloc de l'acció|base:set": {
 "etim": "1",
-"motiu": "ambientació: lloc de l'acció, de set 'posar'",
+"motiu": "ambientació: lloc on se situa l'acció (set 'posar')",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8916_1"
+"id_v5": "16_8816_1"
 },
 "setting|n|adormiment|base:set": {
-"etim": null,
-"motiu": "adormiment: sentit poc clar, no segur",
+"etim": "1",
+"motiu": "derivat del verb set; no és de cap dels noms (4, 2) ni de 'dividir per nivell'",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8917_1"
+"id_v5": "16_8817_1"
 },
 "setting|n|enquadrament|base:set": {
 "etim": "1",
-"motiu": "enquadrament: de set 'posar'",
+"motiu": "enquadrament: posar en un marc (set)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8918_1"
+"id_v5": "16_8818_1"
 },
 "setting|n|esquema|base:set": {
-"etim": null,
-"motiu": "no segur",
+"etim": "1",
+"motiu": "esquema: disposició o configuració (set, 'posar')",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8919_1"
+"id_v5": "16_8819_1"
 },
 "setting|n|muntatge|base:set": {
 "etim": "1",
-"motiu": "muntatge: de set 'posar, fixar'",
+"motiu": "muntatge: acció de posar peces al seu lloc (set)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8920_1"
+"id_v5": "16_8820_1"
 },
 "setting|n|paràmetre|base:set": {
 "etim": "1",
-"motiu": "paràmetre: configuració, de set 'posar, ajustar'",
+"motiu": "paràmetre: valor que s'estableix (set, 'fixar')",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8921_1"
+"id_v5": "16_8821_1"
 },
 "setting|n|col·locació ; passada de col·locació|base:set": {
 "etim": "1",
-"motiu": "col·locació: de set 'posar'",
+"motiu": "col·locació: acció de posar (set)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8922_1"
+"id_v5": "16_8822_1"
 },
 "setting|n|prolongació de joc|base:set": {
-"etim": null,
-"motiu": "no segur",
+"etim": "1",
+"motiu": "setting de jocs: acció de posar o fixar (set)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8923_1"
+"id_v5": "16_8823_1"
 },
 "setting|n|marc|base:set": {
 "etim": "1",
-"motiu": "marc: de set 'posar en un lloc'",
+"motiu": "marc conceptual: allò on es posa o s'assenta (set)",
 "model": "claude-sonnet-5-5",
-"id_v5": "21_320_2"
+"id_v5": "21_308_2"
 },
 "closeness|n|familiaritat ; intimitat ; proximitat ; relació íntima|base:close": {
 "etim": null,
@@ -10640,27 +10640,27 @@
 },
 "standing|n|bon nom ; fama ; posició social ; predicament ; prestigi ; reputació ; vàlua|base:stand": {
 "etim": "1",
-"motiu": "standing: posició, de stand verb 'estar dret'",
+"motiu": "standing = posició, rang (stand, posició)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_1151_1"
+"id_v5": "10_1194_1"
 },
 "standing|n|reputat|base:stand": {
 "etim": "1",
-"motiu": "de stand 'estar dret'",
+"motiu": "reputat: de bona posició (stand)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_1152_1"
+"id_v5": "10_1195_1"
 },
 "standing|n|durada|base:stand": {
 "etim": "1",
-"motiu": "durada: de stand 'romandre'",
+"motiu": "durada: temps que algú es manté dret o en vigor (stand)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_1154_1"
+"id_v5": "10_1197_1"
 },
 "standing|n|classificació|base:stand": {
 "etim": "1",
-"motiu": "classificació: posició, de stand",
+"motiu": "classificació: posició en una llista (stand)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_1155_1"
+"id_v5": "10_1198_1"
 },
 "padding|n|falca ; reble|base:pad": {
 "etim": "1",
@@ -10982,9 +10982,9 @@
 },
 "choking|n|escanyament ; estrangulació|base:choke": {
 "etim": "1",
-"motiu": "estrangulació, de choke (ofegar, estrangular)",
+"motiu": "estrangulació: sentit de choke com a ofec",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_3447_1"
+"id_v5": "10_3473_1"
 },
 "choking|n|ennuegament|base:choke": {
 "etim": "1",
@@ -11228,15 +11228,15 @@
 },
 "thrower|n|llançador|base:throw": {
 "etim": "1",
-"motiu": "thrower és qui llança (throw, verb/noun de llançar), no té relació amb throe ni amb el moment",
+"motiu": "llançador: qui llança, de throw (llançar)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_5064_2"
+"id_v5": "10_5090_2"
 },
 "thrower|n|llançador ; rematador ; tirador|base:throw": {
 "etim": "1",
-"motiu": "qui llança o tira; sentit de throw com a llançar",
+"motiu": "llançador: qui llança (throw)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_9189_3"
+"id_v5": "16_9080_3"
 },
 "piker|n|jugador que aposta poc|base:pike": {
 "etim": null,
@@ -11288,15 +11288,15 @@
 },
 "wording|n|redacció|base:word": {
 "etim": "1",
-"motiu": "wording és la manera de dir amb certes paraules (word verb: to phrase)",
+"motiu": "redacció: acte d'expressar amb paraules, de word verb",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_6008_1"
+"id_v5": "10_6035_1"
 },
 "wording|n|expressió ; formulació ; paraules|base:word": {
 "etim": "1",
-"motiu": "formulació amb paraules: word verb",
+"motiu": "formulació: de word verb (expressar)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_6009_1"
+"id_v5": "10_6036_1"
 },
 "wording|n|dicció ; elocució ; pronunciació|base:word": {
 "etim": "1",
@@ -11384,9 +11384,9 @@
 },
 "burner|n|cuina ; foc ; fogó|base:burn": {
 "etim": null,
-"motiu": "burner ve del verb burn (cremar), que no coincideix amb etims llistats",
+"motiu": "burner (fogó) ve de burn verb, no dels etims nominals llistats amb certesa",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_6535_1"
+"id_v5": "10_6560_1"
 },
 "burner|n|casset ; enregistrador ; gravadora ; magnetòfon|base:burn": {
 "etim": null,
@@ -11396,27 +11396,27 @@
 },
 "burner|n|bufador|base:burn": {
 "etim": null,
-"motiu": "burner ve del verb burn, no dels etims llistats",
+"motiu": "de burn verb, no dels etims llistats",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_4338_1"
+"id_v5": "15_4301_1"
 },
 "burner|n|cremador|base:burn": {
 "etim": null,
-"motiu": "burner ve del verb burn",
+"motiu": "de burn verb, no dels etims llistats",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_4340_1"
+"id_v5": "15_4303_1"
 },
 "burner|n|peveter ; timiatèrion|base:burn": {
 "etim": null,
-"motiu": "burner ve del verb burn",
+"motiu": "de burn verb, no dels etims llistats",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_4341_1"
+"id_v5": "15_4304_1"
 },
 "burner|n|bec ; blenera ; broc|base:burn": {
 "etim": null,
-"motiu": "burner ve del verb burn",
+"motiu": "de burn verb, no dels etims llistats",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10244_3"
+"id_v5": "16_10124_3"
 },
 "reply|n|rèplica|base:rep": {
 "etim": null,
@@ -11738,9 +11738,9 @@
 },
 "borrower|n|usuari|base:borrow": {
 "etim": null,
-"motiu": "borrower ve de borrow verb (agafar prestat), no dels noms homògrafs",
+"motiu": "borrower ve del verb borrow (manllevar), no dels noms borrow llistats",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_8490_1"
+"id_v5": "10_8519_1"
 },
 "borrower|n|manllevador ; prestatari|base:borrow": {
 "etim": null,
@@ -11750,9 +11750,9 @@
 },
 "borrower|n|que va de gorra ; que viu de gorra|base:borrow": {
 "etim": null,
-"motiu": "borrower ve del verb borrow, no dels etims llistats",
+"motiu": "ve del verb borrow, no dels noms llistats",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_8492_1"
+"id_v5": "10_8522_1"
 },
 "honey|n|mel|base:hone": {
 "etim": null,
@@ -11834,9 +11834,9 @@
 },
 "farmer|n|granger ; masiaire ; masover|base:farm": {
 "etim": "2",
-"motiu": "farmer: masover, qui treballa una granja",
+"motiu": "farmer: qui treballa una granja/masia",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_8936_1"
+"id_v5": "10_11343_1"
 },
 "farmer|n|ramader|base:farm": {
 "etim": "2",
@@ -11950,7 +11950,7 @@
 "etim": "1",
 "motiu": "cisellador: qui treballa amb cisell",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_9487_1"
+"id_v5": "10_9525_1"
 },
 "reckoning|n|passar comptes ; rendició de comptes|base:reckon": {
 "etim": null,
@@ -12008,21 +12008,21 @@
 },
 "fairness|n|actitud esportiva ; conducta esportiva ; esperit esportiu ; esportivitat|base:fair": {
 "etim": "1",
-"motiu": "esportivitat: fair com a adjectiu (just)",
+"motiu": "esportivitat: de fair adjectiu (just)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_9619_1"
+"id_v5": "10_9652_1"
 },
 "fairness|n|candor ; franquesa ; rotunditat ; sinceritat|base:fair": {
 "etim": "1",
-"motiu": "franquesa: fair adjectiu (just, honest)",
+"motiu": "fairness: qualitat de fair (just), no pas de fira",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_4663_6"
+"id_v5": "15_4623_6"
 },
 "fairness|n|encant ; preciositat|base:fair": {
 "etim": "1",
-"motiu": "encant, preciositat: fair adjectiu (bell)",
+"motiu": "encant, bellesa: de fair adjectiu (bell)",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_6301_4"
+"id_v5": "15_6253_4"
 },
 "roster|n|plantilla|base:rost": {
 "etim": null,
@@ -12128,33 +12128,33 @@
 },
 "grinder|n|molinet|base:grind": {
 "etim": "1",
-"motiu": "molinet: aparell que mòl, de grind 'moldre'",
+"motiu": "grinder: màquina que mol (grind, moldre)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_10155_1"
+"id_v5": "10_10189_1"
 },
 "grinder|n|picadora|base:grind": {
 "etim": "1",
-"motiu": "picadora: grind 'triturar'",
+"motiu": "grinder: màquina que pica (grind)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_10158_1"
+"id_v5": "10_10192_1"
 },
 "grinder|n|mola|base:grind": {
 "etim": "1",
-"motiu": "mola: eina per esmolar o polir, de grind 'moldre, esmolar'",
+"motiu": "mola: grinder, que mol (grind)",
 "model": "claude-sonnet-5-5",
-"id_v5": "10_10157_1"
+"id_v5": "10_10191_1"
 },
 "grinder|n|molinet ; molí|base:grind": {
 "etim": "1",
-"motiu": "molinet, molí: de grind 'moldre'",
+"motiu": "molinet: grinder (grind)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_3050_1"
+"id_v5": "10_12148_2"
 },
 "grinder|n|dent molar ; molar ; queixal|base:grind": {
 "etim": "1",
-"motiu": "queixal: dent que mòl, de grind 'moldre'",
+"motiu": "queixal: dent que mol (grind)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_3282_1"
+"id_v5": "16_3222_1"
 },
 "stickler|n|estricte ; perfeccionista ; picallós ; puntós ; rigorós|base:stickle": {
 "etim": null,
@@ -12386,27 +12386,27 @@
 },
 "bitterness|n|acrimònia ; acritud|base:bitter": {
 "etim": "1",
-"motiu": "bitterness com a acrimònia deriva de bitter (amarg)",
+"motiu": "acritud: de bitter adjectiu (amarg), etim 1",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_773_5"
+"id_v5": "15_769_5"
 },
 "bitterness|n|amargor ; amarguesa ; amargura|base:bitter": {
 "etim": "1",
-"motiu": "amargor: bitterness de bitter (sabor amarg)",
+"motiu": "amargor: de bitter adjectiu (amarg)",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_3227_2"
+"id_v5": "15_3212_2"
 },
 "bitterness|n|despit ; ressentiment|base:bitter": {
 "etim": "1",
-"motiu": "ressentiment: sentit figurat de bitter (amarg)",
+"motiu": "despit: de bitter adjectiu (amarg)",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_3229_1"
+"id_v5": "15_3214_1"
 },
 "bitterness|n|acarnissament ; ràbia|base:bitter": {
 "etim": "1",
-"motiu": "ràbia: sentit figurat de bitter",
+"motiu": "ràbia: de bitter adjectiu (amarg)",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_3230_1"
+"id_v5": "15_3215_1"
 },
 "bitterness|n|amargor ; rancor ; rancúnia ; ressentiment ; suspicàcia ; tírria|base:bitter": {
 "etim": "1",
@@ -12625,28 +12625,28 @@
 "id_v5": "15_1309_3"
 },
 "buddy|n|col·lega ; company ; germà ; soci|base:bud": {
-"etim": null,
-"motiu": "bud 'company' deriva de buddy, no al revés",
+"etim": "2",
+"motiu": "buddy, amic, deriva de bud (germà, company).",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_4138_2"
+"id_v5": "15_4104_2"
 },
 "buddy|n|nano ; noi|base:bud": {
-"etim": null,
-"motiu": "no és segur que vingui de bud",
+"etim": "2",
+"motiu": "buddy com a forma d'adreçar-se a un noi, de bud (tio, company).",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_4201_1"
+"id_v5": "15_4165_1"
 },
 "buddy|n|rei|base:bud": {
-"etim": null,
-"motiu": "no és segur que vingui de bud",
+"etim": "2",
+"motiu": "buddy com a forma d'adreçar-se a algú, de bud (tio, company).",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_4202_1"
+"id_v5": "15_4166_1"
 },
 "buddy|n|amic ; col·lega ; company ; tio|base:bud": {
-"etim": null,
-"motiu": "bud 'company' deriva de buddy, no al revés",
+"etim": "2",
+"motiu": "buddy, amic, deriva de bud (germà, company).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_2675_2"
+"id_v5": "16_2622_2"
 },
 "betterment|n|millora ; millorament|base:better": {
 "etim": "3",
@@ -12806,39 +12806,39 @@
 },
 "finish|n|arribada ; meta|base:fin": {
 "etim": null,
-"motiu": "Finish ve del llatí finire/finis, no del substantiu fin.",
+"motiu": "finish ve de finire, no de fin",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_1883_2"
+"id_v5": "15_1885_2"
 },
 "finish|n|acabament ; acabat ; rematada|base:fin": {
 "etim": null,
-"motiu": "Finish ve del llatí finire/finis, no de fin.",
+"motiu": "finish ve de finire, no de fin",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_6042_2"
+"id_v5": "15_5995_2"
 },
 "finish|n|lluentor ; llustre ; poliment|base:fin": {
 "etim": null,
-"motiu": "Finish ve del llatí finire/finis, no de fin.",
+"motiu": "finish ve de finire, no de fin",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5713_5"
+"id_v5": "16_5636_5"
 },
 "finish|n|conclusió ; fi ; meta ; terme|base:fin": {
 "etim": null,
-"motiu": "Finish ve del llatí finire/finis, no de fin.",
+"motiu": "finish ve de finire; encara que fin 'final' és relacionat, no és el mateix etim de fin",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10681_4"
+"id_v5": "16_10558_4"
 },
 "finish|n|acabament ; acabança ; fi ; final ; finalització ; finiment|base:fin": {
 "etim": null,
-"motiu": "Finish ve del llatí finire/finis, no de fin.",
+"motiu": "finish ve de finire, no de fin",
 "model": "claude-sonnet-5-5",
 "id_v5": "21_55_3"
 },
 "finish|n|acabat|base:fin": {
 "etim": null,
-"motiu": "Finish ve del llatí finire/finis, no de fin.",
+"motiu": "finish ve de finire, no de fin",
 "model": "claude-sonnet-5-5",
-"id_v5": "21_263_1"
+"id_v5": "21_255_1"
 },
 "reaching|n|aconseguiment ; arribada ; assoliment ; consecució|base:reach": {
 "etim": "1",
@@ -13136,9 +13136,9 @@
 },
 "banking|n|peralt|base:bank": {
 "etim": "2",
-"motiu": "peralt: inclinació, de bank (inclinar-se)",
+"motiu": "peralt d'un avió: inclinar-se de costat, de bank (inclinació, pendent)",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_2506_2"
+"id_v5": "15_2500_2"
 },
 "banking|n|banc ; banca|base:bank": {
 "etim": "1",
@@ -13148,9 +13148,9 @@
 },
 "banking|n|inclinació ; pendent|base:bank": {
 "etim": "2",
-"motiu": "inclinació, pendent: de bank (riba, pendent)",
+"motiu": "inclinació, pendent: de bank (riba, talús)",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_2514_2"
+"id_v5": "15_2508_2"
 },
 "paper|n|paper ; paper moneda|base:pap": {
 "etim": null,
@@ -13280,15 +13280,15 @@
 },
 "beating|n|batuda|base:beat": {
 "etim": "1",
-"motiu": "beating: acció de batre, de beat (colpejar)",
+"motiu": "batuda, acció de batre; ve del verb beat.",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_2767_2"
+"id_v5": "15_2758_2"
 },
 "beating|n|batanatge|base:beat": {
 "etim": "1",
-"motiu": "beating: batanatge, acció de batre, de beat",
+"motiu": "batanatge, acció de batre el teixit; ve del verb beat.",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_2847_1"
+"id_v5": "15_2838_1"
 },
 "beating|n|allisada ; batuda ; batussa ; pallissa|base:beat": {
 "etim": "1",
@@ -13304,9 +13304,9 @@
 },
 "beating|n|batec ; pulsació|base:beat": {
 "etim": "1",
-"motiu": "beating: pulsació, batec, de beat (batement)",
+"motiu": "pulsació, batec; ve del verb beat (bategar).",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_2855_2"
+"id_v5": "15_2842_2"
 },
 "marker|n|balisa|base:mark": {
 "etim": "1",
@@ -13490,9 +13490,9 @@
 },
 "lacing|n|gelosia|base:lac": {
 "etim": null,
-"motiu": "gelosia ve de lace (cordó), no de lac",
+"motiu": "lacing ve de lace (cordó, lligar), no de lac.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1316_1"
+"id_v5": "16_1290_1"
 },
 "trouncing|n|allisada ; batuda ; batussa ; pallissa|base:trounce": {
 "etim": "1",
@@ -13532,45 +13532,45 @@
 },
 "licking|n|pallissa|base:lick": {
 "etim": "1",
-"motiu": "licking: pallissa; de lick (copejar)",
+"motiu": "licking ve del verb lick, que també vol dir 'apallissar'.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1787_1"
+"id_v5": "16_1756_1"
 },
 "litter|n|jaç|base:lit": {
 "etim": null,
 "motiu": "litter no ve de lit",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1988_1"
+"id_v5": "16_1952_1"
 },
 "litter|n|cabàs|base:lit": {
 "etim": null,
 "motiu": "litter no ve de lit",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_2897_2"
+"id_v5": "15_2885_2"
 },
 "litter|n|fullaraca ; virosta|base:lit": {
 "etim": null,
 "motiu": "litter no ve de lit",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1987_1"
+"id_v5": "16_1951_1"
 },
 "litter|n|brossa ; deixalles ; escombraries|base:lit": {
 "etim": null,
 "motiu": "litter no ve de lit",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8066_3"
+"id_v5": "16_7974_3"
 },
 "litter|n|llitera ; palanquí|base:lit": {
 "etim": null,
 "motiu": "litter no ve de lit",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1984_1"
+"id_v5": "16_1948_1"
 },
 "litter|n|cadellada ; gatinada ; gatonada ; ventrada ; ventregada|base:lit": {
 "etim": null,
 "motiu": "litter no ve de lit",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1986_1"
+"id_v5": "16_1950_1"
 },
 "bidding|n|aposta ; juguesca|base:bid": {
 "etim": "2",
@@ -13598,15 +13598,15 @@
 },
 "shouting|n|cridadissa|base:shout": {
 "etim": "1",
-"motiu": "shouting: cridadissa; de shout (cridar)",
+"motiu": "cridadissa: de shout (crit)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_9248_1"
+"id_v5": "16_9138_1"
 },
 "shouting|n|cridòria|base:shout": {
 "etim": "1",
-"motiu": "shouting: cridòria; de shout (cridar)",
+"motiu": "cridòria: de shout (crit)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_14019_1"
+"id_v5": "16_13849_1"
 },
 "bigness|n|grandesa|base:big": {
 "etim": "1",
@@ -13658,9 +13658,9 @@
 },
 "resentment|n|despit ; ressentiment|base:resent": {
 "etim": "1",
-"motiu": "resentment ve del verb resent, sentir ressentiment",
+"motiu": "ressentiment: de resent (sentir ressentiment)",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_3229_2"
+"id_v5": "15_3214_2"
 },
 "resentment|n|amargor ; rancor ; rancúnia ; ressentiment ; suspicàcia ; tírria|base:resent": {
 "etim": "1",
@@ -13742,9 +13742,9 @@
 },
 "masking|n|emmascarament|base:mask": {
 "etim": "1",
-"motiu": "emmascarament: de mask, encobrir",
+"motiu": "emmascarament, de mask (màscara)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_2631_1"
+"id_v5": "16_2578_1"
 },
 "masking|n|coberta ; cobertor|base:mask": {
 "etim": "1",
@@ -13754,9 +13754,9 @@
 },
 "masking|n|emmascarament ; ensordiment|base:mask": {
 "etim": "1",
-"motiu": "emmascarament, ensordiment: de mask, encobrir (un so)",
+"motiu": "emmascarament, de mask (màscara)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_2632_1"
+"id_v5": "16_2579_1"
 },
 "blocking|n|assetjament veïnal|base:block": {
 "etim": "1",
@@ -14378,45 +14378,45 @@
 },
 "raising|n|aixecament ; elevació|base:raise": {
 "etim": "1",
-"motiu": "Elevació, aixecament: de raise 'alçar'.",
+"motiu": "acció d'elevar, del verb raise",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1811_5"
+"id_v5": "16_1778_5"
 },
 "raising|n|enlairament|base:raise": {
 "etim": "1",
-"motiu": "Enlairament: de raise 'alçar'.",
+"motiu": "acció d'elevar, del verb raise",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1812_2"
+"id_v5": "16_1779_2"
 },
 "raising|n|perxatge|base:raise": {
 "etim": "1",
-"motiu": "Perxatge: de raise 'alçar'.",
+"motiu": "perxatge, alçar el borrissol, del verb raise",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6790_1"
+"id_v5": "16_6692_1"
 },
 "raising|n|aixecament ; alçament ; elevació|base:raise": {
 "etim": "1",
-"motiu": "Elevació, alçament: de raise 'alçar'.",
+"motiu": "elevació o alçament, del verb raise",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6787_3"
+"id_v5": "16_6689_3"
 },
 "raising|n|aportació|base:raise": {
 "etim": "1",
-"motiu": "Aportació: de raise 'reunir, recaptar'.",
+"motiu": "reunir fons, del verb raise",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6789_1"
+"id_v5": "16_6691_1"
 },
 "raising|n|criança ; educació|base:raise": {
 "etim": "1",
-"motiu": "Criança, educació: de raise 'criar'.",
+"motiu": "criar i educar, del verb raise",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_12920_6"
+"id_v5": "16_12776_6"
 },
 "raising|n|recria|base:raise": {
 "etim": "1",
-"motiu": "Recria: de raise 'criar'.",
+"motiu": "criar de nou o engreixar, del verb raise",
 "model": "claude-sonnet-5-5",
-"id_v5": "21_433_2"
+"id_v5": "21_418_2"
 },
 "rearing|n|aparellament ; cria|base:rear": {
 "etim": "1",
@@ -14426,15 +14426,15 @@
 },
 "rearing|n|criança ; educació|base:rear": {
 "etim": "1",
-"motiu": "Criança, educació: de rear 'criar, educar'.",
+"motiu": "criar i educar, rear etim 1",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_12920_7"
+"id_v5": "16_12776_7"
 },
 "rearing|n|recria|base:rear": {
 "etim": "1",
-"motiu": "Recria: de rear 'criar'.",
+"motiu": "criar animals, rear etim 1",
 "model": "claude-sonnet-5-5",
-"id_v5": "21_433_3"
+"id_v5": "21_418_3"
 },
 "smartness|n|capacitat ; enginy ; habilitat ; intel·ligència|base:smart": {
 "etim": "2",
@@ -14534,9 +14534,9 @@
 },
 "buns|pl_n|natges|base:bun": {
 "etim": "1",
-"motiu": "buns (natges) per la semblança amb els panets, bun etim 1",
+"motiu": "buns, natges, per metàfora amb el panet (bun).",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_4315_1"
+"id_v5": "15_4278_1"
 },
 "buns|pl_n|anques ; cul ; darrere ; natgera ; natges ; pandero ; paner ; panera ; pompis ; tafanari|base:bun": {
 "etim": "1",
@@ -14690,9 +14690,9 @@
 },
 "caller|n|persona que truca|base:cal": {
 "etim": null,
-"motiu": "caller ve del verb call, no de cal",
+"motiu": "caller ve de call, no de cal",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_4585_1"
+"id_v5": "15_4545_1"
 },
 "calling|n|carrera professional ; ofici ; professió ; trajectòria professional ; vocació|base:cal": {
 "etim": null,
@@ -14960,15 +14960,15 @@
 },
 "ceiling|n|plafó ; sostre|base:ceil": {
 "etim": "1",
-"motiu": "ceiling: recobriment interior d'una superfície; ceil verb 'revestir'",
+"motiu": "ceiling: sostre, de ceil (revestir una superfície)",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_5121_1"
+"id_v5": "15_5081_1"
 },
 "ceiling|n|límit ; topall|base:ceil": {
-"etim": "2",
-"motiu": "límit màxim; ceil 'fixar un límit superior'",
+"etim": null,
+"motiu": "ceiling ve de ceil; el sentit de límit és figurat del sostre, no de ceil 'establir un límit'",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1877_2"
+"id_v5": "10_11550_2"
 },
 "staging|n|bastida ; bastimentada|base:stage": {
 "etim": "1",
@@ -15008,9 +15008,9 @@
 },
 "fiber|n|fibra|base:fib": {
 "etim": null,
-"motiu": "fiber ve del llatí fibra, no de fib",
+"motiu": "fiber (fibra) no ve de fib",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8008_2"
+"id_v5": "16_7916_2"
 },
 "chattering|n|dringadissa|base:chatter": {
 "etim": "1",
@@ -15062,81 +15062,81 @@
 },
 "quarter|n|barri ; barriada ; veïnat|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_3735_8"
+"id_v5": "16_3674_8"
 },
 "quarter|n|braç|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6616_1"
+"id_v5": "16_6519_1"
 },
 "quarter|n|clemència|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6617_1"
+"id_v5": "16_6520_1"
 },
 "quarter|n|aleta|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6620_1"
+"id_v5": "16_6523_1"
 },
 "quarter|n|barri|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6621_1"
+"id_v5": "16_6524_1"
 },
 "quarter|n|moneda de 25 centaus|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6622_1"
+"id_v5": "16_6525_1"
 },
 "quarter|n|quart de lliura|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6623_1"
+"id_v5": "16_6526_1"
 },
 "quarter|n|quart de pista|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6624_1"
+"id_v5": "16_6527_1"
 },
 "quarter|n|quart de canal ; quarter|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6625_1"
+"id_v5": "16_6528_1"
 },
 "quarter|n|quarteró|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6626_1"
+"id_v5": "16_6529_1"
 },
 "quarter|n|quart ; quarta part|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6627_1"
+"id_v5": "16_6530_1"
 },
 "quarter|n|trimestre|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6628_2"
+"id_v5": "16_6531_2"
 },
 "quarter|n|popa|base:quart": {
 "etim": null,
-"motiu": "quarter no deriva de quart",
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10570_3"
+"id_v5": "16_10448_3"
 },
 "looseness|n|amplitud ; deseiximent ; folga ; folgança ; joc ; soltesa|base:loose": {
 "etim": "1",
@@ -15662,21 +15662,21 @@
 },
 "stopper|n|tap|base:stop": {
 "etim": "1",
-"motiu": "tap, el que obstrueix",
+"motiu": "stopper ve del verb stop (aturar, tapar).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10678_2"
+"id_v5": "16_10555_2"
 },
 "stopper|n|topall|base:stop": {
 "etim": "1",
-"motiu": "topall, el que atura",
+"motiu": "stopper ve del verb stop (aturar, tapar).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10680_1"
+"id_v5": "16_10557_1"
 },
 "stopper|n|rull|base:stop": {
-"etim": null,
-"motiu": "rull (onada gran) sentit dubtós, no clarament derivat de stop",
+"etim": "1",
+"motiu": "stopper ve del verb stop (aturar, tapar).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10679_1"
+"id_v5": "16_10556_1"
 },
 "county|n|comarca ; districte|base:count": {
 "etim": null,
@@ -15889,16 +15889,16 @@
 "id_v5": "16_10057_3"
 },
 "sticker|n|copagorja ; daga ; punyal|base:stick": {
-"etim": "1",
-"motiu": "sticker com a daga: que punxa, de stick (punxar, bastó)",
+"etim": "2",
+"motiu": "el que enganxa, clava o travessa, del verb stick (clavar)",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_8096_2"
+"id_v5": "15_8035_2"
 },
 "sticker|n|pregunta difícil ; problema difícil ; trencaclosques|base:stick": {
-"etim": "1",
-"motiu": "pregunta difícil: que et deixa 'encallat'; relacionat amb stick verb (encallar), però segons etimologia és de stick (punxar/enganxar)",
+"etim": "2",
+"motiu": "problema que deixa encallat, del verb stick",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5843_4"
+"id_v5": "16_5763_4"
 },
 "sticker|n|espigueta ; espina ; espícula|base:stick": {
 "etim": "1",
@@ -15907,22 +15907,22 @@
 "id_v5": "16_10155_5"
 },
 "sticker|n|calcomania|base:stick": {
-"etim": "1",
-"motiu": "calcomania: s'enganxa; stick (enganxar)",
+"etim": "2",
+"motiu": "allò que s'enganxa, del verb stick (adherir-se)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10584_1"
+"id_v5": "16_10462_1"
 },
 "sticker|n|adhesiu|base:stick": {
-"etim": "1",
-"motiu": "adhesiu: que s'enganxa",
+"etim": "2",
+"motiu": "allò que s'enganxa, del verb stick (adherir-se)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10585_1"
+"id_v5": "16_10463_1"
 },
 "sticker|n|cromo|base:stick": {
-"etim": "1",
-"motiu": "cromo: s'enganxa",
+"etim": "2",
+"motiu": "estampeta adhesiva, del verb stick (adherir-se)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10586_1"
+"id_v5": "16_10464_1"
 },
 "dais|n|estrada ; podi ; pòdium ; tarima ; tribuna|base:dai": {
 "etim": null,
@@ -16004,9 +16004,9 @@
 },
 "ledger|n|llibre comptable ; llibre major ; llibre mestre|base:ledge": {
 "etim": null,
-"motiu": "ledger prové de lie/lay, no de ledge amb seguretat",
+"motiu": "ledger ve del mig anglès leggen/liggen, no de ledge",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1640_1"
+"id_v5": "16_1611_1"
 },
 "dealer|n|dealer|base:deal": {
 "etim": "2",
@@ -16100,15 +16100,15 @@
 },
 "longing|n|deler|base:long": {
 "etim": "3",
-"motiu": "longing 'deler' ve del verb long (desitjar molt)",
+"motiu": "longing ve del verb long (desitjar).",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_8768_2"
+"id_v5": "15_8681_2"
 },
 "longing|n|anhel ; desig|base:long": {
 "etim": "3",
-"motiu": "longing 'anhel, desig' ve de long (desitjar)",
+"motiu": "longing ve del verb long (desitjar).",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_10709_1"
+"id_v5": "15_10613_1"
 },
 "longing|n|anhel ; ansietat ; deler ; delit ; desig ; enyor ; enyorament ; enyorança ; nostàlgia|base:long": {
 "etim": "3",
@@ -16141,16 +16141,16 @@
 "id_v5": "16_8794_9"
 },
 "making|n|confecció ; elaboració ; fabricació ; preparació|base:make": {
-"etim": null,
-"motiu": "making ve del verb make (fer), no dels noms llistats",
+"etim": "1",
+"motiu": "making ve del verb make (fer, crear).",
 "model": "claude-sonnet-5-5",
-"id_v5": "15_8890_3"
+"id_v5": "15_8805_3"
 },
 "making|n|redacció|base:make": {
-"etim": null,
-"motiu": "making ve del verb make (fer), no dels noms llistats",
+"etim": "1",
+"motiu": "making ve del verb make (fer, crear).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_2383_1"
+"id_v5": "16_2340_1"
 },
 "making|n|confecció ; elaboració ; fabricació ; manufactura ; producció|base:make": {
 "etim": null,
@@ -16159,10 +16159,10 @@
 "id_v5": "16_2384_1"
 },
 "making|n|capacitació ; qualificació|base:make": {
-"etim": null,
-"motiu": "making ve del verb make (fer), no dels noms llistats",
+"etim": "1",
+"motiu": "making ve del verb make (fer, crear).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6600_2"
+"id_v5": "16_6504_2"
 },
 "diggings|pl_n|hostal ; pensió|base:dig": {
 "etim": null,
@@ -16244,27 +16244,27 @@
 },
 "landing|n|desembarcament|base:land": {
 "etim": "1",
-"motiu": "desembarcament; de land (terra)",
+"motiu": "landing: desembarcament a terra (land)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1379_2"
+"id_v5": "16_1353_2"
 },
 "landing|n|replanell ; replà|base:land": {
 "etim": "1",
-"motiu": "replà d'escala; de land (verb) 'aterrar/arribar'; relacionat amb terra",
+"motiu": "landing: replà, on s'arriba (land)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1378_1"
+"id_v5": "16_1352_1"
 },
 "landing|n|arribada ; aterratge|base:land": {
 "etim": "1",
-"motiu": "arribada, aterratge; de land (terra)",
+"motiu": "landing: aterratge (land)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1380_1"
+"id_v5": "16_1354_1"
 },
 "landing|n|aterratge ; caiguda ; recepció|base:land": {
 "etim": "1",
-"motiu": "caiguda, aterratge; de land (terra)",
+"motiu": "landing: caiguda a terra (land)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1381_1"
+"id_v5": "16_1355_1"
 },
 "saucer|n|disc|base:sauce": {
 "etim": "1",
@@ -16628,9 +16628,9 @@
 },
 "loony|n|boig|base:loon": {
 "etim": "1",
-"motiu": "boig: de loon (persona boja)",
+"motiu": "loony, boig, ve de loon (boig), no de l'ocell.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_2135_2"
+"id_v5": "16_2099_2"
 },
 "repairs|pl_n|obra ; obres|base:repair": {
 "etim": "1",
@@ -16676,9 +16676,9 @@
 },
 "bather|n|banyista|base:bath": {
 "etim": "1",
-"motiu": "banyista, persona que es banya; de bath/bathe, no de la unitat hebrea",
+"motiu": "banyista: persona que es banya, de bath (bany)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_11261_1"
+"id_v5": "16_11129_1"
 },
 "tabby|n|xafarder|base:tab": {
 "etim": null,
@@ -16778,9 +16778,9 @@
 },
 "wickedness|n|iniquitat ; malvestat|base:wicked": {
 "etim": null,
-"motiu": "wickedness ve de wicked (malvat), que no és cap dels etims llistats",
+"motiu": "Iniquitat: sentit moral de 'wicked' (dolent), que no coincideix amb cap dels etims llistats (genial, amb ble, actiu/amb cucs).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_327_2"
+"id_v5": "16_318_2"
 },
 "wickedness|n|repugnància ; vilesa ; viltat|base:wicked": {
 "etim": null,
@@ -16790,15 +16790,15 @@
 },
 "wickedness|n|maldat ; perversitat|base:wicked": {
 "etim": null,
-"motiu": "wicked 'malvat', no llistat",
+"motiu": "Maldat: sentit moral de 'wicked', no cap dels etims llistats.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_9443_3"
+"id_v5": "16_9330_3"
 },
 "wickedness|n|depravació ; lletjor|base:wicked": {
 "etim": null,
-"motiu": "wicked 'malvat', no llistat",
+"motiu": "Depravació: sentit moral, no cap dels etims llistats.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_13731_1"
+"id_v5": "16_13565_1"
 },
 "lettering|n|inscripció|base:letter": {
 "etim": "1",
@@ -17288,51 +17288,51 @@
 },
 "reader|n|docent ; lector ; professor ; professor lector|base:read": {
 "etim": "1",
-"motiu": "reader: professor lector; de read (llegir)",
+"motiu": "derivat de read (llegir)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_1634_3"
+"id_v5": "16_1605_3"
 },
 "reader|n|lector ; reproductor|base:read": {
 "etim": "1",
-"motiu": "lector (aparell); de read (llegir)",
+"motiu": "derivat de read (llegir)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5548_2"
+"id_v5": "16_5472_2"
 },
 "reader|n|corrector|base:read": {
 "etim": "1",
-"motiu": "corrector; qui llegeix per trobar errors; de read",
+"motiu": "derivat de read (llegir)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6355_2"
+"id_v5": "16_6265_2"
 },
 "reader|n|corrector d'impremta ; corrector de proves ; corrector de proves d'impremta ; corrector tipogràfica|base:read": {
 "etim": "1",
-"motiu": "corrector de proves; de read (llegir)",
+"motiu": "derivat de read (llegir)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6356_2"
+"id_v5": "16_6266_2"
 },
 "reader|n|antologia ; llibre de lectura|base:read": {
 "etim": "1",
-"motiu": "llibre de lectura; de read (llegir)",
+"motiu": "derivat de read (llegir)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6940_1"
+"id_v5": "16_6842_1"
 },
 "reader|n|lector ; lectora|base:read": {
 "etim": "1",
-"motiu": "lector; de read (llegir)",
+"motiu": "derivat de read (llegir)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6941_1"
+"id_v5": "16_6843_1"
 },
 "reader|n|lector|base:read": {
 "etim": "1",
-"motiu": "lector (dispositiu); de read (llegir)",
+"motiu": "derivat de read (llegir)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_6942_1"
+"id_v5": "16_6844_1"
 },
 "reader|n|lector ; lector editorial|base:read": {
 "etim": "1",
-"motiu": "lector editorial; de read (llegir)",
+"motiu": "derivat de read (llegir)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_7700_1"
+"id_v5": "16_7607_1"
 },
 "reader|n|abonat ; infrascrit ; lector ; subscriptor|base:read": {
 "etim": "1",
@@ -17533,10 +17533,10 @@
 "id_v5": "16_2210_3"
 },
 "trueness|n|veritat|base:true": {
-"etim": null,
-"motiu": "trueness ve de l'adjectiu true, que no consta entre els etims de la base.",
+"etim": "1",
+"motiu": "qualitat de true (adjectiu: veritable), veritat",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_12630_3"
+"id_v5": "16_12490_3"
 },
 "dinner|n|dinada ; dinar|base:din": {
 "etim": null,
@@ -17684,9 +17684,9 @@
 },
 "power|n|força ; poder|base:pow": {
 "etim": null,
-"motiu": "«power» ve del francès antic poeir, no de pow.",
+"motiu": "Power no ve de pow (interjecció/sigles); ve del francès antic povoir.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_3015_3"
+"id_v5": "16_2961_3"
 },
 "power|n|càrrec ; càrrec públic ; funció ; ocupació pública ; poder|base:pow": {
 "etim": null,
@@ -17696,51 +17696,51 @@
 },
 "power|n|ascendència ; domini ; efecte ; força ; influència ; poder ; potestat|base:pow": {
 "etim": null,
-"motiu": "«power» ve del francès antic poeir, no de pow.",
+"motiu": "Power ve del francès antic, no de pow.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5940_1"
+"id_v5": "16_5855_1"
 },
 "power|n|eficàcia ; potencial ; virtut|base:pow": {
 "etim": null,
-"motiu": "«power» ve del francès antic poeir, no de pow.",
+"motiu": "Power ve del francès antic, no de pow.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5941_1"
+"id_v5": "16_5856_1"
 },
 "power|n|energia|base:pow": {
 "etim": null,
-"motiu": "«power» ve del francès antic poeir, no de pow.",
+"motiu": "Power ve del francès antic, no de pow.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5944_1"
+"id_v5": "16_5859_1"
 },
 "power|n|força ; poder ; potestat ; potència|base:pow": {
 "etim": null,
-"motiu": "«power» ve del francès antic poeir, no de pow.",
+"motiu": "Power ve del francès antic, no de pow.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5945_1"
+"id_v5": "16_5860_1"
 },
 "power|n|poder ; potència estadística|base:pow": {
 "etim": null,
-"motiu": "«power» ve del francès antic poeir, no de pow.",
+"motiu": "Power ve del francès antic, no de pow.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5946_1"
+"id_v5": "16_5861_1"
 },
 "power|n|esma ; fortalesa ; fortesa ; fortitud ; força ; puixança|base:pow": {
 "etim": null,
-"motiu": "«power» ve del francès antic poeir, no de pow.",
+"motiu": "Power ve del francès antic, no de pow.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10770_3"
+"id_v5": "16_10643_3"
 },
 "power|n|potència ; potència elèctrica|base:pow": {
 "etim": null,
-"motiu": "«power» ve del francès antic poeir, no de pow.",
+"motiu": "Power ve del francès antic, no de pow.",
 "model": "claude-sonnet-5-5",
 "id_v5": "21_33_4"
 },
 "power|n|exponent ; índex|base:pow": {
 "etim": null,
-"motiu": "«power» ve del francès antic poeir, no de pow.",
+"motiu": "Power ve del francès antic, no de pow.",
 "model": "claude-sonnet-5-5",
-"id_v5": "21_141_2"
+"id_v5": "21_140_2"
 },
 "miller|n|molinet ; molí|base:mill": {
 "etim": "1",
@@ -17923,10 +17923,10 @@
 "id_v5": "16_7394_4"
 },
 "passing|n|avançament|base:pass": {
-"etim": null,
-"motiu": "no segur",
+"etim": "2",
+"motiu": "avançar, del verb pass",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_4793_1"
+"id_v5": "16_4727_1"
 },
 "passing|n|call ; conducte ; corredor ; galeria ; pas ; passadís ; passatge|base:pass": {
 "etim": "2",
@@ -17935,40 +17935,40 @@
 "id_v5": "16_4776_7"
 },
 "passing|n|depassament|base:pass": {
-"etim": null,
-"motiu": "no segur",
+"etim": "2",
+"motiu": "passar per sobre, del verb pass",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_4790_1"
+"id_v5": "16_4724_1"
 },
 "passing|n|escombrada|base:pass": {
-"etim": null,
-"motiu": "no segur",
+"etim": "2",
+"motiu": "acció de passar, del verb pass",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_4791_1"
+"id_v5": "16_4725_1"
 },
 "passing|n|decés ; defunció ; desaparició ; expiració ; mort ; pas ; traspassament ; traspàs ; trànsit ; òbit|base:pass": {
 "etim": "2",
-"motiu": "defunció, pas: de pass (pas)",
+"motiu": "el traspàs és un passar, del verb pass",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_4792_10"
+"id_v5": "16_4726_10"
 },
 "passing|n|pas ; transcurs|base:pass": {
 "etim": "2",
-"motiu": "pas, transcurs: de pass (pas)",
+"motiu": "transcurs, del verb pass",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_4794_1"
+"id_v5": "16_4728_1"
 },
 "passing|n|aprovat ; apte|base:pass": {
 "etim": "2",
-"motiu": "aprovat, apte: de pass (aprovat)",
+"motiu": "aprovat és passar un examen, del verb pass",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_4795_2"
+"id_v5": "16_4729_2"
 },
 "passing|n|cessió ; passada|base:pass": {
 "etim": "2",
-"motiu": "cessió, passada: de pass (passar)",
+"motiu": "passada o cessió, del verb pass",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_4802_5"
+"id_v5": "16_4737_5"
 },
 "pacing|n|talonament|base:pac": {
 "etim": null,
@@ -18122,21 +18122,21 @@
 },
 "temper|n|cop de geni|base:temp": {
 "etim": null,
-"motiu": "Temper 'cop de geni' no ve de temp.",
+"motiu": "Temper ve del llatí temperare, no de temp (abreujament).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_11601_1"
+"id_v5": "16_11473_1"
 },
 "temper|n|humor ; temperament ; ànim|base:temp": {
 "etim": null,
-"motiu": "Temperament, no deriva de temp (clipping).",
+"motiu": "Temper ve del llatí temperare, no de temp (abreujament).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_11602_4"
+"id_v5": "16_11474_4"
 },
 "temper|n|tremp|base:temp": {
 "etim": null,
-"motiu": "Tremp (d'acer) ve de temper del llatí temperare, no de temp.",
+"motiu": "Temper (tremp d'un metall) ve del llatí temperare, no de temp.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_11610_1"
+"id_v5": "16_11482_1"
 },
 "popping|n|aparició sobtada|base:pop": {
 "etim": null,
@@ -18182,9 +18182,9 @@
 },
 "precariousness|n|precarietat|base:precarious": {
 "etim": "1",
-"motiu": "Precarietat: qualitat de precari (adj. etim 1).",
+"motiu": "Precarietat deriva de precarious adjectiu (precari, inestable), etim 1.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_5982_2"
+"id_v5": "16_5897_2"
 },
 "precariousness|n|desconcert ; dubte ; estat d'indecisió ; imponderable ; incertesa ; incertitud ; indefinició ; inseguretat ; perplexitat ; vacil·lació|base:precarious": {
 "etim": "1",
@@ -18560,15 +18560,15 @@
 },
 "scaling|n|cubicació|base:scale": {
 "etim": "1",
-"motiu": "Cubicació, mesura: scale 'escala, graduació'.",
+"motiu": "scaling com a mesura o dimensionament ve de scale (escala).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8388_1"
+"id_v5": "16_8293_1"
 },
 "scaling|n|descamació|base:scale": {
 "etim": "2",
-"motiu": "Descamació: treure o caure les escates, scale 'escama'.",
+"motiu": "descamació: treure o formar escates, de scale (escama).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8389_1"
+"id_v5": "16_8294_1"
 },
 "scaling|n|escalat|base:scale": {
 "etim": "1",
@@ -18578,9 +18578,9 @@
 },
 "scaling|n|graduació|base:scale": {
 "etim": "1",
-"motiu": "Graduació: scale 'gradació, escala'.",
+"motiu": "graduació: ús d'una escala graduada, de scale (escala).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_8391_1"
+"id_v5": "16_8296_1"
 },
 "schooling|n|escolarització|base:school": {
 "etim": "1",
@@ -18746,9 +18746,9 @@
 },
 "fastness|n|celeritat ; rapidesa ; velocitat|base:fast": {
 "etim": null,
-"motiu": "fastness: rapidesa vindria de fast (ràpid), etim no llistat entre els proposats",
+"motiu": "Fastness 'rapidesa' ve de fast adjectiu (ràpid), que no és cap dels etims llistats (tren, sigles, dejuni).",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_10115_1"
+"id_v5": "16_9997_1"
 },
 "fastness|n|baluard ; bastió ; feu ; guarnició ; plaça forta ; reducte ; refugi|base:fast": {
 "etim": null,
@@ -18842,27 +18842,27 @@
 },
 "testing|n|avaluació ; diagnòstic|base:test": {
 "etim": "1",
-"motiu": "avaluació, diagnòstic: prova",
+"motiu": "avaluació, de test (prova)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_11719_1"
+"id_v5": "16_11590_1"
 },
 "testing|n|contrastació|base:test": {
 "etim": "1",
-"motiu": "contrastació: acció de provar",
+"motiu": "contrastació: provar, de test (prova)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_11720_1"
+"id_v5": "16_11591_1"
 },
 "testing|n|testatge|base:test": {
 "etim": "1",
-"motiu": "testatge: acció de fer proves",
+"motiu": "testatge: provar, de test (prova)",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_11721_1"
+"id_v5": "16_11592_1"
 },
 "testing|n|verificació|base:test": {
 "etim": "1",
 "motiu": "verificació: acció de provar",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_11730_2"
+"id_v5": "16_11601_2"
 },
 "thinker|n|persona reflexiva|base:think": {
 "etim": "1",
@@ -18890,9 +18890,9 @@
 },
 "tuning|n|túning|base:tun": {
 "etim": null,
-"motiu": "túning (modificació de cotxes) ve de tune, no de tun",
+"motiu": "tuning ve de tune (afinar), no de tun.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_12674_1"
+"id_v5": "16_12535_1"
 },
 "tuning|n|afinació ; sintonització|base:tun": {
 "etim": null,
@@ -18902,15 +18902,15 @@
 },
 "tuning|n|posada a punt|base:tun": {
 "etim": null,
-"motiu": "posada a punt ve de tune, no de tun",
+"motiu": "tuning ve de tune (afinar), no de tun.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_12676_1"
+"id_v5": "16_12537_1"
 },
 "tuning|n|sintonització|base:tun": {
 "etim": null,
-"motiu": "sintonització ve de tune, no de tun",
+"motiu": "tuning ve de tune (afinar), no de tun.",
 "model": "claude-sonnet-5-5",
-"id_v5": "16_12677_1"
+"id_v5": "16_12538_1"
 },
 "tutoring|n|tutoria|base:tutor": {
 "etim": "1",
@@ -19115,6 +19115,750 @@
 "motiu": "Carregament de mercaderia: deriva de load (càrrega, mercaderia).",
 "model": "claude-sonnet-5-5",
 "id_v5": "15_4872_5"
+},
+"towering|adj|altíssim ; elevat ; gegantí ; imponent|base:tower": {
+"etim": "1",
+"motiu": "towering: que s'alça com una torre (tower, edifici alt), no remolcador",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_89_1"
+},
+"towering|adj|cabdal ; eminent ; formidable|base:tower": {
+"etim": "1",
+"motiu": "sentit figurat d'imponent, derivat de tower 'torre'",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_90_1"
+},
+"towering|adj|desbordant ; desmesurat ; formidable|base:tower": {
+"etim": "1",
+"motiu": "sentit figurat d'enorme, derivat de tower 'torre'",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_91_1"
+},
+"looming|adj|colossal ; gegantí ; imponent|base:loom": {
+"etim": null,
+"motiu": "derivat del verb loom, que no apareix com a etim",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_1001_1"
+},
+"wary|adj|cautelós ; desconfiat ; que sospita ; que té sospites ; recelós|base:ware": {
+"etim": "3",
+"motiu": "wary ve de ware 'cautelós' (OE wær)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_1085_2"
+},
+"wary|adj|caut ; cautelós ; circumspecte ; prudent|base:ware": {
+"etim": "3",
+"motiu": "wary ve de ware 'cautelós'",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_1088_1"
+},
+"wary|adj|tebi|base:ware": {
+"etim": null,
+"motiu": "tebi no és sentit de wary; incert",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_1089_1"
+},
+"leery|adj|cautelós ; desconfiat ; que sospita ; que té sospites ; recelós|base:leer": {
+"etim": null,
+"motiu": "leery ve de leer 'mirada de reüll' probablement, però el sentit de desconfiat és dubtós",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_1085_4"
+},
+"fishy|adj|dubtós ; estrany ; sospitós|base:fish": {
+"etim": "1",
+"motiu": "fishy: que fa olor de peix, per tant sospitós",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_1086_3"
+},
+"sunny|adj|juganer|base:sun": {
+"etim": "1",
+"motiu": "caràcter alegre, com el sol",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_3331_1"
+},
+"boring|adj|avorrit ; embafador ; embafós ; pesat|base:bore": {
+"etim": "1",
+"motiu": "que avorreix",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_13090_1"
+},
+"lazy|adj|diferit ; tardà|base:laze": {
+"etim": null,
+"motiu": "lazy no deriva de laze",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_1834_1"
+},
+"lazy|adj|mandrós ; peresós|base:laze": {
+"etim": null,
+"motiu": "lazy no deriva de laze",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_1835_1"
+},
+"numbered|adj|numerat|base:number": {
+"etim": "1",
+"motiu": "numbered: proveït de número, de number 'xifra'",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_7333_1"
+},
+"numbered|adj|comptat|base:number": {
+"etim": "1",
+"motiu": "comptat, de number 'xifra' (comptar)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_7334_1"
+},
+"merry|adj|alegre ; content ; entonat ; mig begut ; una mica begut|base:mer": {
+"etim": null,
+"motiu": "merry no ve de mer",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_379_3"
+},
+"racy|adj|acre ; intens|base:race": {
+"etim": "3",
+"motiu": "sabor intens, acre, com l'arrel de gingebre",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_13092_1"
+},
+"willful|adj|intencionat|base:will": {
+"etim": "2",
+"motiu": "intencionat, de will 'voluntat'",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_11182_3"
+},
+"boney|adj|consumit ; demacrat ; descarnat ; escanyolit ; escarransit ; esquelètic ; flac ; ossut ; raquític ; ressec ; sec ; xuclat|base:bone": {
+"etim": "1",
+"motiu": "boney 'ossut, esquelètic' deriva de bone (os)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_8883_2"
+},
+"weedy|adj|consumit ; demacrat ; descarnat ; escanyolit ; escarransit ; esquelètic ; flac ; ossut ; raquític ; ressec ; sec ; xuclat|base:weed": {
+"etim": "1",
+"motiu": "weedy 'flac, escanyolit' ve de weed (mala herba), pel aspecte llarg i prim",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_8883_6"
+},
+"brackish|adj|repulsiu|base:brack": {
+"etim": null,
+"motiu": "brackish ve del neerlandès brak, no de l'anglès brack; no és segur",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_13071_1"
+},
+"border|n|franja ; orla ; sanefa|base:bord": {
+"etim": null,
+"motiu": "border no ve de bord anglès",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10627_1"
+},
+"navy|n|forces navals ; marina|base:nave": {
+"etim": null,
+"motiu": "navy ve de navis, no de nave",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_12170_1"
+},
+"skimpy|adj|escàs ; esquifit ; exigu ; mesquí ; minso|base:skimp": {
+"etim": "2",
+"motiu": "skimpy: escàs, de skimp (fer insuficient, escatimar)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_12945_1"
+},
+"skimpy|adj|míser ; pobre|base:skimp": {
+"etim": "2",
+"motiu": "escàs, de skimp (escatimar)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_12946_1"
+},
+"skimpy|adj|prim com paper de fumar ; prim com un tel de ceba|base:skimp": {
+"etim": "2",
+"motiu": "molt prim, escàs, de skimp (escatimar)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_12947_1"
+},
+"succeeding|adj|següent ; successiu|base:succeed": {
+"etim": "1",
+"motiu": "succeeding: que segueix, de succeed (seguir)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_13049_1"
+},
+"diver|n|bus ; bussejador ; escafandrista ; submarinista|base:div": {
+"etim": null,
+"motiu": "diver ve de dive, no de div",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_1724_1"
+},
+"fistful|n|grapat ; manat ; manoll|base:fist": {
+"etim": "1",
+"motiu": "fistful: grapat, de fist (puny)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_23_3"
+},
+"fistful|n|manyoc|base:fist": {
+"etim": "1",
+"motiu": "fistful: manyoc, de fist (puny)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_24_2"
+},
+"litter|n|niada ; niu|base:lit": {
+"etim": null,
+"motiu": "litter ve del llatí lectaria (llitera), no de lit",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_26_3"
+},
+"litter|n|gatinada|base:lit": {
+"etim": null,
+"motiu": "litter no ve de lit",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10819_1"
+},
+"press|n|aglomeració ; flota ; gentada ; massa ; multitud ; munió ; turba|base:pres": {
+"etim": null,
+"motiu": "press no ve de pres",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7671_4"
+},
+"sentiment|n|emoció ; sentiment|base:senti": {
+"etim": null,
+"motiu": "sentiment ve de sentire, no de senti",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_12025_2"
+},
+"setting|n|fixació|base:set": {
+"etim": "1",
+"motiu": "fixació: acció de fixar o posar (set, 'fixar')",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11799_2"
+},
+"standing|n|legitimació processal|base:stand": {
+"etim": "1",
+"motiu": "legitimació processal: posició davant el tribunal (stand)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11358_1"
+},
+"choking|n|engargussament ; ennuegament ; entravessament|base:choke": {
+"etim": "1",
+"motiu": "ennuegament: ofec (choke)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_3474_1"
+},
+"flying|n|vol ; volada|base:fly": {
+"etim": "2",
+"motiu": "flying ve del verb fly (volar per l'aire)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11511_2"
+},
+"thrower|n|foner|base:throw": {
+"etim": "1",
+"motiu": "foner: qui llança, de throw (llançar)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11174_1"
+},
+"borrower|n|manllevador|base:borrow": {
+"etim": null,
+"motiu": "ve del verb borrow, no dels noms llistats",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_8520_1"
+},
+"borrower|n|prestatari|base:borrow": {
+"etim": null,
+"motiu": "ve del verb borrow, no dels noms llistats",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_8521_1"
+},
+"fairness|n|equitat|base:fair": {
+"etim": "1",
+"motiu": "equitat: de fair adjectiu (just), etim 1",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_8600_1"
+},
+"chiseler|n|defraudador ; estafador|base:chisel": {
+"etim": "1",
+"motiu": "estafador: del verb chisel 'estafar', de chisel (eina)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11772_6"
+},
+"grinder|n|trituradora|base:grind": {
+"etim": "1",
+"motiu": "trituradora: grinder (grind)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10867_2"
+},
+"thriller|n|novel·la de suspens ; thriller|base:thrill": {
+"etim": "1",
+"motiu": "thriller: allò que emociona (thrill)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10608_1"
+},
+"thriller|n|pel·lícula de suspens ; thriller|base:thrill": {
+"etim": "1",
+"motiu": "thriller: allò que emociona (thrill)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10609_1"
+},
+"landing|n|amaratge|base:land": {
+"etim": "1",
+"motiu": "landing: arribada a terra (land)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10799_1"
+},
+"manger|n|menjadora|base:mang": {
+"etim": null,
+"motiu": "manger ve del francès manger 'menjar', no de mang",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_10858_1"
+},
+"manger|n|bassi ; bassiol ; bàssia ; com ; gamelló ; grípia ; menjadora ; obi|base:mang": {
+"etim": null,
+"motiu": "manger ve del francès manger 'menjar', no de mang",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2410_1"
+},
+"nigger|n|negre|base:nig": {
+"etim": "2",
+"motiu": "'negre' com a insult racial; no deriva de niggard",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3751_1"
+},
+"bather|n|banyador ; vestit de bany|base:bath": {
+"etim": "1",
+"motiu": "bather en el sentit de banyador/vestit de bany ve de bath (bany)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11142_6"
+},
+"pairing|n|maridatge|base:pair": {
+"etim": "1",
+"motiu": "pairing: aparellar, formar parelles, de pair (agrupar de dos en dos)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11197_1"
+},
+"pairing|n|aparellament ; apariament|base:pair": {
+"etim": "1",
+"motiu": "aparellament: unir en parelles",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_6707_4"
+},
+"whaler|n|balener|base:whale": {
+"etim": "1",
+"motiu": "whaler: vaixell balener, de caçar balenes",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11288_1"
+},
+"farmer|n|agricultor ; llaurador ; pagès|base:farm": {
+"etim": "2",
+"motiu": "farmer: qui conrea la terra",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11340_1"
+},
+"finish|n|destinació|base:fin": {
+"etim": null,
+"motiu": "finish no ve de fin (aleta); ve del llatí finire",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11379_1"
+},
+"finish|n|refinament|base:fin": {
+"etim": null,
+"motiu": "finish ve del llatí finire, no de fin",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11798_1"
+},
+"testing|n|examen ; prova|base:test": {
+"etim": "1",
+"motiu": "testing: prova, examen, de test (prova)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11414_2"
+},
+"coaxing|n|insistència ; manyagueria ; persuasió|base:coax": {
+"etim": null,
+"motiu": "coax (persuadir) ve d'un altre origen (cokes 'ximple' possible, però dubtós); no segur",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11474_1"
+},
+"coaxing|n|capacitat de persuasió ; persuasió|base:coax": {
+"etim": null,
+"motiu": "coax (persuadir) no segur que vingui de coax 'ximple'",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5057_1"
+},
+"ceiling|n|límit superior ; topall|base:ceil": {
+"etim": null,
+"motiu": "límit superior: extensió figurada de ceiling 'sostre', etim 1",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11572_2"
+},
+"vamper|n|vampiressa|base:vamp": {
+"etim": "2",
+"motiu": "vamper: dona seductora, de vamp (vampiressa)",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11619_2"
+},
+"vamper|n|coqueta ; seductora ; vampiressa|base:vamp": {
+"etim": "2",
+"motiu": "coqueta, seductora, de vamp 2",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7060_2"
+},
+"strainer|n|colador|base:strain": {
+"etim": null,
+"motiu": "strainer ve de strain 'colar' (del francès estreindre), no cap dels etims llistats amb seguretat",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11876_1"
+},
+"strainer|n|colador ; filtre|base:strain": {
+"etim": null,
+"motiu": "strainer ve de strain 'colar', no cap dels etims llistats amb seguretat",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11877_1"
+},
+"tiling|n|alicatat|base:tile": {
+"etim": "1",
+"motiu": "tiling: alicatat, cobrir amb rajoles",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11913_1"
+},
+"tiling|n|enrajolament ; enrajolat ; entaulellament ; entaulellat|base:tile": {
+"etim": "1",
+"motiu": "enrajolat: cobrir amb rajoles",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11914_1"
+},
+"beating|n|allisada ; atupada ; batuda ; batussa ; estomacada ; pallissa ; pallissada ; panadera ; tonyina ; tupada|base:beat": {
+"etim": "1",
+"motiu": "beating ve del verb beat (colpejar); és l'etim del verb i el nom beat.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11982_1"
+},
+"lacing|n|allisada ; atupada ; batuda ; batussa ; estomacada ; pallissa ; pallissada ; panadera ; tonyina ; tupada|base:lac": {
+"etim": null,
+"motiu": "lacing ve de lace (cordó, lligar), no de lac.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11982_3"
+},
+"licking|n|atupada ; batuda ; batussa ; derrota aclaparadora ; derrota contundent ; pallissa|base:lick": {
+"etim": "1",
+"motiu": "licking ve del verb lick, que també vol dir 'derrotar, apallissar'.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_11983_3"
+},
+"making|n|creació ; elaboració|base:make": {
+"etim": "1",
+"motiu": "making ve del verb make (fer, crear).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_12141_1"
+},
+"longing|n|anhel ; deler ; desig|base:long": {
+"etim": "3",
+"motiu": "longing ve del verb long (desitjar).",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_12297_1"
+},
+"longing|n|enyor ; enyorament ; enyorança ; nostàlgia|base:long": {
+"etim": "3",
+"motiu": "longing ve del verb long (desitjar).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2082_1"
+},
+"longing|n|anhel ; deler ; delit ; desig|base:long": {
+"etim": "3",
+"motiu": "longing ve del verb long (desitjar).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2083_1"
+},
+"harbinger|n|capdavanter ; herald ; precursor|base:harbinge": {
+"etim": "1",
+"motiu": "harbinger és el qui prepara l'allotjament (harbinge, 'allotjar'); el sentit de 'precursor' n'és una extensió.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_12303_1"
+},
+"harbinger|n|avís ; indici ; presagi ; senyal|base:harbinge": {
+"etim": "1",
+"motiu": "harbinger ve de harbinge, 'allotjar'; el sentit de 'presagi' n'és una extensió.",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_12304_1"
+},
+"buddy|n|amistat ; col·lega ; company ; companyó|base:bud": {
+"etim": "2",
+"motiu": "buddy, amic, deriva de bud (germà, company).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_1306_3"
+},
+"buns|pl_n|anques ; cul ; darrere ; natgera ; natges ; pandero ; panera ; pompis ; tafanari|base:bun": {
+"etim": "1",
+"motiu": "buns, natges, per metàfora amb el panet (bun).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8635_13"
+},
+"stopper|n|tap de suro|base:stop": {
+"etim": "1",
+"motiu": "stopper ve del verb stop (aturar, tapar).",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7099_2"
+},
+"loony|n|boig ; cap boig ; grillat ; guillat ; sonat ; tocat de l'ala ; tocat del bolet|base:loon": {
+"etim": "1",
+"motiu": "loony, boig, ve de loon (boig), no de l'ocell.",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_10684_2"
+},
+"scaling|n|escalatge|base:scale": {
+"etim": "1",
+"motiu": "escalatge: canvi d'escala, de scale (escala).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_8295_1"
+},
+"tuning|n|afinació|base:tun": {
+"etim": null,
+"motiu": "tuning ve de tune (afinar), no de tun.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_12536_1"
+},
+"shared|adj|dividit ; fraccionat ; partit ; repartit|base:share": {
+"etim": "1",
+"motiu": "dividit, repartit en porcions: de share (porció)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_775_3"
+},
+"foolish|adj|ineficaç ; infructuós ; intranscendent ; inútil ; no servir de res ; ociós ; va|base:fool": {
+"etim": "1",
+"motiu": "derivat de fool persona",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_6099_2"
+},
+"chunky|adj|rebordonit|base:chunk": {
+"etim": "1",
+"motiu": "rebordonit: massís, de chunk (tros)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_7269_1"
+},
+"strained|adj|angoixant ; nerviós ; tens ; tibant ; violent|base:strain": {
+"etim": "2",
+"motiu": "tens, nerviós: de strain (tensió nerviosa)",
+"model": "claude-sonnet-5-5",
+"id_v5": "3_3717_3"
+},
+"badness|n|mala conducta ; maldat ; malícia|base:bad": {
+"etim": null,
+"motiu": "ve de bad adjectiu, que no és entre els etims llistats",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_3602_1"
+},
+"thrower|n|llançador ; tirador|base:throw": {
+"etim": "1",
+"motiu": "qui llança, de throw (llançar)",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_9080_3"
+},
+"wording|n|dicció ; elocució|base:word": {
+"etim": "1",
+"motiu": "dicció: manera d'expressar-se, de word verb",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_6038_1"
+},
+"burner|n|enregistrador ; gravadora|base:burn": {
+"etim": null,
+"motiu": "gravadora: de burn verb (gravar CD), no dels etims llistats",
+"model": "claude-sonnet-5-5",
+"id_v5": "10_9537_3"
+},
+"fairness|n|candor ; franquesa ; sinceritat|base:fair": {
+"etim": "1",
+"motiu": "franquesa: de fair adjectiu (honest)",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4623_6"
+},
+"bitterness|n|amargor ; rancor ; rancúnia ; ressentiment ; tírria|base:bitter": {
+"etim": "1",
+"motiu": "rancúnia: de bitter adjectiu (amarg)",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_7398_1"
+},
+"shouting|n|aclamació ; crit d'alegria ; exclamació d'alegria ; ovació ; visques ; víctors|base:shout": {
+"etim": "1",
+"motiu": "aclamació: de shout (crit)",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3073_4"
+},
+"resentment|n|amargor ; rancor ; rancúnia ; ressentiment ; tírria|base:resent": {
+"etim": "1",
+"motiu": "rancúnia: de resent (sentir ressentiment)",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_7398_6"
+},
+"raising|n|cria|base:raise": {
+"etim": "1",
+"motiu": "criar animals o plantes ve del verb raise (alçar, criar), no de la pila de pedres",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3996_2"
+},
+"rearing|n|cria|base:rear": {
+"etim": "1",
+"motiu": "rear com a criar, etim 1",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_3996_3"
+},
+"fiber|n|aire ; caràcter ; esperit ; identitat ; idiosincràsia ; manera de fer ; manera de ser ; natural ; naturalesa ; persona ; personalitat ; tarannà ; temperament|base:fib": {
+"etim": null,
+"motiu": "fiber no ve de fib",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5328_6"
+},
+"sticker|n|espina ; espícula|base:stick": {
+"etim": "2",
+"motiu": "allò que punxa, del verb stick (clavar)",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10035_5"
+},
+"reader|n|abonat ; lector ; subscriptor|base:read": {
+"etim": "1",
+"motiu": "derivat de read (llegir)",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10829_1"
+},
+"trueness|n|fidelitat ; lleialtat|base:true": {
+"etim": "1",
+"motiu": "qualitat de true (adjectiu: fidel, veritable)",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_2171_3"
+},
+"power|n|càrrec ; càrrec públic ; funció ; poder|base:pow": {
+"etim": null,
+"motiu": "power no ve de pow",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_4042_2"
+},
+"passing|n|conducte ; corredor ; galeria ; pas ; passadís ; passatge|base:pass": {
+"etim": "2",
+"motiu": "passadís o pas, de pass (pas, port)",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_4711_7"
+},
+"precariousness|n|dubte ; estat d'indecisió ; imponderable ; incertesa ; incertitud ; indefinició ; inseguretat ; vacil·lació|base:precarious": {
+"etim": "1",
+"motiu": "incertesa, de precarious (incert)",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_12657_1"
+},
+"they|pron|'s ; el ; es ; li ; lo ; s' ; se|base:thee": {
+"etim": null,
+"motiu": "they no ve de thee",
+"model": "claude-sonnet-5-5",
+"id_v5": "24_12_1"
+},
+"they|pron|'ls ; 's ; ells ; els ; es ; s' ; se|base:thee": {
+"etim": null,
+"motiu": "they no ve de thee",
+"model": "claude-sonnet-5-5",
+"id_v5": "24_18_1"
+},
+"unlikely|adj|sense fonament|base:unlike": {
+"etim": null,
+"motiu": "unlikely ve de un- + likely, no del substantiu unlike",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_1902_1"
+},
+"beloved|adj|estimat|base:belove": {
+"etim": "2",
+"motiu": "beloved és el participi de belove (be- + love), 'estimar'; l'etim 2 és el més proper",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_2968_1"
+},
+"foolish|adj|ineficaç ; intranscendent ; inútil ; no servir de res ; ociós ; va|base:fool": {
+"etim": "1",
+"motiu": "deriva de fool (neci)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_6099_2"
+},
+"lawful|adj|legítim|base:law": {
+"etim": "1",
+"motiu": "lawful: conforme a la llei (law, llei)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_10832_2"
+},
+"listless|adj|apàtic ; desmenjat ; indiferent ; indolent ; poc entusiasta|base:list": {
+"etim": "4",
+"motiu": "listless: sense desig ni ganes (list, desig)",
+"model": "claude-sonnet-5-5",
+"id_v5": "1_7635_6"
+},
+"namely|adv|a saber ; això és ; o sia ; o siga ; o sigui ; vaja ; és a dir ; és a saber|base:name": {
+"etim": "1",
+"motiu": "namely: pel nom, 'a saber' (name, nom)",
+"model": "claude-sonnet-5-5",
+"id_v5": "4_377_2"
+},
+"purely|adv|estrictament ; només ; purament ; solament ; sols|base:pure": {
+"etim": null,
+"motiu": "purely ve de l'adjectiu pure, no dels substantius pure",
+"model": "claude-sonnet-5-5",
+"id_v5": "4_3529_4"
+},
+"quarter|n|parcial ; part ; període ; període de joc ; quart|base:quart": {
+"etim": null,
+"motiu": "quarter ve del francès antic quartier i del llatí quartarius, no de quart",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_5612_5"
+},
+"banking|n|banca|base:bank": {
+"etim": "1",
+"motiu": "banca: institució financera, de bank (diners)",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_2504_1"
+},
+"masking|n|coberta|base:mask": {
+"etim": "1",
+"motiu": "masking: coberta que emmascara, de mask (màscara)",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_7370_4"
+},
+"caller|n|visita|base:cal": {
+"etim": null,
+"motiu": "caller ve de call, no de cal",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_4544_1"
+},
+"ledger|n|llibre major|base:ledge": {
+"etim": null,
+"motiu": "ledger ve del mig anglès leggen/liggen, no de ledge",
+"model": "claude-sonnet-5-5",
+"id_v5": "15_8122_2"
+},
+"wickedness|n|vilesa ; viltat|base:wicked": {
+"etim": null,
+"motiu": "Vilesa: sentit moral de 'wicked', no cap dels etims llistats.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_1995_6"
+},
+"power|n|funció ; poder|base:pow": {
+"etim": null,
+"motiu": "Power ve del francès antic, no de pow.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_4042_2"
+},
+"temper|n|despit ; irritació|base:temp": {
+"etim": null,
+"motiu": "Temper ve del llatí temperare, no de temp (abreujament).",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_5287_3"
+},
+"precariousness|n|dubte ; incertesa ; incertitud ; indefinició ; inseguretat|base:precarious": {
+"etim": "1",
+"motiu": "Incertesa deriva de precarious 'incert, inestable', etim 1.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_12657_1"
+},
+"fastness|n|baluard ; bastió ; feu ; plaça forta ; reducte ; refugi|base:fast": {
+"etim": null,
+"motiu": "Fastness 'plaça forta' ve de fast 'ferm, fix', no dels etims llistats.",
+"model": "claude-sonnet-5-5",
+"id_v5": "16_10718_1"
+},
+"they|pron|'s ; es ; s' ; se|base:thee": {
+"etim": null,
+"motiu": "They no deriva de thee; ve del nòrdic antic þeir.",
+"model": "claude-sonnet-5-5",
+"id_v5": "24_12_1"
+},
+"they|pron|'s ; ells ; es ; s' ; se|base:thee": {
+"etim": null,
+"motiu": "They no deriva de thee; ve del nòrdic antic þeir.",
+"model": "claude-sonnet-5-5",
+"id_v5": "24_18_1"
 }
 }
 }

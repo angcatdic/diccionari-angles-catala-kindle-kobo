@@ -1,0 +1,2317 @@
+[
+ {
+  "id": "R0041",
+  "tipus": "D08 regió",
+  "que": "«palaeoclimatic» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">paleoclimatic</eng>",
+   "<cat class=\"adj\" feminine=\"paleoclimàtica\">paleoclimàtic</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">palaeoclimatic</eng>",
+  "nova": "<eng class=\"adj\" tags=\"UK\">palaeoclimatic</eng>"
+ },
+ {
+  "id": "R0041",
+  "tipus": "D08 regió",
+  "que": "«paleoclimatic» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">palaeoclimatic</eng>",
+   "<cat class=\"adj\" feminine=\"paleoclimàtica\">paleoclimàtic</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">paleoclimatic</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">paleoclimatic</eng>"
+ },
+ {
+  "id": "R0042",
+  "tipus": "D05 POS",
+  "que": "«androphobic» n → adj",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">man-hating</eng>",
+   "<eng class=\"n\">misandrist</eng>",
+   "<eng class=\"n\">misandrous</eng>",
+   "<cat class=\"adj\" feminine=\"andròfoba\">andròfob</cat>",
+   "<cat class=\"adj\" feminine=\"misàndrica\">misàndric</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">androphobic</eng>",
+  "nova": "<eng class=\"adj\">androphobic</eng>"
+ },
+ {
+  "id": "R0042",
+  "tipus": "D05 POS",
+  "que": "«man-hating» n → adj",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">androphobic</eng>",
+   "<eng class=\"n\">misandrist</eng>",
+   "<eng class=\"n\">misandrous</eng>",
+   "<cat class=\"adj\" feminine=\"andròfoba\">andròfob</cat>",
+   "<cat class=\"adj\" feminine=\"misàndrica\">misàndric</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">man-hating</eng>",
+  "nova": "<eng class=\"adj\">man-hating</eng>"
+ },
+ {
+  "id": "R0042",
+  "tipus": "D05 POS",
+  "que": "«misandrist» n → adj",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">androphobic</eng>",
+   "<eng class=\"n\">man-hating</eng>",
+   "<eng class=\"n\">misandrous</eng>",
+   "<cat class=\"adj\" feminine=\"andròfoba\">andròfob</cat>",
+   "<cat class=\"adj\" feminine=\"misàndrica\">misàndric</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">misandrist</eng>",
+  "nova": "<eng class=\"adj\">misandrist</eng>"
+ },
+ {
+  "id": "R0042",
+  "tipus": "D05 POS",
+  "que": "«misandrous» n → adj",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">androphobic</eng>",
+   "<eng class=\"n\">man-hating</eng>",
+   "<eng class=\"n\">misandrist</eng>",
+   "<cat class=\"adj\" feminine=\"andròfoba\">andròfob</cat>",
+   "<cat class=\"adj\" feminine=\"misàndrica\">misàndric</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">misandrous</eng>",
+  "nova": "<eng class=\"adj\">misandrous</eng>"
+ },
+ {
+  "id": "R0050",
+  "tipus": "correcció v4",
+  "que": "correcció de la v4",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">hungry</eng>",
+   "<cat class=\"adj\" feminine=\"afamada\">afamat</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\" feminine=\"famolenca\">famolenc</eng>",
+  "nova": "<cat class=\"adj\" feminine=\"famolenca\">famolenc</cat>"
+ },
+ {
+  "id": "R0051",
+  "tipus": "D08 regió",
+  "que": "«medieval» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">mediaeval</eng>",
+   "<cat class=\"adj\">medieval</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\" primary=\"yes\">medieval</eng>",
+  "nova": "<eng class=\"adj\" primary=\"yes\" tags=\"US\">medieval</eng>"
+ },
+ {
+  "id": "R0051",
+  "tipus": "D08 regió",
+  "que": "«mediaeval» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\" primary=\"yes\">medieval</eng>",
+   "<cat class=\"adj\">medieval</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">mediaeval</eng>",
+  "nova": "<eng class=\"adj\" tags=\"UK\">mediaeval</eng>"
+ },
+ {
+  "id": "R0052",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«sulfurous» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">acerb</eng>",
+   "<eng class=\"adj\">acerbic</eng>",
+   "<eng class=\"adj\">acid</eng>",
+   "<eng class=\"adj\">acrid</eng>",
+   "<eng class=\"adj\">bitter</eng>",
+   "<eng class=\"adj\">blistering</eng>",
+   "<eng class=\"adj\">caustic</eng>",
+   "<eng class=\"adj\">sulphurous</eng>",
+   "<cat class=\"adj\" feminine=\"àcida\">àcid</cat>",
+   "<cat class=\"adj\">acre</cat>",
+   "<cat class=\"adj\" feminine=\"amarga\">amarg</cat>",
+   "<cat class=\"adj\" feminine=\"aspra\">aspre</cat>",
+   "<cat class=\"adj\" feminine=\"càustica\">càustic</cat>",
+   "<cat class=\"adj\" feminine=\"corrosiva\">corrosiu</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">sulfurous</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">sulfurous</eng>"
+ },
+ {
+  "id": "R0053",
+  "tipus": "D08 regió",
+  "que": "«aeolian» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">eolian</eng>",
+   "<cat class=\"adj\" feminine=\"eòlica\">eòlic</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">aeolian</eng>",
+  "nova": "<eng class=\"adj\" tags=\"UK\">aeolian</eng>"
+ },
+ {
+  "id": "R0053",
+  "tipus": "D08 regió",
+  "que": "«eolian» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">aeolian</eng>",
+   "<cat class=\"adj\" feminine=\"eòlica\">eòlic</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">eolian</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">eolian</eng>"
+ },
+ {
+  "id": "R0055",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«libelous» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">calumniatory</eng>",
+   "<eng class=\"adj\">calumnious</eng>",
+   "<eng class=\"adj\">defamatory</eng>",
+   "<eng class=\"adj\">denigrative</eng>",
+   "<eng class=\"adj\">denigrating</eng>",
+   "<eng class=\"adj\">denigratory</eng>",
+   "<eng class=\"adj\">libellous</eng>",
+   "<eng class=\"adj\">slanderous</eng>",
+   "<cat class=\"adj\" feminine=\"calumniadora\">calumniador</cat>",
+   "<cat class=\"adj\" feminine=\"calumniosa\">calumniós</cat>",
+   "<cat class=\"adj\" feminine=\"denigradora\">denigrador</cat>",
+   "<cat class=\"adj\">denigrant</cat>",
+   "<cat class=\"adj\" feminine=\"denigratòria\">denigratori</cat>",
+   "<cat class=\"adj\" feminine=\"difamadora\">difamador</cat>",
+   "<cat class=\"adj\" feminine=\"difamatòria\">difamatori</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">libelous</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">libelous</eng>"
+ },
+ {
+  "id": "R0058",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«matte» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">flat</eng>",
+   "<eng class=\"adj\">mat</eng>",
+   "<eng class=\"adj\">matt</eng>",
+   "<eng class=\"adj\">matted</eng>",
+   "<cat class=\"adj\">mat</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">matte</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">matte</eng>"
+ },
+ {
+  "id": "R0059",
+  "tipus": "D08 regió",
+  "que": "«meager» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">meagre</eng>",
+   "<eng class=\"adj\">meagerly</eng>",
+   "<eng class=\"adj\">stingy</eng>",
+   "<eng class=\"adj\">scrimpy</eng>",
+   "<eng class=\"adj\">scanty</eng>",
+   "<eng class=\"adj\">exiguous</eng>",
+   "<cat class=\"adj\" feminine=\"escassa\">escàs</cat>",
+   "<cat class=\"adj\" feminine=\"exigua\">exigu</cat>",
+   "<cat class=\"adj\" feminine=\"raquítica\">raquític</cat>",
+   "<cat class=\"adj\" feminine=\"minsa\">minso</cat>",
+   "<cat class=\"adj\" feminine=\"lleugera\">lleuger</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">meager</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">meager</eng>"
+ },
+ {
+  "id": "R0059",
+  "tipus": "D08 regió",
+  "que": "«meagre» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">meager</eng>",
+   "<eng class=\"adj\">meagerly</eng>",
+   "<eng class=\"adj\">stingy</eng>",
+   "<eng class=\"adj\">scrimpy</eng>",
+   "<eng class=\"adj\">scanty</eng>",
+   "<eng class=\"adj\">exiguous</eng>",
+   "<cat class=\"adj\" feminine=\"escassa\">escàs</cat>",
+   "<cat class=\"adj\" feminine=\"exigua\">exigu</cat>",
+   "<cat class=\"adj\" feminine=\"raquítica\">raquític</cat>",
+   "<cat class=\"adj\" feminine=\"minsa\">minso</cat>",
+   "<cat class=\"adj\" feminine=\"lleugera\">lleuger</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">meagre</eng>",
+  "nova": "<eng class=\"adj\" tags=\"UK\">meagre</eng>"
+ },
+ {
+  "id": "R0069",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «magre»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">scraggy</eng>",
+   "<eng class=\"adj\">boney</eng>",
+   "<eng class=\"adj\">scrawny</eng>",
+   "<eng class=\"adj\">skinny</eng>",
+   "<eng class=\"adj\">underweight</eng>",
+   "<eng class=\"adj\">weedy</eng>",
+   "<eng class=\"adj\">gaunt</eng>",
+   "<eng class=\"adj\">haggard</eng>",
+   "<eng class=\"adj\">pinched</eng>",
+   "<cat class=\"adj\" feminine=\"demacrada\">demacrat</cat>",
+   "<cat class=\"adj\" feminine=\"descarnada\">descarnat</cat>",
+   "<cat class=\"adj\" feminine=\"escanyolida\">escanyolit</cat>",
+   "<cat class=\"adj\" feminine=\"escarransida\">escarransit</cat>",
+   "<cat class=\"adj\" feminine=\"esquelètica\">esquelètic</cat>",
+   "<cat class=\"adj\" feminine=\"consumida\">consumit</cat>",
+   "<cat class=\"adj\" feminine=\"ossuda\">ossut</cat>",
+   "<cat class=\"adj\" feminine=\"raquítica\">raquític</cat>",
+   "<cat class=\"adj\" feminine=\"resseca\">ressec</cat>",
+   "<cat class=\"adj\" feminine=\"seca\">sec</cat>",
+   "<cat class=\"adj\" feminine=\"xuclada\">xuclat</cat>",
+   "<cat class=\"adj\" feminine=\"flaca\">flac</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"adj\" feminine=\"magra\">magre</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0079",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «pròsper»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">successful</eng>",
+   "<cat class=\"adj\" feminine=\"afortunada\">afortunat</cat>",
+   "<cat class=\"adj\" feminine=\"prosperosa\">prosperós</cat>",
+   "<cat class=\"adj\" feminine=\"venturosa\">venturós</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"adj\" feminine=\"pròspera\">pròsper</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0084",
+  "tipus": "D08 regió",
+  "que": "«aeonian» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">ageless</eng>",
+   "<eng class=\"adj\">eonian</eng>",
+   "<eng class=\"adj\">eternal</eng>",
+   "<eng class=\"adj\">everlasting</eng>",
+   "<eng class=\"adj\">perpetual</eng>",
+   "<eng class=\"adj\">unending</eng>",
+   "<eng class=\"adj\">unceasing</eng>",
+   "<cat class=\"adj\" feminine=\"eterna\">etern</cat>",
+   "<cat class=\"adj\">inacabable</cat>",
+   "<cat class=\"adj\">interminable</cat>",
+   "<cat class=\"adj\" feminine=\"perpètua\">perpetu</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">aeonian</eng>",
+  "nova": "<eng class=\"adj\" tags=\"UK\">aeonian</eng>"
+ },
+ {
+  "id": "R0084",
+  "tipus": "D08 regió",
+  "que": "«eonian» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">ageless</eng>",
+   "<eng class=\"adj\">aeonian</eng>",
+   "<eng class=\"adj\">eternal</eng>",
+   "<eng class=\"adj\">everlasting</eng>",
+   "<eng class=\"adj\">perpetual</eng>",
+   "<eng class=\"adj\">unending</eng>",
+   "<eng class=\"adj\">unceasing</eng>",
+   "<cat class=\"adj\" feminine=\"eterna\">etern</cat>",
+   "<cat class=\"adj\">inacabable</cat>",
+   "<cat class=\"adj\">interminable</cat>",
+   "<cat class=\"adj\" feminine=\"perpètua\">perpetu</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">eonian</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">eonian</eng>"
+ },
+ {
+  "id": "R0086",
+  "tipus": "D08 regió",
+  "que": "«Greco-Roman» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">Graeco-Roman</eng>",
+   "<cat class=\"adj\" feminine=\"grecoromana\">grecoromà</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">Greco-Roman</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">Greco-Roman</eng>"
+ },
+ {
+  "id": "R0086",
+  "tipus": "D08 regió",
+  "que": "«Graeco-Roman» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">Greco-Roman</eng>",
+   "<cat class=\"adj\" feminine=\"grecoromana\">grecoromà</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">Graeco-Roman</eng>",
+  "nova": "<eng class=\"adj\" tags=\"UK\">Graeco-Roman</eng>"
+ },
+ {
+  "id": "R0088",
+  "tipus": "D08 regió",
+  "que": "«ecumenical» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">worldwide</eng>",
+   "<eng class=\"adj\">world-wide</eng>",
+   "<eng class=\"adj\">global</eng>",
+   "<eng class=\"adj\">general</eng>",
+   "<eng class=\"adj\">cosmopolitan</eng>",
+   "<eng class=\"adj\">planetary</eng>",
+   "<eng class=\"adj\">universal</eng>",
+   "<eng class=\"n\" tags=\"attributive\">world</eng>",
+   "<eng class=\"adj\" tags=\"old\">oecumenical</eng>",
+   "<cat class=\"adj\">internacional</cat>",
+   "<cat class=\"adj\">mundial</cat>",
+   "<cat class=\"adj\">universal</cat>",
+   "<cat class=\"adj\" feminine=\"planetària\">planetari</cat>",
+   "<cat class=\"adj\">global</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">ecumenical</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">ecumenical</eng>"
+ },
+ {
+  "id": "R0088",
+  "tipus": "D08 regió",
+  "que": "«oecumenical» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">worldwide</eng>",
+   "<eng class=\"adj\">world-wide</eng>",
+   "<eng class=\"adj\">global</eng>",
+   "<eng class=\"adj\">general</eng>",
+   "<eng class=\"adj\">cosmopolitan</eng>",
+   "<eng class=\"adj\">planetary</eng>",
+   "<eng class=\"adj\">universal</eng>",
+   "<eng class=\"n\" tags=\"attributive\">world</eng>",
+   "<eng class=\"adj\">ecumenical</eng>",
+   "<cat class=\"adj\">internacional</cat>",
+   "<cat class=\"adj\">mundial</cat>",
+   "<cat class=\"adj\">universal</cat>",
+   "<cat class=\"adj\" feminine=\"planetària\">planetari</cat>",
+   "<cat class=\"adj\">global</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\" tags=\"old\">oecumenical</eng>",
+  "nova": "<eng class=\"adj\" tags=\"old UK\">oecumenical</eng>"
+ },
+ {
+  "id": "R0089",
+  "tipus": "D08 regió",
+  "que": "«standardized» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">exchangeable</eng>",
+   "<eng class=\"adj\">interchangeable</eng>",
+   "<eng class=\"adj\">similar</eng>",
+   "<eng class=\"adj\">standardised</eng>",
+   "<cat class=\"adj\">intercanviable</cat>",
+   "<cat class=\"adj\">permutable</cat>",
+   "<cat class=\"adj\">reemplaçable</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">standardized</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">standardized</eng>"
+ },
+ {
+  "id": "R0089",
+  "tipus": "D08 regió",
+  "que": "«standardised» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">exchangeable</eng>",
+   "<eng class=\"adj\">interchangeable</eng>",
+   "<eng class=\"adj\">similar</eng>",
+   "<eng class=\"adj\">standardized</eng>",
+   "<cat class=\"adj\">intercanviable</cat>",
+   "<cat class=\"adj\">permutable</cat>",
+   "<cat class=\"adj\">reemplaçable</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">standardised</eng>",
+  "nova": "<eng class=\"adj\" tags=\"UK\">standardised</eng>"
+ },
+ {
+  "id": "R0090",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«marvelous» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">fantastic</eng>",
+   "<eng class=\"adj\">grand</eng>",
+   "<eng class=\"adj\">howling</eng>",
+   "<eng class=\"adj\">marvellous</eng>",
+   "<eng class=\"adj\">rattling</eng>",
+   "<eng class=\"adj\">terrific</eng>",
+   "<eng class=\"adj\">tremendous</eng>",
+   "<eng class=\"adj\">wonderful</eng>",
+   "<eng class=\"adj\">wondrous</eng>",
+   "<cat class=\"adj\">brutal</cat>",
+   "<cat class=\"adj\" feminine=\"clamorosa\">clamorós</cat>",
+   "<cat class=\"adj\">espaterrant</cat>",
+   "<cat class=\"adj\" feminine=\"estupenda\">estupend</cat>",
+   "<cat class=\"adj\" feminine=\"extraordinària\">extraordinari</cat>",
+   "<cat class=\"adj\" feminine=\"fantàstica\">fantàstic</cat>",
+   "<cat class=\"adj\">fenomenal</cat>",
+   "<cat class=\"adj\">formidable</cat>",
+   "<cat class=\"adj\">genial</cat>",
+   "<cat class=\"adj\" feminine=\"magnífica\">magnífic</cat>",
+   "<cat class=\"adj\" feminine=\"meravellosa\">meravellós</cat>",
+   "<cat class=\"adj\">sensacional</cat>",
+   "<cat class=\"adj\" feminine=\"tremenda\">tremend</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">marvelous</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">marvelous</eng>"
+ },
+ {
+  "id": "R0093",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «sensat»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">sensible</eng>",
+   "<cat class=\"adj\" feminine=\"assenyada\">assenyat</cat>",
+   "<cat class=\"adj\" feminine=\"entenimentada\">entenimentat</cat>",
+   "<cat class=\"adj\" feminine=\"judiciosa\">judiciós</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"adj\" feminine=\"sensata\">sensat</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0099",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «malgirbat»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\" tags=\"UK\">dishevelled</eng>",
+   "<eng class=\"adj\" tags=\"US\">disheveled</eng>",
+   "<eng class=\"adj\">frowzled</eng>",
+   "<eng class=\"adj\">rumpled</eng>",
+   "<cat class=\"adj\" feminine=\"desmanegada\">desmanegat</cat>",
+   "<cat class=\"adj\" feminine=\"mal vestida\">mal vestit</cat>",
+   "<cat class=\"adj\" feminine=\"deixada\">deixat</cat>",
+   "<cat class=\"adj\" feminine=\"malforjada\">malforjat</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"adj\" feminine=\"malgirbada\">malgirbat</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0110",
+  "tipus": "D08 regió",
+  "que": "«primeval» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">primal</eng>",
+   "<eng class=\"adj\">primaeval</eng>",
+   "<eng class=\"adj\">primordial</eng>",
+   "<cat class=\"adj\" feminine=\"primitiva\">primitiu</cat>",
+   "<cat class=\"adj\" feminine=\"originària\">originari</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">primeval</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">primeval</eng>"
+ },
+ {
+  "id": "R0110",
+  "tipus": "D08 regió",
+  "que": "«primaeval» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">primal</eng>",
+   "<eng class=\"adj\">primeval</eng>",
+   "<eng class=\"adj\">primordial</eng>",
+   "<cat class=\"adj\" feminine=\"primitiva\">primitiu</cat>",
+   "<cat class=\"adj\" feminine=\"originària\">originari</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">primaeval</eng>",
+  "nova": "<eng class=\"adj\" tags=\"UK\">primaeval</eng>"
+ },
+ {
+  "id": "R0122",
+  "tipus": "D08 regió",
+  "que": "«shriveled» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">shrivelled</eng>",
+   "<eng class=\"adj\">shrunken</eng>",
+   "<eng class=\"adj\">withered</eng>",
+   "<eng class=\"adj\">wizen</eng>",
+   "<eng class=\"adj\">wizened</eng>",
+   "<cat class=\"adj\" feminine=\"arrugada\">arrugat</cat>",
+   "<cat class=\"adj\" feminine=\"debilitada\">debilitat</cat>",
+   "<cat class=\"adj\" feminine=\"fluixa\">fluix</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">shriveled</eng>",
+  "nova": "<eng class=\"adj\" tags=\"US\">shriveled</eng>"
+ },
+ {
+  "id": "R0122",
+  "tipus": "D08 regió",
+  "que": "«shrivelled» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"adj\">shriveled</eng>",
+   "<eng class=\"adj\">shrunken</eng>",
+   "<eng class=\"adj\">withered</eng>",
+   "<eng class=\"adj\">wizen</eng>",
+   "<eng class=\"adj\">wizened</eng>",
+   "<cat class=\"adj\" feminine=\"arrugada\">arrugat</cat>",
+   "<cat class=\"adj\" feminine=\"debilitada\">debilitat</cat>",
+   "<cat class=\"adj\" feminine=\"fluixa\">fluix</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">shrivelled</eng>",
+  "nova": "<eng class=\"adj\" tags=\"UK\">shrivelled</eng>"
+ },
+ {
+  "id": "R0167",
+  "tipus": "D17 tags",
+  "que": "tags «argot» → «slang»",
+  "origen": "automàtic",
+  "context": [
+   "<cat class=\"expr\">perdre els estreps</cat>",
+   "<cat class=\"v\" grammar=\"intr_pron\">empipar-se</cat>",
+   "<cat class=\"v\" grammar=\"intr_pron\" tags=\"vulgar\">emprenyar-se</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"expr\" tags=\"argot\">go ballistic</eng>",
+  "nova": "<eng class=\"expr\" tags=\"slang\">go ballistic</eng>"
+ },
+ {
+  "id": "R0175",
+  "tipus": "D08 regió",
+  "que": "«encyclopedism» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">encyclopaedism</eng>",
+   "<cat class=\"m\">enciclopedisme</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" primary=\"yes\">encyclopedism</eng>",
+  "nova": "<eng class=\"n\" primary=\"yes\" tags=\"US\">encyclopedism</eng>"
+ },
+ {
+  "id": "R0175",
+  "tipus": "D08 regió",
+  "que": "«encyclopaedism» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">encyclopedism</eng>",
+   "<cat class=\"m\">enciclopedisme</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">encyclopaedism</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">encyclopaedism</eng>"
+ },
+ {
+  "id": "R0177",
+  "tipus": "D08 regió",
+  "que": "«paleobiology» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">palaeobiology</eng>",
+   "<cat class=\"f\">paleobiologia</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" primary=\"yes\">paleobiology</eng>",
+  "nova": "<eng class=\"n\" primary=\"yes\" tags=\"US\">paleobiology</eng>"
+ },
+ {
+  "id": "R0177",
+  "tipus": "D08 regió",
+  "que": "«palaeobiology» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">paleobiology</eng>",
+   "<cat class=\"f\">paleobiologia</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">palaeobiology</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">palaeobiology</eng>"
+ },
+ {
+  "id": "R0178",
+  "tipus": "D08 regió",
+  "que": "«paleogeography» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">palaeogeography</eng>",
+   "<cat class=\"f\">paleogeografia</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" primary=\"yes\">paleogeography</eng>",
+  "nova": "<eng class=\"n\" primary=\"yes\" tags=\"US\">paleogeography</eng>"
+ },
+ {
+  "id": "R0178",
+  "tipus": "D08 regió",
+  "que": "«palaeogeography» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">paleogeography</eng>",
+   "<cat class=\"f\">paleogeografia</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">palaeogeography</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">palaeogeography</eng>"
+ },
+ {
+  "id": "R0179",
+  "tipus": "D08 regió",
+  "que": "«paleozoology» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">palaeozoology</eng>",
+   "<cat class=\"f\">paleozoologia</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" primary=\"yes\">paleozoology</eng>",
+  "nova": "<eng class=\"n\" primary=\"yes\" tags=\"US\">paleozoology</eng>"
+ },
+ {
+  "id": "R0179",
+  "tipus": "D08 regió",
+  "que": "«palaeozoology» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">paleozoology</eng>",
+   "<cat class=\"f\">paleozoologia</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">palaeozoology</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">palaeozoology</eng>"
+ },
+ {
+  "id": "R0182",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«reflection» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">thought</eng>",
+   "<eng class=\"n\" tags=\"old\">reflexion</eng>",
+   "<cat class=\"f\">reflexió</cat>",
+   "<cat class=\"f\">consideració</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">reflection</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">reflection</eng>"
+ },
+ {
+  "id": "R0184",
+  "tipus": "D08 regió",
+  "que": "«haematite» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">hematite</eng>",
+   "<cat class=\"f\">hematites</cat>",
+   "<cat class=\"m\">oligist</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">haematite</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">haematite</eng>"
+ },
+ {
+  "id": "R0184",
+  "tipus": "D08 regió",
+  "que": "«hematite» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">haematite</eng>",
+   "<cat class=\"f\">hematites</cat>",
+   "<cat class=\"m\">oligist</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">hematite</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">hematite</eng>"
+ },
+ {
+  "id": "R0190",
+  "tipus": "D08 regió",
+  "que": "«epilogue» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" tags=\"rare\">epilog</eng>",
+   "<cat class=\"m\">epíleg</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" primary=\"yes\">epilogue</eng>",
+  "nova": "<eng class=\"n\" primary=\"yes\" tags=\"UK\">epilogue</eng>"
+ },
+ {
+  "id": "R0190",
+  "tipus": "D08 regió",
+  "que": "«epilog» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">epilogue</eng>",
+   "<cat class=\"m\">epíleg</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" tags=\"rare\">epilog</eng>",
+  "nova": "<eng class=\"n\" tags=\"rare US\">epilog</eng>"
+ },
+ {
+  "id": "R0192",
+  "tipus": "D08 regió",
+  "que": "«chameleon» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">chamaeleon</eng>",
+   "<cat class=\"m\">camaleó</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" primary=\"yes\">chameleon</eng>",
+  "nova": "<eng class=\"n\" primary=\"yes\" tags=\"US\">chameleon</eng>"
+ },
+ {
+  "id": "R0192",
+  "tipus": "D08 regió",
+  "que": "«chamaeleon» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">chameleon</eng>",
+   "<cat class=\"m\">camaleó</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">chamaeleon</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">chamaeleon</eng>"
+ },
+ {
+  "id": "R0194",
+  "tipus": "D08 regió",
+  "que": "«bister» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">bistre</eng>",
+   "<cat class=\"m\">bistre</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" primary=\"yes\">bister</eng>",
+  "nova": "<eng class=\"n\" primary=\"yes\" tags=\"US\">bister</eng>"
+ },
+ {
+  "id": "R0194",
+  "tipus": "D08 regió",
+  "que": "«bistre» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">bister</eng>",
+   "<cat class=\"m\">bistre</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">bistre</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">bistre</eng>"
+ },
+ {
+  "id": "R0198",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «amígdala»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">tonsil</eng>",
+   "<eng class=\"n\">tonsilla</eng>",
+   "<cat class=\"f\">tonsil·la</cat>",
+   "<cat class=\"f\" tags=\"impròpiament\">glàndula</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"f\">amígdala</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0204",
+  "tipus": "D08 regió",
+  "que": "«feminization» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" tags=\"UK\">feminisation</eng>",
+   "<cat class=\"f\">feminització</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" tags=\"UK\">feminization</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK US\">feminization</eng>"
+ },
+ {
+  "id": "R0206",
+  "tipus": "D08 regió",
+  "que": "«paean» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">encomium</eng>",
+   "<eng class=\"n\">eulogy</eng>",
+   "<eng class=\"n\">panegyric</eng>",
+   "<eng class=\"n\">pean</eng>",
+   "<cat class=\"f\">apologia</cat>",
+   "<cat class=\"m\">elogi</cat>",
+   "<cat class=\"m\">encomi</cat>",
+   "<cat class=\"m\">panegíric</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">paean</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">paean</eng>"
+ },
+ {
+  "id": "R0206",
+  "tipus": "D08 regió",
+  "que": "«pean» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">encomium</eng>",
+   "<eng class=\"n\">eulogy</eng>",
+   "<eng class=\"n\">panegyric</eng>",
+   "<eng class=\"n\">paean</eng>",
+   "<cat class=\"f\">apologia</cat>",
+   "<cat class=\"m\">elogi</cat>",
+   "<cat class=\"m\">encomi</cat>",
+   "<cat class=\"m\">panegíric</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">pean</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">pean</eng>"
+ },
+ {
+  "id": "R0224",
+  "tipus": "D08 regió",
+  "que": "«caroler» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">caroller</eng>",
+   "<eng class=\"n\">carol singer</eng>",
+   "<cat class=\"m\" feminine=\"cantora de nadales\">cantor de nadales</cat>",
+   "<cat class=\"mf\">cantaire de nadales</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">caroler</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">caroler</eng>"
+ },
+ {
+  "id": "R0224",
+  "tipus": "D08 regió",
+  "que": "«caroller» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">caroler</eng>",
+   "<eng class=\"n\">carol singer</eng>",
+   "<cat class=\"m\" feminine=\"cantora de nadales\">cantor de nadales</cat>",
+   "<cat class=\"mf\">cantaire de nadales</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">caroller</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">caroller</eng>"
+ },
+ {
+  "id": "R0236",
+  "tipus": "D08 regió",
+  "que": "«eon» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">aeon</eng>",
+   "<cat class=\"m\">eó</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">eon</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">eon</eng>"
+ },
+ {
+  "id": "R0236",
+  "tipus": "D08 regió",
+  "que": "«aeon» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">eon</eng>",
+   "<cat class=\"m\">eó</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">aeon</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">aeon</eng>"
+ },
+ {
+  "id": "R0239",
+  "tipus": "D08 regió",
+  "que": "«eon» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">aeon</eng>",
+   "<cat class=\"m\">eó</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">eon</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">eon</eng>"
+ },
+ {
+  "id": "R0239",
+  "tipus": "D08 regió",
+  "que": "«aeon» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">eon</eng>",
+   "<cat class=\"m\">eó</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">aeon</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">aeon</eng>"
+ },
+ {
+  "id": "R0245",
+  "tipus": "D08 regió",
+  "que": "«Paleolithic» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">Paleolithic Age</eng>",
+   "<eng class=\"n\">Paleolithic Era</eng>",
+   "<eng class=\"n\">Paleolithic period</eng>",
+   "<eng class=\"n\">Palaeolithic</eng>",
+   "<cat class=\"m\">paleolític</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">Paleolithic</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">Paleolithic</eng>"
+ },
+ {
+  "id": "R0245",
+  "tipus": "D08 regió",
+  "que": "«Palaeolithic» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">Paleolithic Age</eng>",
+   "<eng class=\"n\">Paleolithic Era</eng>",
+   "<eng class=\"n\">Paleolithic period</eng>",
+   "<eng class=\"n\">Paleolithic</eng>",
+   "<cat class=\"m\">paleolític</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">Palaeolithic</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">Palaeolithic</eng>"
+ },
+ {
+  "id": "R0248",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«accouterments» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">accessory</eng>",
+   "<eng class=\"n\">complement</eng>",
+   "<eng class=\"pl_n\" tags=\"formal\">accoutrements</eng>",
+   "<cat class=\"mp\">complements</cat>",
+   "<cat class=\"mp\">accessoris</cat>",
+   "<cat class=\"mp\">elements</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"pl_n\" tags=\"formal\">accouterments</eng>",
+  "nova": "<eng class=\"pl_n\" tags=\"formal US\">accouterments</eng>"
+ },
+ {
+  "id": "R0254",
+  "tipus": "D08 regió",
+  "que": "«aegis» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">breastplate</eng>",
+   "<eng class=\"n\">egis</eng>",
+   "<cat class=\"f\">cuirassa</cat>",
+   "<cat class=\"m\">plastró</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">aegis</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">aegis</eng>"
+ },
+ {
+  "id": "R0254",
+  "tipus": "D08 regió",
+  "que": "«egis» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">aegis</eng>",
+   "<eng class=\"n\">breastplate</eng>",
+   "<cat class=\"f\">cuirassa</cat>",
+   "<cat class=\"m\">plastró</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">egis</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">egis</eng>"
+ },
+ {
+  "id": "R0258",
+  "tipus": "D08 regió",
+  "que": "«parceling» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">allotment</eng>",
+   "<eng class=\"n\">apportionment</eng>",
+   "<eng class=\"n\">apportioning</eng>",
+   "<eng class=\"n\">allocation</eng>",
+   "<eng class=\"n\">parcelling</eng>",
+   "<eng class=\"n\">assignation</eng>",
+   "<cat class=\"f\">erogació</cat>",
+   "<cat class=\"m\">prorrateig</cat>",
+   "<cat class=\"f\">repartició</cat>",
+   "<cat class=\"m\">repartiment</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">parceling</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">parceling</eng>"
+ },
+ {
+  "id": "R0258",
+  "tipus": "D08 regió",
+  "que": "«parcelling» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">allotment</eng>",
+   "<eng class=\"n\">apportionment</eng>",
+   "<eng class=\"n\">apportioning</eng>",
+   "<eng class=\"n\">allocation</eng>",
+   "<eng class=\"n\">parceling</eng>",
+   "<eng class=\"n\">assignation</eng>",
+   "<cat class=\"f\">erogació</cat>",
+   "<cat class=\"m\">prorrateig</cat>",
+   "<cat class=\"f\">repartició</cat>",
+   "<cat class=\"m\">repartiment</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">parcelling</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">parcelling</eng>"
+ },
+ {
+  "id": "R0259",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «amic»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">friend</eng>",
+   "<eng class=\"n\" tags=\"UK colloquial\">mate</eng>",
+   "<eng class=\"n\" tags=\"US colloquial\">buddy</eng>",
+   "<cat class=\"m\" feminine=\"companya\">company</cat>",
+   "<cat class=\"m\" feminine=\"companyona\">companyó</cat>",
+   "<cat class=\"mf\">col·lega</cat>",
+   "<cat class=\"f\">amistat</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"m\" feminine=\"amiga\">amic</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0263",
+  "tipus": "D06 gènere",
+  "que": "«talent» f → m",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">appetite</eng>",
+   "<eng class=\"n\">appetency</eng>",
+   "<eng class=\"n\">appetence</eng>",
+   "<cat class=\"m\">apetit</cat>",
+   "<cat class=\"f\">gana</cat>",
+   "<cat class=\"f\">apetència</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"f\">talent</cat>",
+  "nova": "<cat class=\"m\">talent</cat>"
+ },
+ {
+  "id": "R0284",
+  "tipus": "D08 regió",
+  "que": "«biocenose» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">biocenosis</eng>",
+   "<eng class=\"n\">biocoenose</eng>",
+   "<eng class=\"n\">biocoenosis</eng>",
+   "<eng class=\"n\">biotic community</eng>",
+   "<cat class=\"f\">comunitat biòtica</cat>",
+   "<cat class=\"f\">biocenosi</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">biocenose</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">biocenose</eng>"
+ },
+ {
+  "id": "R0284",
+  "tipus": "D08 regió",
+  "que": "«biocoenose» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">biocenose</eng>",
+   "<eng class=\"n\">biocenosis</eng>",
+   "<eng class=\"n\">biocoenosis</eng>",
+   "<eng class=\"n\">biotic community</eng>",
+   "<cat class=\"f\">comunitat biòtica</cat>",
+   "<cat class=\"f\">biocenosi</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">biocoenose</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">biocoenose</eng>"
+ },
+ {
+  "id": "R0285",
+  "tipus": "D08 regió",
+  "que": "«biocenosis» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">biocenose</eng>",
+   "<eng class=\"n\">biocoenose</eng>",
+   "<eng class=\"n\">biocoenosis</eng>",
+   "<eng class=\"n\">biotic community</eng>",
+   "<cat class=\"f\">comunitat biòtica</cat>",
+   "<cat class=\"f\">biocenosi</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">biocenosis</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">biocenosis</eng>"
+ },
+ {
+  "id": "R0285",
+  "tipus": "D08 regió",
+  "que": "«biocoenosis» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">biocenose</eng>",
+   "<eng class=\"n\">biocenosis</eng>",
+   "<eng class=\"n\">biocoenose</eng>",
+   "<eng class=\"n\">biotic community</eng>",
+   "<cat class=\"f\">comunitat biòtica</cat>",
+   "<cat class=\"f\">biocenosi</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">biocoenosis</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">biocoenosis</eng>"
+ },
+ {
+  "id": "R0286",
+  "tipus": "D08 regió",
+  "que": "«biogeocenosis» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">biotic subsystem</eng>",
+   "<eng class=\"n\">biogeocoenosis</eng>",
+   "<eng class=\"n\">ecosystem</eng>",
+   "<cat class=\"f\">biogeocenosi</cat>",
+   "<cat class=\"m\">ecosistema</cat>",
+   "<cat class=\"m\">sistema ecològic</cat>",
+   "<cat class=\"m\">subsistema biòtic</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">biogeocenosis</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">biogeocenosis</eng>"
+ },
+ {
+  "id": "R0286",
+  "tipus": "D08 regió",
+  "que": "«biogeocoenosis» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">biotic subsystem</eng>",
+   "<eng class=\"n\">biogeocenosis</eng>",
+   "<eng class=\"n\">ecosystem</eng>",
+   "<cat class=\"f\">biogeocenosi</cat>",
+   "<cat class=\"m\">ecosistema</cat>",
+   "<cat class=\"m\">sistema ecològic</cat>",
+   "<cat class=\"m\">subsistema biòtic</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">biogeocoenosis</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">biogeocoenosis</eng>"
+ },
+ {
+  "id": "R0301",
+  "tipus": "D03 typo",
+  "que": "«sublaterna» → «subalterna»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">sidekick</eng>",
+   "<eng class=\"n\">sidekicker</eng>",
+   "<cat class=\"mf\">ajudant</cat>",
+   "<cat class=\"m\" feminine=\"subordinada\">subordinat</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"m\" feminine=\"sublaterna\">subaltern</cat>",
+  "nova": "<cat class=\"m\" feminine=\"subalterna\">subaltern</cat>"
+ },
+ {
+  "id": "R0310",
+  "tipus": "D08 regió",
+  "que": "«dialing» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">calling</eng>",
+   "<eng class=\"n\">dialling</eng>",
+   "<cat class=\"m\">marcatge</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">dialing</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">dialing</eng>"
+ },
+ {
+  "id": "R0310",
+  "tipus": "D08 regió",
+  "que": "«dialling» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">calling</eng>",
+   "<eng class=\"n\">dialing</eng>",
+   "<cat class=\"m\">marcatge</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">dialling</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">dialling</eng>"
+ },
+ {
+  "id": "R0369",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «paner»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"pl_n\">buttocks</eng>",
+   "<eng class=\"pl_n\">nates</eng>",
+   "<eng class=\"n\" tags=\"UK\">bottom</eng>",
+   "<eng class=\"n\" tags=\"French\">derriere</eng>",
+   "<eng class=\"n\" tags=\"French\">derrière</eng>",
+   "<eng class=\"n\">fundament</eng>",
+   "<eng class=\"n\">hind end</eng>",
+   "<eng class=\"n\">posterior</eng>",
+   "<eng class=\"n\">rump</eng>",
+   "<eng class=\"n\">stern</eng>",
+   "<eng class=\"n\" tags=\"formal\">seat</eng>",
+   "<eng class=\"n\" tags=\"US informal\">butt</eng>",
+   "<eng class=\"pl_n\" tags=\"US slang\">buns</eng>",
+   "<eng class=\"n\" tags=\"UK informal\">bum</eng>",
+   "<eng class=\"n\" tags=\"informal\">rear</eng>",
+   "<eng class=\"n\" tags=\"UK slang\">arse</eng>",
+   "<eng class=\"n\" tags=\"US informal\">duff</eng>",
+   "<eng class=\"n\" tags=\"US informal\">fanny</eng>",
+   "<eng class=\"n\" tags=\"US informal\">keister</eng>",
+   "<eng class=\"n\" tags=\"US informal\">tush</eng>",
+   "<eng class=\"n\" tags=\"US slang\">ass</eng>",
+   "<eng class=\"n\" tags=\"US informal\">can</eng>",
+   "<eng class=\"n\" tags=\"informal\">backside</eng>",
+   "<eng class=\"n\" tags=\"informal\">behind</eng>",
+   "<eng class=\"n\" tags=\"informal\">rear end</eng>",
+   "<eng class=\"n\" tags=\"US informal\">tail end</eng>",
+   "<eng class=\"n\" tags=\"US informal\">tail</eng>",
+   "<cat class=\"m\">cul</cat>",
+   "<cat class=\"m\">darrere</cat>",
+   "<cat class=\"fp\">natges</cat>",
+   "<cat class=\"f\">natgera</cat>",
+   "<cat class=\"fp\">anques</cat>",
+   "<cat class=\"m\" tags=\"col·loquial\">tafanari</cat>",
+   "<cat class=\"m\" tags=\"col·loquial\">pandero</cat>",
+   "<cat class=\"f\" tags=\"col·loquial\">panera</cat>",
+   "<cat class=\"m\" tags=\"col·loquial\">pompis</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"m\" tags=\"col·loquial\">paner</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0383",
+  "tipus": "D08 regió",
+  "que": "«estrum» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">estrus</eng>",
+   "<eng class=\"n\">heat</eng>",
+   "<eng class=\"n\">oestrum</eng>",
+   "<eng class=\"n\">oestrus</eng>",
+   "<eng class=\"n\">rut</eng>",
+   "<cat class=\"m\">estre</cat>",
+   "<cat class=\"m\">zel</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">estrum</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">estrum</eng>"
+ },
+ {
+  "id": "R0383",
+  "tipus": "D08 regió",
+  "que": "«oestrum» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">estrum</eng>",
+   "<eng class=\"n\">estrus</eng>",
+   "<eng class=\"n\">heat</eng>",
+   "<eng class=\"n\">oestrus</eng>",
+   "<eng class=\"n\">rut</eng>",
+   "<cat class=\"m\">estre</cat>",
+   "<cat class=\"m\">zel</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">oestrum</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">oestrum</eng>"
+ },
+ {
+  "id": "R0384",
+  "tipus": "D08 regió",
+  "que": "«estrus» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">estrum</eng>",
+   "<eng class=\"n\">heat</eng>",
+   "<eng class=\"n\">oestrum</eng>",
+   "<eng class=\"n\">oestrus</eng>",
+   "<eng class=\"n\">rut</eng>",
+   "<cat class=\"m\">estre</cat>",
+   "<cat class=\"m\">zel</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">estrus</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">estrus</eng>"
+ },
+ {
+  "id": "R0384",
+  "tipus": "D08 regió",
+  "que": "«oestrus» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">estrum</eng>",
+   "<eng class=\"n\">estrus</eng>",
+   "<eng class=\"n\">heat</eng>",
+   "<eng class=\"n\">oestrum</eng>",
+   "<eng class=\"n\">rut</eng>",
+   "<cat class=\"m\">estre</cat>",
+   "<cat class=\"m\">zel</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">oestrus</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">oestrus</eng>"
+ },
+ {
+  "id": "R0400",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «persons of color»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"pl_n\" tags=\"UK\">people of colour</eng>",
+   "<eng class=\"pl_n\" tags=\"UK\">people of colour</eng>",
+   "<cat class=\"f\">gent de color</cat>",
+   "<cat class=\"fp\">persones de color</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"pl_n\" tags=\"US\">persons of color</eng>",
+  "nova": null
+ },
+ {
+  "id": "R0414",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«updraft» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">lift</eng>",
+   "<eng class=\"n\">updraught</eng>",
+   "<cat class=\"f\">ascendència</cat>",
+   "<cat class=\"m\">corrent ascendent</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">updraft</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">updraft</eng>"
+ },
+ {
+  "id": "R0416",
+  "tipus": "D08 regió",
+  "que": "«liter» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">litre</eng>",
+   "<eng class=\"n\">cubic decimeter</eng>",
+   "<eng class=\"n\">cubic decimetre</eng>",
+   "<eng class=\"n\" tags=\"abbreviation\">l</eng>",
+   "<cat class=\"m\">decímetre cúbic</cat>",
+   "<cat class=\"m\">litre</cat>",
+   "<cat class=\"m\" tags=\"abreviació\">l</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">liter</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">liter</eng>"
+ },
+ {
+  "id": "R0416",
+  "tipus": "D08 regió",
+  "que": "«litre» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">liter</eng>",
+   "<eng class=\"n\">cubic decimeter</eng>",
+   "<eng class=\"n\">cubic decimetre</eng>",
+   "<eng class=\"n\" tags=\"abbreviation\">l</eng>",
+   "<cat class=\"m\">decímetre cúbic</cat>",
+   "<cat class=\"m\">litre</cat>",
+   "<cat class=\"m\" tags=\"abreviació\">l</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">litre</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">litre</eng>"
+ },
+ {
+  "id": "R0417",
+  "tipus": "D08 regió",
+  "que": "«cubic decimeter» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">liter</eng>",
+   "<eng class=\"n\">litre</eng>",
+   "<eng class=\"n\">cubic decimetre</eng>",
+   "<eng class=\"n\" tags=\"abbreviation\">l</eng>",
+   "<cat class=\"m\">decímetre cúbic</cat>",
+   "<cat class=\"m\">litre</cat>",
+   "<cat class=\"m\" tags=\"abreviació\">l</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">cubic decimeter</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">cubic decimeter</eng>"
+ },
+ {
+  "id": "R0417",
+  "tipus": "D08 regió",
+  "que": "«cubic decimetre» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">liter</eng>",
+   "<eng class=\"n\">litre</eng>",
+   "<eng class=\"n\">cubic decimeter</eng>",
+   "<eng class=\"n\" tags=\"abbreviation\">l</eng>",
+   "<cat class=\"m\">decímetre cúbic</cat>",
+   "<cat class=\"m\">litre</cat>",
+   "<cat class=\"m\" tags=\"abreviació\">l</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">cubic decimetre</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">cubic decimetre</eng>"
+ },
+ {
+  "id": "R0423",
+  "tipus": "D08 regió",
+  "que": "«fetor» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" tags=\"US\">malodor</eng>",
+   "<eng class=\"n\" tags=\"UK\">malodour</eng>",
+   "<eng class=\"n\">stench</eng>",
+   "<eng class=\"n\">stink</eng>",
+   "<eng class=\"n\">reek</eng>",
+   "<eng class=\"n\">foetor</eng>",
+   "<eng class=\"n\">mephitis</eng>",
+   "<cat class=\"f\">pudor</cat>",
+   "<cat class=\"f\">mala olor</cat>",
+   "<cat class=\"f\">fortor</cat>",
+   "<cat class=\"f\">ferum</cat>",
+   "<cat class=\"f\">fetor</cat>",
+   "<cat class=\"m\">tuf</cat>",
+   "<cat class=\"f\">pesta</cat>",
+   "<cat class=\"f\">pestilència</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">fetor</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">fetor</eng>"
+ },
+ {
+  "id": "R0423",
+  "tipus": "D08 regió",
+  "que": "«foetor» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" tags=\"US\">malodor</eng>",
+   "<eng class=\"n\" tags=\"UK\">malodour</eng>",
+   "<eng class=\"n\">stench</eng>",
+   "<eng class=\"n\">stink</eng>",
+   "<eng class=\"n\">reek</eng>",
+   "<eng class=\"n\">fetor</eng>",
+   "<eng class=\"n\">mephitis</eng>",
+   "<cat class=\"f\">pudor</cat>",
+   "<cat class=\"f\">mala olor</cat>",
+   "<cat class=\"f\">fortor</cat>",
+   "<cat class=\"f\">ferum</cat>",
+   "<cat class=\"f\">fetor</cat>",
+   "<cat class=\"m\">tuf</cat>",
+   "<cat class=\"f\">pesta</cat>",
+   "<cat class=\"f\">pestilència</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">foetor</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">foetor</eng>"
+ },
+ {
+  "id": "R0434",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«reflection» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">observation</eng>",
+   "<eng class=\"n\">reflexion</eng>",
+   "<cat class=\"f\">idea</cat>",
+   "<cat class=\"m\">pensament</cat>",
+   "<cat class=\"m\">raonament</cat>",
+   "<cat class=\"f\">reflexió</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">reflection</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">reflection</eng>"
+ },
+ {
+  "id": "R0440",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«idyl» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">idyll</eng>",
+   "<eng class=\"n\">pastoral</eng>",
+   "<eng class=\"n\">pastorale</eng>",
+   "<cat class=\"f\">pastoral</cat>",
+   "<cat class=\"f\">pastorel·la</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">idyl</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">idyl</eng>"
+ },
+ {
+  "id": "R0444",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«pickax» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">pick</eng>",
+   "<eng class=\"n\">pickaxe</eng>",
+   "<cat class=\"m\">pic</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">pickax</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">pickax</eng>"
+ },
+ {
+  "id": "R0453",
+  "tipus": "D08 regió",
+  "que": "«caliber» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">quality</eng>",
+   "<eng class=\"n\">calibre</eng>",
+   "<cat class=\"f\">qualitat</cat>",
+   "<cat class=\"f\" tags=\"figurat\">talla</cat>",
+   "<cat class=\"f\">envergadura</cat>",
+   "<cat class=\"f\">estofa</cat>",
+   "<cat class=\"m\">calibre</cat>",
+   "<cat class=\"m\">valor</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">caliber</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">caliber</eng>"
+ },
+ {
+  "id": "R0453",
+  "tipus": "D08 regió",
+  "que": "«calibre» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">quality</eng>",
+   "<eng class=\"n\">caliber</eng>",
+   "<cat class=\"f\">qualitat</cat>",
+   "<cat class=\"f\" tags=\"figurat\">talla</cat>",
+   "<cat class=\"f\">envergadura</cat>",
+   "<cat class=\"f\">estofa</cat>",
+   "<cat class=\"m\">calibre</cat>",
+   "<cat class=\"m\">valor</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">calibre</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">calibre</eng>"
+ },
+ {
+  "id": "R0458",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«reflection» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">reflectivity</eng>",
+   "<eng class=\"n\" tags=\"old\">reflexion</eng>",
+   "<cat class=\"f\">reflectivitat</cat>",
+   "<cat class=\"f\">reflexió</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">reflection</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">reflection</eng>"
+ },
+ {
+  "id": "R0463",
+  "tipus": "D08 regió",
+  "que": "«reorganisation» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">reorganization</eng>",
+   "<eng class=\"n\">shake-up</eng>",
+   "<eng class=\"n\">shakeup</eng>",
+   "<cat class=\"f\">reestructuració</cat>",
+   "<cat class=\"f\">remodelació</cat>",
+   "<cat class=\"f\">reorganització</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">reorganisation</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">reorganisation</eng>"
+ },
+ {
+  "id": "R0463",
+  "tipus": "D08 regió",
+  "que": "«reorganization» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">reorganisation</eng>",
+   "<eng class=\"n\">shake-up</eng>",
+   "<eng class=\"n\">shakeup</eng>",
+   "<cat class=\"f\">reestructuració</cat>",
+   "<cat class=\"f\">remodelació</cat>",
+   "<cat class=\"f\">reorganització</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">reorganization</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">reorganization</eng>"
+ },
+ {
+  "id": "R0464",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«tranquility» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">placidity</eng>",
+   "<eng class=\"n\">quiet</eng>",
+   "<eng class=\"n\">repose</eng>",
+   "<eng class=\"n\">serenity</eng>",
+   "<eng class=\"n\">tranquillity</eng>",
+   "<cat class=\"f\">quietud</cat>",
+   "<cat class=\"f\">serenitat</cat>",
+   "<cat class=\"f\">tranquil·litat</cat>",
+   "<cat class=\"m\">assossec</cat>",
+   "<cat class=\"f\">calma</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">tranquility</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">tranquility</eng>"
+ },
+ {
+  "id": "R0468",
+  "tipus": "D08 regió",
+  "que": "«rancor» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">bitterness</eng>",
+   "<eng class=\"n\">gall</eng>",
+   "<eng class=\"n\">grudge</eng>",
+   "<eng class=\"n\">rancour</eng>",
+   "<eng class=\"n\">resentment</eng>",
+   "<cat class=\"f\">amargor</cat>",
+   "<cat class=\"f\">rancúnia</cat>",
+   "<cat class=\"f\">suspicàcia</cat>",
+   "<cat class=\"f\">tírria</cat>",
+   "<cat class=\"m\">rancor</cat>",
+   "<cat class=\"m\">ressentiment</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">rancor</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">rancor</eng>"
+ },
+ {
+  "id": "R0468",
+  "tipus": "D08 regió",
+  "que": "«rancour» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">bitterness</eng>",
+   "<eng class=\"n\">gall</eng>",
+   "<eng class=\"n\">grudge</eng>",
+   "<eng class=\"n\">rancor</eng>",
+   "<eng class=\"n\">resentment</eng>",
+   "<cat class=\"f\">amargor</cat>",
+   "<cat class=\"f\">rancúnia</cat>",
+   "<cat class=\"f\">suspicàcia</cat>",
+   "<cat class=\"f\">tírria</cat>",
+   "<cat class=\"m\">rancor</cat>",
+   "<cat class=\"m\">ressentiment</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">rancour</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">rancour</eng>"
+ },
+ {
+  "id": "R0479",
+  "tipus": "D08 regió",
+  "que": "«aesthesis» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">esthesis</eng>",
+   "<eng class=\"n\">perception</eng>",
+   "<eng class=\"n\">sensation</eng>",
+   "<eng class=\"n\">sense datum</eng>",
+   "<eng class=\"n\">sense experience</eng>",
+   "<eng class=\"n\">sense impression</eng>",
+   "<eng class=\"n\">sense</eng>",
+   "<eng class=\"n\">sensing</eng>",
+   "<eng class=\"n\">sensory faculty</eng>",
+   "<eng class=\"n\">sensory perception</eng>",
+   "<cat class=\"f\">experiència sensorial</cat>",
+   "<cat class=\"f\">impressió sensorial</cat>",
+   "<cat class=\"f\">percepció sensible</cat>",
+   "<cat class=\"f\">percepció</cat>",
+   "<cat class=\"f\">sensació</cat>",
+   "<cat class=\"fp\">facultats sensorials</cat>",
+   "<cat class=\"m\">sentit</cat>",
+   "<cat class=\"m\" tags=\"antic\">seny</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">aesthesis</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">aesthesis</eng>"
+ },
+ {
+  "id": "R0479",
+  "tipus": "D08 regió",
+  "que": "«esthesis» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">aesthesis</eng>",
+   "<eng class=\"n\">perception</eng>",
+   "<eng class=\"n\">sensation</eng>",
+   "<eng class=\"n\">sense datum</eng>",
+   "<eng class=\"n\">sense experience</eng>",
+   "<eng class=\"n\">sense impression</eng>",
+   "<eng class=\"n\">sense</eng>",
+   "<eng class=\"n\">sensing</eng>",
+   "<eng class=\"n\">sensory faculty</eng>",
+   "<eng class=\"n\">sensory perception</eng>",
+   "<cat class=\"f\">experiència sensorial</cat>",
+   "<cat class=\"f\">impressió sensorial</cat>",
+   "<cat class=\"f\">percepció sensible</cat>",
+   "<cat class=\"f\">percepció</cat>",
+   "<cat class=\"f\">sensació</cat>",
+   "<cat class=\"fp\">facultats sensorials</cat>",
+   "<cat class=\"m\">sentit</cat>",
+   "<cat class=\"m\" tags=\"antic\">seny</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">esthesis</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">esthesis</eng>"
+ },
+ {
+  "id": "R0480",
+  "tipus": "D08 regió",
+  "que": "«aesthesia» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">sentience</eng>",
+   "<eng class=\"n\">sentiency</eng>",
+   "<eng class=\"n\">esthesia</eng>",
+   "<eng class=\"n\">sensibility</eng>",
+   "<eng class=\"n\">sensitiveness</eng>",
+   "<eng class=\"n\">sensitivity</eng>",
+   "<cat class=\"f\">sensibilitat</cat>",
+   "<cat class=\"f\">sensitivitat</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">aesthesia</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">aesthesia</eng>"
+ },
+ {
+  "id": "R0480",
+  "tipus": "D08 regió",
+  "que": "«esthesia» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">sentience</eng>",
+   "<eng class=\"n\">sentiency</eng>",
+   "<eng class=\"n\">aesthesia</eng>",
+   "<eng class=\"n\">sensibility</eng>",
+   "<eng class=\"n\">sensitiveness</eng>",
+   "<eng class=\"n\">sensitivity</eng>",
+   "<cat class=\"f\">sensibilitat</cat>",
+   "<cat class=\"f\">sensitivitat</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">esthesia</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">esthesia</eng>"
+ },
+ {
+  "id": "R0484",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «dolina»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">doline</eng>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"f\">dolina</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0486",
+  "tipus": "D08 regió",
+  "que": "«somesthesia» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">somaesthesia</eng>",
+   "<eng class=\"n\">somatesthesia</eng>",
+   "<eng class=\"n\">somatic sensation</eng>",
+   "<cat class=\"f\">sensació</cat>",
+   "<cat class=\"f\">sensació somàtica</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">somesthesia</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">somesthesia</eng>"
+ },
+ {
+  "id": "R0486",
+  "tipus": "D08 regió",
+  "que": "«somaesthesia» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">somesthesia</eng>",
+   "<eng class=\"n\">somatesthesia</eng>",
+   "<eng class=\"n\">somatic sensation</eng>",
+   "<cat class=\"f\">sensació</cat>",
+   "<cat class=\"f\">sensació somàtica</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">somaesthesia</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">somaesthesia</eng>"
+ },
+ {
+  "id": "R0492",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«savoring» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">taste</eng>",
+   "<eng class=\"n\">degustation</eng>",
+   "<eng class=\"n\">relishing</eng>",
+   "<eng class=\"n\">savouring</eng>",
+   "<eng class=\"n\">tasting</eng>",
+   "<eng class=\"n\">trying</eng>",
+   "<cat class=\"f\">degustació</cat>",
+   "<cat class=\"m\">tast</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">savoring</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">savoring</eng>"
+ },
+ {
+  "id": "R0493",
+  "tipus": "D08 regió",
+  "que": "«pedagogue» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">pedagog</eng>",
+   "<cat class=\"m\" feminine=\"pedagoga\">pedagog</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" primary=\"yes\">pedagogue</eng>",
+  "nova": "<eng class=\"n\" primary=\"yes\" tags=\"UK\">pedagogue</eng>"
+ },
+ {
+  "id": "R0493",
+  "tipus": "D08 regió",
+  "que": "«pedagog» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\" primary=\"yes\">pedagogue</eng>",
+   "<cat class=\"m\" feminine=\"pedagoga\">pedagog</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">pedagog</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">pedagog</eng>"
+ },
+ {
+  "id": "R0498",
+  "tipus": "D08 regió",
+  "que": "«titer» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">titre</eng>",
+   "<cat class=\"m\">títol</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">titer</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">titer</eng>"
+ },
+ {
+  "id": "R0498",
+  "tipus": "D08 regió",
+  "que": "«titre» + UK",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">titer</eng>",
+   "<cat class=\"m\">títol</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">titre</eng>",
+  "nova": "<eng class=\"n\" tags=\"UK\">titre</eng>"
+ },
+ {
+  "id": "R0499",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«tranquility» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">quiet</eng>",
+   "<eng class=\"n\">quietness</eng>",
+   "<eng class=\"n\">quietude</eng>",
+   "<eng class=\"n\">tranquillity</eng>",
+   "<eng class=\"n\">tranquilness</eng>",
+   "<cat class=\"f\">quietud</cat>",
+   "<cat class=\"f\">serenitat</cat>",
+   "<cat class=\"f\">tranquil·litat</cat>",
+   "<cat class=\"m\">silenci</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">tranquility</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">tranquility</eng>"
+ },
+ {
+  "id": "R0510",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«woolen» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"n\">wool</eng>",
+   "<eng class=\"n\">woollen</eng>",
+   "<cat class=\"f\">llana</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">woolen</eng>",
+  "nova": "<eng class=\"n\" tags=\"US\">woolen</eng>"
+ },
+ {
+  "id": "R0563",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «desafiar»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"v\" grammar=\"tr\">to challenge</eng>",
+   "<cat after=\"a algú o a alguna cosa\" class=\"v\" grammar=\"intr\">plantar cara</cat>",
+   "<cat class=\"v\" grammar=\"tr\">reptar</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"v\" grammar=\"tr\">desafiar</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0573",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «determinar»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"v\" grammar=\"tr\">to ascertain</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to check</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to determine</eng>",
+   "<eng class=\"v\" grammar=\"tr\" tags=\"separable\">to figure out</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to find out</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to learn</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to see</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to watch</eng>",
+   "<cat class=\"v\" grammar=\"tr\">esbrinar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">establir</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"v\" grammar=\"tr\">determinar</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0578",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «to get»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"v\" grammar=\"intr\">to come</eng>",
+   "<eng class=\"v\" grammar=\"intr\">to go</eng>",
+   "<eng class=\"v\" grammar=\"intr\">to go</eng>",
+   "<eng class=\"v\" grammar=\"intr\">to move</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to enter</eng>",
+   "<cat class=\"v\" grammar=\"intr\">entrar</cat>",
+   "<cat class=\"v\" grammar=\"intr_pron\">endinsar-se</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"v\" grammar=\"intr\">to get</eng>",
+  "nova": null
+ },
+ {
+  "id": "R0579",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «to go»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"v\" grammar=\"intr\">to come</eng>",
+   "<eng class=\"v\" grammar=\"intr\">to get</eng>",
+   "<eng class=\"v\" grammar=\"intr\">to get</eng>",
+   "<eng class=\"v\" grammar=\"intr\">to move</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to enter</eng>",
+   "<cat class=\"v\" grammar=\"intr\">entrar</cat>",
+   "<cat class=\"v\" grammar=\"intr_pron\">endinsar-se</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"v\" grammar=\"intr\">to go</eng>",
+  "nova": null
+ },
+ {
+  "id": "R0589",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «to lean»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"v\" grammar=\"intr\">to tilt</eng>",
+   "<eng class=\"v\" grammar=\"intr\">to tip</eng>",
+   "<eng class=\"v\" grammar=\"intr\">to slant</eng>",
+   "<eng class=\"v\" grammar=\"intr\">to angle</eng>",
+   "<cat class=\"v\" grammar=\"intr_pron\">inclinar-se</cat>",
+   "<cat class=\"v\" grammar=\"intr_pron\">decantar-se</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"v\" grammar=\"intr\">to lean</eng>",
+  "nova": null
+ },
+ {
+  "id": "R0621",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «to taste»",
+  "origen": "automàtic",
+  "context": [
+   "<cat class=\"v\" grammar=\"intr\">tenir gust</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"v\" grammar=\"intr\">to taste</eng>",
+  "nova": null
+ },
+ {
+  "id": "R0622",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «to spark»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"v\" grammar=\"tr\" tags=\"separable\">to spark off</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to trigger</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to unleash</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to precipitate</eng>",
+   "<eng class=\"v\" grammar=\"tr\" tags=\"separable\">to set off</eng>",
+   "<cat class=\"v\" grammar=\"tr\">desencadenar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">desfermar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">disparar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">activar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">causar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">iniciar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">precipitar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">propiciar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">provocar</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"v\" grammar=\"tr\">to spark</eng>",
+  "nova": null
+ },
+ {
+  "id": "R0623",
+  "tipus": "regió (TAULA_74 v4)",
+  "que": "«to mold» + US",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"v\" grammar=\"tr\">to shape</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to form</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to mould</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to forge</eng>",
+   "<cat class=\"v\" grammar=\"tr\">conformar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">caracteritzar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">determinar</cat>",
+   "<cat after=\"en alguna cosa\" class=\"v\" grammar=\"intr\">influir</cat>",
+   "<cat class=\"v\" grammar=\"tr\">afaiçonar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">forjar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">destinar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">configurar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">modelar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">formar</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"v\" grammar=\"tr\">to mold</eng>",
+  "nova": "<eng class=\"v\" grammar=\"tr\" tags=\"US\">to mold</eng>"
+ },
+ {
+  "id": "R0634",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «reunir»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"v\" grammar=\"tr\">to unify</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to join</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to combine</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to unite</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to merge</eng>",
+   "<cat class=\"v\" grammar=\"tr\">ajuntar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">fusionar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">unificar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">combinar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">unir</cat>",
+   "<cat after=\"persones\" class=\"v\" grammar=\"tr\">congregar</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"v\" grammar=\"tr\">reunir</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0635",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «empitjorar»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"v\" grammar=\"tr\">to worsen</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to aggravate</eng>",
+   "<eng class=\"v\" grammar=\"tr\">to exacerbate</eng>",
+   "<cat class=\"v\" grammar=\"tr\">agreujar</cat>",
+   "<cat class=\"v\" grammar=\"tr\">engrevir</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<cat class=\"v\" grammar=\"tr\">empitjorar</cat>",
+  "nova": null
+ },
+ {
+  "id": "R0696",
+  "tipus": "D07 duplicat",
+  "que": "treure el duplicat «to long»",
+  "origen": "automàtic",
+  "context": [
+   "<eng class=\"v\" grammar=\"intr\">to hanker</eng>",
+   "<eng class=\"v\" grammar=\"intr\">to be eager</eng>",
+   "<eng class=\"v\" grammar=\"intr\" tags=\"literary\">to yearn</eng>",
+   "<eng class=\"v\" grammar=\"intr\" tags=\"literary\">to yearn</eng>",
+   "<cat class=\"v\" grammar=\"tr\">anhelar</cat>",
+   "<cat class=\"v\" grammar=\"intr\">frisar</cat>",
+   "<cat class=\"v\" grammar=\"intr_pron\">frisar-se</cat>",
+   "<cat class=\"v\" grammar=\"intr_pron\">consumir-se</cat>",
+   "<cat class=\"v\" grammar=\"intr_pron\">delir-se</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"v\" grammar=\"intr\">to long</eng>",
+  "nova": null
+ },
+ {
+  "id": "R0015",
+  "tipus": "a mà (23/11)",
+  "que": "swarming adj → n",
+  "origen": "manual",
+  "context": [
+   "<cat class=\"m\" tags=\"figurat\">formiguer</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"adj\">swarming</eng>",
+  "nova": "<eng class=\"n\">swarming</eng>"
+ },
+ {
+  "id": "R0030",
+  "tipus": "a mà (23/11)",
+  "que": "+ attributive",
+  "origen": "manual",
+  "context": [
+   "<cat class=\"adj\">pericial</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">expert</eng>",
+  "nova": "<eng class=\"n\" tags=\"attributive\">expert</eng>"
+ },
+ {
+  "id": "R0318",
+  "tipus": "a mà (23/11)",
+  "que": "+ attributive",
+  "origen": "manual",
+  "context": [
+   "<cat class=\"adj\" feminine=\"centenària\">centenari</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\">centenarian</eng>",
+  "nova": "<eng class=\"n\" tags=\"attributive\">centenarian</eng>"
+ },
+ {
+  "id": "27/11 tommyrot",
+  "tipus": "a mà (23/11)",
+  "que": "treure el segon tommyrot",
+  "origen": "manual",
+  "context": [
+   "<eng class=\"n\">fiddle-faddle</eng>",
+   "<eng class=\"n\">nonsense</eng>",
+   "<eng class=\"n\" tags=\"old UK\">rot</eng>",
+   "<eng class=\"n\" tags=\"old\">balderdash</eng>",
+   "<eng class=\"n\" tags=\"Scottish informal\">blether</eng>",
+   "<eng class=\"n\" tags=\"UK informal\">codswallop</eng>",
+   "<eng class=\"n\" tags=\"UK informal\">tosh</eng>",
+   "<eng class=\"n\" tags=\"US colloquial\">jive</eng>",
+   "<eng class=\"n\" tags=\"US informal\">baloney</eng>",
+   "<eng class=\"n\" tags=\"US informal\">boloney</eng>",
+   "<eng class=\"n\" tags=\"informal old\">tommyrot</eng>",
+   "<eng class=\"n\" tags=\"informal old\">twaddle</eng>",
+   "<eng class=\"n\" tags=\"informal\">bilgewater</eng>",
+   "<eng class=\"n\" tags=\"informal\">blather</eng>",
+   "<eng class=\"n\" tags=\"informal\">blatherskite</eng>",
+   "<eng class=\"n\" tags=\"informal\">bosh</eng>",
+   "<eng class=\"n\" tags=\"informal\">claptrap</eng>",
+   "<eng class=\"n\" tags=\"informal\">drool</eng>",
+   "<eng class=\"n\" tags=\"informal\">guff</eng>",
+   "<eng class=\"n\" tags=\"informal\">hogwash</eng>",
+   "<eng class=\"n\" tags=\"informal\">taradiddle</eng>",
+   "<eng class=\"n\" tags=\"informal\">tarradiddle</eng>",
+   "<eng class=\"n\" tags=\"old informal\">buncombe</eng>",
+   "<eng class=\"n\" tags=\"old informal\">bunk</eng>",
+   "<eng class=\"n\" tags=\"old informal\">bunkum</eng>",
+   "<eng class=\"n\" tags=\"old informal\">piffle</eng>",
+   "<eng class=\"n\" tags=\"old informal\">poppycock</eng>",
+   "<eng class=\"n\" tags=\"slang\">bullshit</eng>",
+   "<eng class=\"n\" tags=\"slang\">crap</eng>",
+   "<cat class=\"f\">bajanada</cat>",
+   "<cat class=\"f\">barrabassada</cat>",
+   "<cat class=\"f\">bestiesa</cat>",
+   "<cat class=\"f\">bogeria</cat>",
+   "<cat class=\"f\">burrada</cat>",
+   "<cat class=\"f\">estupidesa</cat>",
+   "<cat class=\"f\">falòrnia</cat>",
+   "<cat class=\"f\">menuderia</cat>",
+   "<cat class=\"f\">neciesa</cat>",
+   "<cat class=\"f\">niciesa</cat>",
+   "<cat class=\"f\">poca-soltada</cat>",
+   "<cat class=\"f\">rucada</cat>",
+   "<cat class=\"f\">ruqueria</cat>",
+   "<cat class=\"f\">ximpleria</cat>",
+   "<cat class=\"m\">disbarat</cat>",
+   "<cat class=\"mp\">romanços</cat>",
+   "<cat class=\"f\" tags=\"col·loquial\">parida</cat>",
+   "<cat class=\"f\" tags=\"vulgar\">collonada</cat>"
+  ],
+  "ocurrencia": 1,
+  "vella": "<eng class=\"n\" tags=\"old informal\">tommyrot</eng>",
+  "nova": null
+ }
+]

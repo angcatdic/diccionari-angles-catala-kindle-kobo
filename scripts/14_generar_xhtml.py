@@ -138,10 +138,25 @@ class Pintor:
             txt += f" <i>({esc(darrere)})</i>"
         return txt
 
+    def pron(self, e) -> str:
+        """v6: «/kæt/» si l'americana i la britànica són iguals; si no, «US /…/ · UK /…/» (US primer)."""
+        p = e.get(M.PRON) or {}
+        us, uk = p.get("us", ""), p.get("uk", "")
+        if not (us or uk):
+            return ""
+        self.n["pron"] += 1
+        if us == uk or not (us and uk):
+            return f"<span class='pron'>/{esc(us or uk)}/</span>" if us and uk else \
+                f"<span class='pron'>{petit('US' if us else 'UK')}{NBSP}/{esc(us or uk)}/</span>"
+        return (f"<span class='pron'>{petit('US')}{NBSP}/{esc(us)}/ · {petit('UK')}{NBSP}/{esc(uk)}/</span>")
+
     def capcalera(self, e) -> str:
         sup = f"<sup>{e[M.HOM]}</sup>" if e[M.HOM] else ""
         l1 = f"<div class='linia1'><b>{esc(e[M.PARAULA])}</b>{sup}</div>"
         parts = [f"<i><span class='pos'>{esc(e[M.POS])}</span></i>"]
+        pr = self.pron(e)
+        if pr:
+            parts.append(pr)
         fh = self.flex_head(e)
         if fh:
             parts.append(f"<i><span class='flex_head'>{fh}</span></i>")
@@ -254,9 +269,9 @@ class Pintor:
         marques = junta([esc(l[M.POS]), esc(" ".join(l.get(M.REGION) or [])), esc(" ".join(l.get(M.REGISTER) or []))], " ")
         cap = f"<span><b>{l[M.NUM]}. </b></span><span><b>{esc(l[M.TEXT])}</b></span>" + \
               (f" {petit('<i>' + marques + '</i>')}" if marques else "")
-        if l[M.VARIANTS]:
-            cap += " " + petit(" · ".join(self.variant(v) for v in l[M.VARIANTS]))
         linies = [cap]
+        if l[M.VARIANTS]:          # 31/12: a la línia següent, lletra normal sense negreta (com harbour a harbor)
+            linies.append(IND + " · ".join(self.variant(v) for v in l[M.VARIANTS]))
         for a in l[M.ACCEPCIONS]:
             cos = self.cos_accepcio(a, "")
             if cos and cos[0] == "":

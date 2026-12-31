@@ -91,6 +91,89 @@ ENTRADA = ARREL / "json" / "12_amfitrio.json"
 SORTIDA = ARREL / "json" / f"{NOM_PAS}.json"
 ORDRE_IA = ARREL / "memoria" / "ordre_ia_v5.json"
 FREQ = ARREL / "memoria" / "freq_cat.json"
+PRON_KAIKKI = ARREL / "wiktionary" / "pronuncies_kaikki.json"          # v6 (29/12): pronuncies_kaikki.py
+PRON_IA = ARREL / "memoria" / "pronuncies_ia_v6.json"                  # v6 (29/12): pronuncies_ia_v6.py
+PRON_HOMOGRAFS = ARREL / "memoria" / "homografs_pronuncia_v6.xlsx"     # v6 (29/12): decisions del Salvador
+POS_KAIKKI = {"n": "noun", "pl_n": "noun", "v": "verb", "adj": "adj", "adv": "adv", "prep": "prep",
+              "pron": "pron", "conj": "conj", "ij": "intj", "det": "det", "num": "num", "prop_n": "name"}
+
+
+class Pronuncies:
+    """v6 (29/12): d'on surt la pronúncia de cada entrada, per ordre:
+      1. decisió del Salvador als homògrafs (memoria\\homografs_pronuncia_v6.xlsx): «W» = la del
+         Wiktionary d'aquell etim; «US · UK» = aquesta;
+      2. Softcatalà (ipa_us, ipa_uk de l'XML);
+      3. Wiktionary (només entrades d'una paraula; mateix POS i, si n'hi ha, mateix etim);
+      4. IA (memoria\\pronuncies_ia_v6.json).
+    Totes passen per esquema.simplifica_ipa."""
+
+    def __init__(self):
+        self.kk = json.loads(PRON_KAIKKI.read_text(encoding="utf-8"))["pronuncies"] if PRON_KAIKKI.exists() else {}
+        self.ia = json.loads(PRON_IA.read_text(encoding="utf-8"))["respostes"] if PRON_IA.exists() else {}
+        self.manual = {}
+        if PRON_HOMOGRAFS.exists():
+            import openpyxl
+            for f in list(openpyxl.load_workbook(PRON_HOMOGRAFS, read_only=True).worksheets[0].iter_rows(values_only=True))[1:]:
+                if f and f[0] and f[10] not in (None, ""):
+                    self.manual[(str(f[0]), str(f[1]), str(f[2] or ""))] = str(f[10]).strip()
+        self.origen = Counter()
+        self.files = []
+
+    @staticmethod
+    def neta(ipa: str) -> str:
+        for a, b in (("ә", "ə"), ("і", "i"), ("ӕ", "æ"), ("g", "ɡ"), ("ʤ", "dʒ"), ("ʧ", "tʃ")):   # lletres
+            ipa = ipa.replace(a, b)                       # ciríl·liques o llatines que s'hi assemblen (IA, 29/12)
+        return E.simplifica_ipa(ipa.strip().strip("/[]").replace(".", ""))
+
+    def wiktionary(self, w, pos, etim):
+        pk = POS_KAIKKI.get(pos, "")
+        for ww in dict.fromkeys((w, w.lower())):
+            v = self.kk.get(f"{ww}|{pk}|{etim or 0}")
+            if v is None and not etim:                       # la nostra entrada no té etim: si el Wiktionary
+                ks = [k for k in self.kk if k.startswith(f"{ww}|{pk}|")]   # només en té un, aquell
+                if len(ks) == 1:
+                    v = self.kk[ks[0]]
+            if v:
+                def tria(tags):
+                    xs = [self.neta(i["ipa"]) for i in v if set(i["tags"]) & tags]
+                    return ", ".join(dict.fromkeys(x for x in xs if x))
+                tots = ", ".join(dict.fromkeys(self.neta(i["ipa"]) for i in v if self.neta(i["ipa"])))
+                us = tria({"US", "General-American"}) or tots
+                uk = tria({"UK", "Received-Pronunciation"}) or tots
+                return {"us": ", ".join(us.split(", ")[:2]), "uk": ", ".join(uk.split(", ")[:2])}
+        return None
+
+    def de(self, w, pos, etim, sc):
+        m = self.manual.get((w, pos, str(etim or "")))
+        if m:
+            if m.upper() == "W":
+                r = self.wiktionary(w, pos, etim)
+                if r:
+                    self.origen["homògraf: Wiktionary"] += 1
+                    self.files.append({"entrada": w, "POS": pos, "etim": etim or "", "abans": sc, "ara": r})
+                    return {**r, "origen": "wiktionary"}
+            elif "·" in m:
+                us, uk = [x.strip().strip("/") for x in m.split("·", 1)]
+                self.origen["homògraf: a mà"] += 1
+                r = {"us": self.neta(us), "uk": self.neta(uk)}
+                self.files.append({"entrada": w, "POS": pos, "etim": etim or "", "abans": sc, "ara": r})
+                return {**r, "origen": "manual"}
+        if sc:
+            self.origen["Softcatalà"] += 1
+            return {**sc, "origen": "softcatala"}
+        if " " in w.strip():
+            self.origen["sense (diverses paraules)"] += 1
+            return None
+        r = self.wiktionary(w, pos, etim)
+        if r:
+            self.origen["Wiktionary"] += 1
+            return {**r, "origen": "wiktionary"}
+        x = self.ia.get(f"{w}|{pos}|{etim or ''}")
+        if x and (x.get("us") or x.get("uk")):
+            self.origen["IA"] += 1
+            return {"us": self.neta(x.get("us") or ""), "uk": self.neta(x.get("uk") or ""), "origen": "ia"}
+        self.origen["sense (una paraula)"] += 1
+        return None
 
 FITXERS_ESPECIALITZATS = ("termcat", "scientific", "to-check", "dacco")
 MOSTRA = [("bank", "n"), ("run", "v"), ("run", "n"), ("light", "n"), ("light", "adj"), ("time", "n"),
@@ -144,7 +227,7 @@ ACC_M_K = [(km, kb) for kb, km in CLAUS_FUSIO] + [(M.GRAMMAR_ORIGEN, K.GRAMMAR_E
                                                    (M.NOTES_INTERNES, K.NOTES_INTERNES)]
 CLAUS_TREBALL = {K.OLDAREA, K.TYPE, K.DONE, K.SRC, K.PRIMARY_ENG, K.NO_LEMMA_ENG, K.PRIORITY_ENG, K.DERIVA_DE,
                  K.SEE_ORIGEN, K.ETIM_ORIGEN, K.FLEXIONS_NOTA, K.AMFITRIO, K.AMFITRIO_CLAU, K.AMFITRIO_NOTA,
-                 K.AMFITRIO_ORIGEN, K.ALTRES_ATRIBUTS, K.ALTRES_ATRIBUTS_E, K.INFLECTION_ENG}
+                 K.AMFITRIO_ORIGEN, K.ALTRES_ATRIBUTS, K.ALTRES_ATRIBUTS_E, K.INFLECTION_ENG, K.IPA_MANUAL}
 
 
 def rows_trad(c: Counter, t: dict):
@@ -205,6 +288,11 @@ def rows_cap(c: Counter, x: dict, fila: str):
     if fh:
         c[("claus eng", "flex_head (línia 2)")] += 1
         c[("claus eng", "flex_head — formes")] += sum(len(g) for g in fh[M.GRUPS])
+    pron = x.get(M.PRON) or {}
+    if pron.get("us"):
+        c[("claus eng", K.IPA_US)] += 1
+    if pron.get("uk"):
+        c[("claus eng", K.IPA_UK)] += 1
     idx = x.get(M.IDX)
     if idx:
         c[("claus eng", "idx: orth (lupa)")] += len(idx[M.ORTH])
@@ -234,6 +322,26 @@ def rows_variants(c: Counter, x: dict, nomes_blocs=False):
         if vfl is None:
             vfl = (v.get(M.CONTROL) or {}).get("flexions") or {}
         _compta(c, {K.FLEXIONS: vfl}, "claus eng", "eng", set())
+
+
+# Registres (29/12/2026): marques angleses i catalanes que volen dir el mateix registre.
+# «figurative/figurat» no compta (és un sentit), ni les de lloc o de tipus.
+REGISTRES = {
+    "col·loquial": {"informal", "colloquial", "slang", "col·loquial", "popular"},
+    "vulgar": {"vulgar"},
+    "despectiu": {"derogatory", "pejorative", "offensive", "despectiu", "pejoratiu"},
+    "formal": {"formal", "literary", "literari"},
+    "antic": {"old", "archaic", "obsolete", "antic"},
+    "infantil": {"childish", "infantil"},
+    "eufemisme": {"euphemism", "eufemisme"},
+    "humorístic": {"humorous", "ironically", "humorístic", "irònic"},
+}
+
+
+def registres(tags) -> set:
+    """Registres d'una llista de marques (conjunt buit = neutre)."""
+    ts = set(tags or [])
+    return {r for r, marques in REGISTRES.items() if ts & marques}
 
 
 def foto_m(entrades) -> Counter:
@@ -368,6 +476,8 @@ class Muntador:
         self.freq = freq
         self.fusions = 0
         self.trad_fusionades = 0
+        self.reord_registre = 0
+        self.reord_exemples = []
         self.origen_ordre = Counter()
         self.marcades = []                  # cas 19: accepcions marcades ajuntades a la general
         self.trad_marcades = 0
@@ -391,6 +501,22 @@ class Muntador:
                 M.PRIORITY: c[K.PRIORITY_CAT], M.NO_LEMMA: c[K.NO_LEMMA_CAT],
                 M.NOTES_INTERNES: c[K.NOTES_INTERNES], M.USAGE: list(c[K.USAGE]),
                 M.EXEMPLES: list(c[K.EXEMPLES]), M.ORIGEN: [c[K.ID_CAT]]}
+
+    def per_registre(self, out, tags_eng, nom="") -> list:
+        """Ordre per registre (29/12/2026): primer les traduccions del mateix registre que la
+        paraula anglesa, després les neutres i al final les d'altres registres. Dins de cada
+        grup es manté l'ordre que ja tenien (priority, primary, ordre de Softcatalà)."""
+        re_ = registres(tags_eng)
+        def rang(t):
+            rc = registres(t[M.TAGS])
+            if rc == re_ or (rc & re_):
+                return 0
+            return 1 if not rc else 2
+        nou = sorted(out, key=rang)
+        if nou != out:
+            self.reord_registre += 1
+            self.reord_exemples.append((nom, " ".join(tags_eng or []) or "(neutre)", "; ".join(t[M.TEXT] for t in out), "; ".join(t[M.TEXT] + (" (" + " ".join(t[M.TAGS]) + ")" if t[M.TAGS] else "") for t in nou)))
+        return nou
 
     def traduccions(self, blocs_ordenats) -> list:
         out, per_clau = [], {}
@@ -451,7 +577,7 @@ class Muntador:
             a[M.GRAMMAR_ORIGEN] = b0[K.GRAMMAR_ENG_ORIGEN]
             a[M.ATTRIBUTIVE] = "attributive" in b0[K.TAGS_ENG]
             a[M.NOTES_INTERNES] = sorted({n for b in xs for n in b[K.NOTES_INTERNES]})
-            a[M.TRADUCCIONS] = self.traduccions(xs)
+            a[M.TRADUCCIONS] = self.per_registre(self.traduccions(xs), b0[K.TAGS_ENG], b0[K.ENG_TEXT])
             prio = min([-int(b[K.PRIORITY_ENG]) for b in xs if str(b[K.PRIORITY_ENG]).isdigit()] or [0])
             a["_rang"] = (1 if a[M.ATTRIBUTIVE] else 0, 1 if a[M.SEE] else 0, prio, rang_bloc(b0))
             accs.append(a)
@@ -587,6 +713,19 @@ class Muntador:
         return out
 
     @staticmethod
+    def pronuncia(blocs) -> dict | None:
+        """v6: la pronúncia de la capçalera, ja simplificada (esquema.simplifica_ipa). Si els blocs de
+        l'entrada en porten de diferents, la que Softcatalà ha posat a mà (ipa_manual) i, si no, la més
+        repetida. Les entrades sense cap pronúncia: None."""
+        parells = [(b.get(K.IPA_US) or "", b.get(K.IPA_UK) or "") for b in blocs
+                   if b.get(K.IPA_US) or b.get(K.IPA_UK)]
+        if not parells:
+            return None
+        manuals = [(b.get(K.IPA_US) or "", b.get(K.IPA_UK) or "") for b in blocs if b.get(K.IPA_MANUAL)]
+        us, uk = Counter(manuals or parells).most_common(1)[0][0]
+        return {"us": E.simplifica_ipa(us), "uk": E.simplifica_ipa(uk)}
+
+    @staticmethod
     def sense_repetir(variants: list) -> list:
         out = []
         for v in variants:
@@ -618,6 +757,7 @@ def main():
     ordre = json.loads(ORDRE_IA.read_text(encoding="utf-8")) if ORDRE_IA.exists() else {}
     freq = json.loads(FREQ.read_text(encoding="utf-8"))["freq"] if FREQ.exists() else {}
     mu = Muntador(blocs, ordre, freq)
+    prons = Pronuncies()
     c = Control(NOM_PAS)
     saldo0 = foto(blocs)
     c.inicial_de(saldo0)
@@ -685,6 +825,7 @@ def main():
         marques_mesurades(e, accs, "capçalera")
         e[M.VARIANTS] = mu.sense_repetir(variants_de.get(k, []) + mu.variants_xml(xs))
         e[M.FLEXIONS] = mu.ajunta_flexions(xs)
+        e[M.PRON] = prons.de(w, pos, etim, mu.pronuncia(xs))   # v6: Softcatalà > Wiktionary > IA
         e[M.TO_INFINITIU] = any(b[K.TO_INFINITIU] for b in xs)
         e[M.ACCEPCIONS] = accs
         locs = []
@@ -730,6 +871,7 @@ def main():
                 "sense definició ajuntades a la definida"):
         abans.update(c.moviments[nom])
     AGRUPAR = {"(entrades)", "(locucions)", K.ENG_TEXT, K.POS_ENG, K.ETIM, K.TO_INFINITIU, K.VARIANTS_ENG,
+               K.IPA_US, K.IPA_UK,                         # v6: la IPA dels blocs → una per entrada
                "flexions (visibles)", "flexions (només lupa)"}
 
     def base(k):
@@ -1025,6 +1167,12 @@ def main():
     c.resum("locucions dins d'una entrada", None, n_loc)
     c.resum("variants a la línia 3", None, sum(len(e[M.VARIANTS]) for e in entrades))
     c.resum("traduccions repetides fusionades", None, mu.trad_fusionades)
+    c.resum("accepcions reordenades per registre", None, mu.reord_registre)
+    for k, v in sorted(prons.origen.items()):
+        c.resum(f"pronúncia: {k}", None, v)
+    c.full("pronuncia homografs", ["entrada", "POS", "etim", "abans", "ara"],
+           [{**f, "abans": json.dumps(f["abans"], ensure_ascii=False), "ara": json.dumps(f["ara"], ensure_ascii=False)}
+            for f in prons.files])
     c.resum("accepcions marcades ajuntades a la general (cas 19, es queda la marca)", None, len(mu.marcades),
             f"{mu.trad_marcades} traduccions")
     c.resum("accepcions sense definició ajuntades a la definida (28/11)", None, len(mu.sense_def),
@@ -1103,6 +1251,7 @@ def main():
     mirar += [{"entrada": b[K.ENG_TEXT], "POS": b[K.POS_ENG], "motiu": "no_lemma (descripció, no és un lema)",
                "amfitrio": b[K.AMFITRIO_CLAU]} for b in blocs if b[K.NO_LEMMA_ENG]]
     mirar += [{"entrada": b[K.ENG_TEXT], "POS": b[K.POS_ENG], "motiu": "variant sense lema"} for b in variants_orfes]
+    c.full("ordre per registre", ["entrada", "registre anglès", "abans", "ara"], mu.reord_exemples)
     c.full("a mirar", ["entrada", "POS", "motiu", "amfitrio"], mirar)
     c.full("ghosts", ["num", "entrada", "hom", "POS", "remet a", "entrades de la grafia"],
            [{"num": e[M.NUM], "entrada": e[M.PARAULA], "hom": e[M.HOM], "POS": e[M.POS], "remet a": primera(e),
@@ -1133,6 +1282,7 @@ def main():
     ruta_c = c.desa()
     print(f"{len(entrades)} entrades · {n_acc} accepcions · {n_loc} locucions → {SORTIDA}")
     print("  ordre: " + " · ".join(f"{k}: {v}" for k, v in sorted(mu.origen_ordre.items())))
+    print("  pronúncia: " + " · ".join(f"{k}: {v}" for k, v in sorted(prons.origen.items())))
     print(f"Control: {ruta_c}  ·  {'TOT QUADRA' if c.tot_quadra() else 'HI HA DIFERÈNCIES: mira el full resum'}")
 
 

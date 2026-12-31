@@ -1,0 +1,7 @@
+{
+ "descripcio": "Decisions del Salvador sobre les traduccions de grup (manen sobre la IA). Cada decisió: eng, cat i, si cal precisar el grup, grup (les paraules angleses de l'<e>). amagar: es treu aquella traducció de l'entrada d'aquella paraula. no_amagar: la IA l'havia amagada però s'ha de veure.",
+ "amagar": [
+  {"eng": "dollar", "cat": "símbol del dòlar", "motiu": "a l'entrada dollar (la moneda) no hi encaixa; es queda a dollar sign i dollar mark (23/12)"}
+ ],
+ "no_amagar": []
+}

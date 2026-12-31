@@ -1,5 +1,5 @@
 {
- "descripcio": "Excepcions manuals dels exemples (v4, 09/07/2026), traspassades a la v5 pel contingut. Clau: id_e v5|sent_eng|sent_cat. Valor: text de la traducció (o llista), o {'eng': ..., 'cat': ...} per forçar l'<eng>.",
+ "descripcio": "Excepcions manuals dels exemples (v4, 09/07/2026), traspassades a la v5 pel contingut. Clau: id_e v5|sent_eng|sent_cat. Valor: text de la traducció (o llista), o {'eng': ..., 'cat': ...} per forçar l'<eng>. — v6 (20/12/2026): tretes 2 que Softcatalà ja ha resolt (to be far; to be unseasonably warm amb frase nova). El pas 06 ara també les troba per la frase si l'id_e ha canviat. 29/12/2026: treta 8_455 (under his thumb): «estar sota el jou» s'ha amagat a «to have under someone's thumb» (grups); l'exemple va a «to be under someone's thumb».",
  "excepcions": {
   "1_3018|This is unspeakable.|Això no té nom.": {
    "valor": [
@@ -346,14 +346,6 @@
    "v4": "expressions.xml#4",
    "id_registre": "X.64"
   },
-  "8_455|The dictator kept the country under his thumb for decades.|El dictador va mantenir el país sota el jou durant dècades.": {
-   "valor": {
-    "eng": "to have under someone's thumb",
-    "cat": "estar sota el jou"
-   },
-   "v4": "expressions.xml#246",
-   "id_registre": "X.65"
-  },
   "8_512|He really had it coming after all those lies.|Realment s'ho havia ben guanyat després de totes aquelles mentides.": {
    "valor": {
     "eng": "to have it coming"
@@ -395,21 +387,6 @@
    },
    "v4": "verbs-common-2.xml#2150",
    "id_registre": "X.71"
-  },
-  "31_119|What you have said is far from the truth.|El que has dit dista molt de la veritat.": {
-   "valor": {
-    "eng": "to be a certain distance"
-   },
-   "v4": "verbs-notcommon.xml#119",
-   "id_registre": "X.72"
-  },
-  "31_139|This whole January we had an unseasonably warm weather.|Ha abrilejat durant tot el gener.": {
-   "valor": {
-    "eng": "to be unseasonably warm",
-    "cat": "abrilejar"
-   },
-   "v4": "verbs-notcommon.xml#139",
-   "id_registre": "X.73"
   },
   "31_169|Snakes shed their skin.|Les serps muden la pell.": {
    "valor": {

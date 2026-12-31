@@ -25,7 +25,7 @@ Per a cada bloc que ho necessita, en aquest ordre (decidit el 28/10 i el 29/10):
      sense etim d'una paraula + POS fan UNA entrada, al final del seu POS.
 
 CLAU DE L'API: només de la variable d'entorn ANTHROPIC_API_KEY. Abans d'executar:
-    $env:ANTHROPIC_API_KEY = (Get-Content C:\\dick_v4\\claude_api_key.txt -Raw).Trim()
+    $env:ANTHROPIC_API_KEY = (Get-Content C:\\ClausAI\\claude_api_key.txt -Raw).Trim()
 Amb --sense-ia no es fa cap consulta (es pot executar sense clau).
 
 ÚS (des de C:\\dicK):   python scripts\\10_etims.py            (o --sense-ia, o --model NOM)
@@ -333,7 +333,7 @@ def main():
     if falten and not sense_ia:
         if not clau_api:
             print("No trobo la clau. Escriu primer, a aquesta mateixa finestra:")
-            print("  $env:ANTHROPIC_API_KEY = (Get-Content C:\\dick_v4\\claude_api_key.txt -Raw).Trim()")
+            print("  $env:ANTHROPIC_API_KEY = (Get-Content C:\\ClausAI\\claude_api_key.txt -Raw).Trim()")
             print("(o executa amb --sense-ia per fer només la part sense IA)")
             sys.exit(1)
         claus = list(falten)
@@ -411,7 +411,7 @@ def main():
     if falten_d and not sense_ia:
         if not clau_api:
             sys.exit("No trobo la clau (per a les derivades). Escriu primer:\n"
-                     "  $env:ANTHROPIC_API_KEY = (Get-Content C:\\dick_v4\\claude_api_key.txt -Raw).Trim()")
+                     "  $env:ANTHROPIC_API_KEY = (Get-Content C:\\ClausAI\\claude_api_key.txt -Raw).Trim()")
         N = 12                                  # 30/11: 40 feien respostes massa llargues
         for i in range(0, len(falten_d), N):
             text, q_ = [], {}
