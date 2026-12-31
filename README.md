@@ -13,7 +13,7 @@ Les entrades i les traduccions són del [**Diccionari anglès-català de Softcat
 
 ## Descàrrega
 
-A l'apartat **[Releases](../../releases)** hi ha els dos fitxers:
+A l'apartat **[Releases](https://github.com/angcatdic/diccionari-angles-catala-kindle-kobo/releases/latest)** hi ha els dos fitxers:
 
 | fitxer | per a |
 |---|---|
@@ -42,7 +42,7 @@ Al Kobo, les remissions (*vegeu*) surten en negreta però no fan d'enllaç.
 
 ## Errors i suggeriments
 
-Si hi trobes errors o tens suggeriments, obre una [*issue*](../../issues) o escriu a **angcatdic@gmail.com**.
+Si hi trobes errors o tens suggeriments, obre una [*issue*](https://github.com/angcatdic/diccionari-angles-catala-kindle-kobo/issues) o escriu a **angcatdic@gmail.com**.
 
 Els errors que hem trobat a les dades originals els hem comunicat a Softcatalà.
 
@@ -76,4 +76,4 @@ Les respostes de la IA ja són a `memoria/`; la clau de l'API d'Anthropic (varia
 
 ---
 
-**English:** An English → Catalan dictionary for the Kindle and Kobo lookup feature, adapted (not made or distributed by Softcatalà) from the [Softcatalà English-Catalan Dictionary](https://github.com/Softcatala/diccionari-angles-catala) data (CC-BY 4.0), with inflected forms from Wiktionary and US/UK pronunciation. Free. Download it from [Releases](../../releases). Dictionary: CC-BY-SA 4.0.
+**English:** An English → Catalan dictionary for the Kindle and Kobo lookup feature, adapted (not made or distributed by Softcatalà) from the [Softcatalà English-Catalan Dictionary](https://github.com/Softcatala/diccionari-angles-catala) data (CC-BY 4.0), with inflected forms from Wiktionary and US/UK pronunciation. Free. Download it from [Releases](https://github.com/angcatdic/diccionari-angles-catala-kindle-kobo/releases/latest). Dictionary: CC-BY-SA 4.0.
